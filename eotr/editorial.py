@@ -60,8 +60,9 @@ Rules:
 - quote_sentences: 1 to 2 consecutive sentence numbers holding the wittiest self-contained line
   of that story (8 to 35 words in total). It must not contain a wrong or outdated claim.
 - clip_sentences: consecutive sentence numbers for a {clip_min}-{clip_max} second audio clip
-  (about {words_min}-{words_max} words) that works on its own: it opens the story clearly and
-  ends on a punchline. It must not contain a wrong or outdated claim.
+  (about {words_min}-{words_max} words) that works on its own as a short sound bite: its first
+  sentence is a strong hook that makes sense without context, and it ends on a punchline.
+  Pick the clips of different stories, never two from the same story. It must not contain a wrong or outdated claim.
 - stats: 0 to 3 hard numbers that are confirmed or corrected by the fact-check. Short labels.
 - seats_chart only for election results with confirmed seat numbers; otherwise null. The parties
   you list are drawn; the rest is shown as "Others".

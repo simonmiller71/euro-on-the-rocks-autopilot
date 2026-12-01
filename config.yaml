@@ -28,7 +28,7 @@ post_from_date: 2026-12-01
 
 content:
   max_stories: 4        # branded cards + carousel slides
-  clip_seconds: [25, 50]  # audiogram length range
+  clip_seconds: [18, 30]  # audiogram length range (short sound bites)
   hashtags_base: ["#EuroOnTheRocks", "#Europe", "#EuropeNews", "#EUpolitics"]
 
 factcheck:
