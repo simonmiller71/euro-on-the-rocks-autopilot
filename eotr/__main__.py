@@ -21,6 +21,10 @@ def main() -> None:
     ap = argparse.ArgumentParser(prog="eotr")
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("run")
+    tp = sub.add_parser("test-post")
+    tp.add_argument("--day", required=True)
+    tp.add_argument("--post", required=True, help="e.g. quote_2, carousel, reel_1")
+    tp.add_argument("--platforms", default="instagram,facebook")
     pk = sub.add_parser("pack")
     pk.add_argument("--transcript", required=True, type=Path)
     pk.add_argument("--audio", type=Path)
@@ -31,6 +35,11 @@ def main() -> None:
 
     if a.cmd == "run":
         pipeline.run()
+        return
+    if a.cmd == "test-post":
+        cfg = load_config()
+        pipeline.test_post(cfg, a.day, a.post, a.platforms.split(","))
+        pipeline.write_status(cfg)
         return
     cfg = load_config()
     t = parse(a.transcript.read_text(encoding="utf-8"), a.transcript.name, cfg["show"]["host"])

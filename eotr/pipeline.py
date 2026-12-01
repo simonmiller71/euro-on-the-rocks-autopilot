@@ -325,6 +325,34 @@ def _publish_one(plat, p, paths, urls, cap, cfg, meta, youtube, tiktok):
     raise ValueError(plat)
 
 
+def test_post(cfg: dict, day: str, post_id: str, platforms: list[str]) -> None:
+    """Publishes one post from a saved pack right now (manual test from the Actions tab)."""
+    from .publish import tiktok, youtube
+    from .publish.meta import Meta
+    meta = Meta(cfg["meta"]["graph_version"])
+    pack = json.loads(state_path(day).read_text())
+    post = next(p for p in pack["posts"] if p["id"] == post_id)
+    media_dir = OUT / day
+    if not media_dir.exists():
+        hosting.fetch_day(day, media_dir)
+    paths = [media_dir / a for a in post["assets"]]
+    urls = [hosting.raw_url(day, a) for a in post["assets"]]
+    now = dt.datetime.now(dt.timezone.utc).isoformat()
+    for plat in platforms:
+        st = post["platforms"].setdefault(plat, {})
+        try:
+            rid = _publish_one(plat, post, paths, urls, post["caption"], cfg, meta, youtube, tiktok)
+            if rid is None:
+                raise RuntimeError("credentials for this platform are not set")
+            link = meta.permalink(plat, rid)
+            st.update(status="done", id=rid, at=now, reason="manual test post", link=link)
+            log.info("TEST POST %s to %s OK: id=%s link=%s", post_id, plat, rid, link)
+        except Exception as e:
+            st.update(status="error", error=str(e)[:500])
+            log.error("TEST POST %s to %s FAILED: %s", post_id, plat, e)
+    save_state(pack)
+
+
 def write_status(cfg: dict) -> None:
     """STATUS.md at the repo root: the last 7 days at a glance."""
     lines = ["# Autopilot status", "", "Updated automatically after every run.", ""]
@@ -339,6 +367,8 @@ def write_status(cfg: dict) -> None:
                 txt = s.get("status", "-")
                 if s.get("error"):
                     txt += f": {s['error'][:80]}"
+                elif s.get("link"):
+                    txt += f" ([view]({s['link']}))"
                 elif s.get("reason") and txt in ("held", "skipped"):
                     txt += f" ({s['reason'][:60]})"
                 return txt.replace("|", "/")

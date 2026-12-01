@@ -98,6 +98,16 @@ class Meta:
             raise MetaError(f"reel upload: {r.status_code} {r.text[:400]}")
         return self._ig_publish(c["id"])
 
+    def permalink(self, platform: str, media_id: str) -> str:
+        try:
+            if platform == "instagram":
+                return self._req("GET", media_id, params={"fields": "permalink"}).get("permalink", "")
+            if platform == "facebook":
+                return self._req("GET", media_id, params={"fields": "permalink_url"}).get("permalink_url", "")
+        except MetaError as e:
+            log.warning("No permalink for %s: %s", media_id, e)
+        return ""
+
     # ---------------- Facebook Page ----------------
     def fb_photos(self, images: list[Path], message: str) -> str:
         if len(images) == 1:

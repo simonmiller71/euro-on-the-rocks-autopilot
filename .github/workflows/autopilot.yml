@@ -3,7 +3,12 @@ name: Autopilot
 on:
   schedule:
     - cron: "7 * * * *"      # every hour at :07 (GitHub may delay a few minutes)
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      test_post:
+        description: "Optional: publish one post now, as DAY:POST (e.g. 2026-11-30:quote_2). Leave empty for a normal run."
+        required: false
+        default: ""
 
 permissions:
   contents: write            # commit state/ and STATUS.md, rewrite the media branch
@@ -51,7 +56,13 @@ jobs:
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
           TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
           RSS_FEED_URL: ${{ secrets.RSS_FEED_URL }}
-        run: python -m eotr run
+          TEST_POST: ${{ github.event.inputs.test_post }}
+        run: |
+          if [ -n "$TEST_POST" ]; then
+            python -m eotr test-post --day "${TEST_POST%%:*}" --post "${TEST_POST##*:}"
+          else
+            python -m eotr run
+          fi
 
       - name: Save state
         if: always()
