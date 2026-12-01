@@ -2,6 +2,17 @@
 
 Updated automatically after every run.
 
+## 2026-12-01 · The Day France Downed Tools
+
+Pack: https://drive.google.com/drive/folders/1L3iKcTZWQ9CxFjBf3aDSFdLbdBg8EKZg
+
+| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
+|---|---|---|---|---|---|
+| 2026-12-01T18:58 | carousel | pending | pending | - | - |
+| 2026-12-01T19:58 | reel_1 | pending | pending | pending | disabled |
+| 2026-12-01T20:58 | quote_2 | pending | pending | - | - |
+| 2026-12-01T21:58 | reel_2 | pending | pending | pending | disabled |
+
 ## 2026-11-30 · Sad Night in Madrid
 
 Pack: https://drive.google.com/drive/folders/1yhuw9xZpJALdDJKeMlaUIWmX4bNS6i8G

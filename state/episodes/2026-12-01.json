@@ -1,0 +1,355 @@
+{
+  "day": "2026-12-01",
+  "title": "The Day France Downed Tools",
+  "spotify_url": "https://open.spotify.com/episode/29M12xUJxkaTIJCZdVRZBM",
+  "plan_source": "gemini",
+  "factcheck_status": "ok",
+  "factcheck_problems": [],
+  "stories": [
+    {
+      "country": "Spain",
+      "flag": "🇪🇸",
+      "kicker": "SPAIN",
+      "headline": "Spain votes right as Brussels watches a changing of the guard.",
+      "dek": "The People's Party won 134 seats and Vox secured 52, giving the right bloc a working majority.",
+      "stats": [
+        {
+          "value": "134",
+          "label": "PP seats"
+        },
+        {
+          "value": "52",
+          "label": "Vox seats"
+        },
+        {
+          "value": "186",
+          "label": "Right bloc total"
+        }
+      ],
+      "quote_sentences": [
+        30,
+        31
+      ],
+      "clip_sentences": [
+        20,
+        24
+      ],
+      "outlets": [
+        "The Guardian",
+        "The New York Times",
+        "BBC"
+      ],
+      "hashtags": [
+        "#Spain",
+        "#SpainElection",
+        "#EuropeanPolitics"
+      ],
+      "blurb": "Spain's recent election produced a government nobody in Brussels wanted to see, with the right bloc securing a working majority of 186 seats. Vox has already opened the bidding with demands for deportations. Voters keep telling Brussels the same thing, and Brussels keeps pretending not to hear.",
+      "tiktok_line": "Spain just shifted right, and Brussels is pretending not to notice.",
+      "youtube_title": "Spain's Election Shakes Up Brussels",
+      "id": 1,
+      "quote": "That is not a blip, and it is not a protest vote. It is a changing of the guard, and it is happening in country after country, because voters keep telling Brussels the same thing and Brussels keeps pretending not to hear it.",
+      "clip_text": "Now to Spain, where the election that nobody in Brussels wanted to talk about has produced the government nobody in Brussels wanted to see. The final count gives the Peoples Party one hundred and thirty four seats and Vox fifty two, up from thirty three. Together the right bloc holds one hundred and eighty six seats, a working majority, and the coalition talks have begun in earnest. Vox has opened the bidding with its signature demand, deportations for illegal migrants, and priority for Spaniards over migrants in public services. The Peoples Party will have to decide how much of that it can swallow, and Vox will have to decide whether it wants ministries or prefers to support from outside."
+    },
+    {
+      "country": "France",
+      "flag": "🇫🇷",
+      "kicker": "FRANCE",
+      "headline": "France downs tools as strikes hit a stagnant economy.",
+      "dek": "France's statutory minimum wage rose by 1.6 percent to 1,502 euros per month.",
+      "stats": [
+        {
+          "value": "1.6%",
+          "label": "Minimum wage rise"
+        },
+        {
+          "value": "1,502€",
+          "label": "New monthly minimum"
+        }
+      ],
+      "quote_sentences": [
+        8,
+        9
+      ],
+      "clip_sentences": [
+        7,
+        9
+      ],
+      "outlets": [
+        "Riviera Radio",
+        "connexionfrance",
+        "FrenchEntrée"
+      ],
+      "hashtags": [
+        "#France",
+        "#FrenchStrike",
+        "#Paris"
+      ],
+      "blurb": "France is facing widespread disruption as public workers down tools over frozen pay and rising costs. Meanwhile, the statutory minimum wage rose by just 1.6 percent to 1,502 euros. You do not need a degree in economics to see why the streets are full.",
+      "tiktok_line": "Wages up one point six, gas up five point eight. Surprise!",
+      "youtube_title": "France Downed Tools: Strikes and Stagnant Wages",
+      "id": 2,
+      "quote": "Wages up one point six, gas up five point eight. You do not need a degree in economics to see why the streets are full.",
+      "clip_text": "What the workers are getting instead is a minimum wage rise of one point six percent, to one thousand five hundred and two euros a month, on the very same day that gas prices rise by five point eight percent for the fourth month in a row. Wages up one point six, gas up five point eight. You do not need a degree in economics to see why the streets are full."
+    },
+    {
+      "country": "Germany",
+      "flag": "🇩🇪",
+      "kicker": "GERMANY",
+      "headline": "Germany borrows big with a record budget of 210 billion euros.",
+      "dek": "Germany passed next year's federal budget with 210 billion euros in borrowing for defense and investment.",
+      "stats": [
+        {
+          "value": "210B€",
+          "label": "New borrowing"
+        },
+        {
+          "value": "2.6%",
+          "label": "German inflation"
+        }
+      ],
+      "quote_sentences": [
+        56,
+        57
+      ],
+      "clip_sentences": [
+        53,
+        57
+      ],
+      "outlets": [
+        "Euronews.com",
+        "Reuters",
+        "France 24",
+        "The Defense Post"
+      ],
+      "hashtags": [
+        "#Germany",
+        "#GermanEconomy",
+        "#Berlin"
+      ],
+      "blurb": "Germany has passed a record budget featuring 210 billion euros in new borrowing. The country that spent a decade lecturing others on balanced budgets is now borrowing on a historic scale. History truly has a sense of humour.",
+      "tiktok_line": "The ultimate budget lecturers are now borrowing 210 billion euros.",
+      "youtube_title": "Germany's Record 210 Billion Euro Borrowing Budget",
+      "id": 3,
+      "quote": "The frugals who once policed everyone else's spending have become the biggest spenders in the room. History has a sense of humour, and it is not a gentle one.",
+      "clip_text": "Germany, meanwhile, has passed a record budget for next year, with borrowing of two hundred and ten billion euros. Two hundred and ten billion. The country that spent a decade lecturing the rest of Europe about balanced budgets is now borrowing on a historic scale to pay for defence and investment, and nobody in Berlin seems embarrassed about it. The frugals who once policed everyone else's spending have become the biggest spenders in the room. History has a sense of humour, and it is not a gentle one."
+    },
+    {
+      "country": "Markets",
+      "flag": "📈",
+      "kicker": "MARKETS",
+      "headline": "The euro slides to a twenty-month low as currency markets react.",
+      "dek": "The euro fell below $1.09, reaching a 20-month low after declining roughly 2.7 percent in November.",
+      "stats": [
+        {
+          "value": "$1.09",
+          "label": "Euro exchange rate"
+        },
+        {
+          "value": "3.9%",
+          "label": "Flash inflation forecast"
+        }
+      ],
+      "quote_sentences": [
+        62,
+        62
+      ],
+      "clip_sentences": [
+        58,
+        61
+      ],
+      "outlets": [
+        "FOREX.com",
+        "www.tmgm.com",
+        "FXStreet",
+        "FXEmpire"
+      ],
+      "hashtags": [
+        "#Euro",
+        "#Forex",
+        "#EuropeanEconomy"
+      ],
+      "blurb": "The euro slipped below $1.09, hitting its weakest point in roughly twenty months following a rough November. With inflation forecasts hovering around 3.9 percent, the currency of a continent that cannot agree on much is drifting lower.",
+      "tiktok_line": "The euro just hit a twenty-month low. Nobody has a plan.",
+      "youtube_title": "The Euro Drops to a Twenty-Month Low",
+      "id": 4,
+      "quote": "The currency of a continent that cannot agree on a budget, cannot agree on Ukraine, and cannot agree on who pays for what, is drifting lower, and nobody in Frankfurt or Brussels seems to have a plan to turn it round.",
+      "clip_text": "The markets have noticed all of this. The euro spent Monday below one dollar nine, its weakest in about twenty months, after shedding about two point seven percent in November. Today brings the eurozone flash inflation reading, forecast at three point nine percent against four percent in October, and the European Central Bank meets on the seventeenth of December, with a hike to two point seven five percent priced at above ninety percent. German inflation came in at two point six percent, below forecast, and the French and Spanish numbers undershot too."
+    }
+  ],
+  "clips": {
+    "1": {
+      "file": "story1_audiogram.mp4",
+      "start": 157.9,
+      "end": 200.74,
+      "seconds": 42.8,
+      "aligned": true
+    },
+    "2": {
+      "file": "story2_audiogram.mp4",
+      "start": 66.03,
+      "end": 86.31,
+      "seconds": 20.3,
+      "aligned": true
+    }
+  },
+  "posts": [
+    {
+      "id": "carousel",
+      "kind": "carousel",
+      "story": null,
+      "time": "07:30",
+      "assets": [
+        "carousel_00_cover.png",
+        "carousel_01_spain.png",
+        "carousel_02_france.png",
+        "carousel_03_germany.png",
+        "carousel_04_markets.png",
+        "carousel_99_cta.png"
+      ],
+      "caption": {
+        "instagram": "Here is what happens when Europe refuses to agree on the basics. ⬅️ Swipe for today in Europe.\n\n1. 🇪🇸 Spain votes right as Brussels watches a changing of the guard.\n2. 🇫🇷 France downs tools as strikes hit a stagnant economy.\n3. 🇩🇪 Germany borrows big with a record budget of 210 billion euros.\n4. 📈 The euro slides to a twenty-month low as currency markets react.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: BBC, Euronews.com, FOREX.com, FXEmpire, FXStreet, France 24, FrenchEntrée, Reuters, Riviera Radio, The Defense Post, The Guardian, The New York Times, connexionfrance, www.tmgm.com.\n\n#Spain #SpainElection #France #FrenchStrike #Germany #GermanEconomy #Euro #Forex #EuroOnTheRocks #Europe",
+        "facebook": "The Day France Downed Tools: Spain shifts right, France strikes, and the euro drops.\n\n🇪🇸 The People's Party won 134 seats and Vox secured 52, giving the right bloc a working majority.\n🇫🇷 France's statutory minimum wage rose by 1.6 percent to 1,502 euros per month.\n🇩🇪 Germany passed next year's federal budget with 210 billion euros in borrowing for defense and investment.\n📈 The euro fell below $1.09, reaching a 20-month low after declining roughly 2.7 percent in November.\n\n🎧 Listen: https://open.spotify.com/episode/29M12xUJxkaTIJCZdVRZBM\n\nAI-generated newscast about real news. Sources: BBC, Euronews.com, FOREX.com, FXEmpire, FXStreet, France 24, FrenchEntrée, Reuters, Riviera Radio, The Defense Post, The Guardian, The New York Times, connexionfrance, www.tmgm.com."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-01T18:58:33.068930+00:00"
+    },
+    {
+      "id": "reel_1",
+      "kind": "reel",
+      "story": 1,
+      "time": "12:30",
+      "assets": [
+        "story1_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇪🇸 Spain votes right as Brussels watches a changing of the guard.\n\nSpain's recent election produced a government nobody in Brussels wanted to see, with the right bloc securing a working majority of 186 seats. Vox has already opened the bidding with demands for deportations. Voters keep telling Brussels the same thing, and Brussels keeps pretending not to hear.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: The Guardian, The New York Times, BBC.\n\n#Spain #SpainElection #EuropeanPolitics #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇪🇸 Spain votes right as Brussels watches a changing of the guard.\n\nSpain's recent election produced a government nobody in Brussels wanted to see, with the right bloc securing a working majority of 186 seats. Vox has already opened the bidding with demands for deportations. Voters keep telling Brussels the same thing, and Brussels keeps pretending not to hear.\n\n🎧 Full episode: https://open.spotify.com/episode/29M12xUJxkaTIJCZdVRZBM\n\nAI-generated newscast about real news. Sources: The Guardian, The New York Times, BBC.",
+        "tiktok": "Spain just shifted right, and Brussels is pretending not to notice. Full episode: link in bio. AI-generated newscast about real news. Sources: The Guardian, The New York Times, BBC. #Spain #SpainElection #EuropeanPolitics #EuroOnTheRocks #Europe",
+        "youtube_title": "Spain's Election Shakes Up Brussels #Shorts",
+        "youtube_description": "The People's Party won 134 seats and Vox secured 52, giving the right bloc a working majority.\n\nFull episode: https://open.spotify.com/episode/29M12xUJxkaTIJCZdVRZBM\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: The Guardian, The New York Times, BBC.\n\n#Shorts #Spain #SpainElection #EuropeanPolitics #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-01T19:58:33.068930+00:00"
+    },
+    {
+      "id": "quote_2",
+      "kind": "quote",
+      "story": 2,
+      "time": "17:00",
+      "assets": [
+        "story2_quote_square.png"
+      ],
+      "caption": {
+        "instagram": "🇫🇷 France downs tools as strikes hit a stagnant economy.\n\nFrance's statutory minimum wage rose by 1.6 percent to 1,502 euros per month.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Riviera Radio, connexionfrance, FrenchEntrée.\n\n#France #FrenchStrike #Paris #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "“Wages up one point six, gas up five point eight. You do not need a degree in economics to see why the streets are full.”\n\nFrance's statutory minimum wage rose by 1.6 percent to 1,502 euros per month.\n\n🎧 https://open.spotify.com/episode/29M12xUJxkaTIJCZdVRZBM\n\nAI-generated newscast about real news. Sources: Riviera Radio, connexionfrance, FrenchEntrée."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-01T20:58:33.068930+00:00"
+    },
+    {
+      "id": "reel_2",
+      "kind": "reel",
+      "story": 2,
+      "time": "19:30",
+      "assets": [
+        "story2_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇫🇷 France downs tools as strikes hit a stagnant economy.\n\nFrance is facing widespread disruption as public workers down tools over frozen pay and rising costs. Meanwhile, the statutory minimum wage rose by just 1.6 percent to 1,502 euros. You do not need a degree in economics to see why the streets are full.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Riviera Radio, connexionfrance, FrenchEntrée.\n\n#France #FrenchStrike #Paris #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇫🇷 France downs tools as strikes hit a stagnant economy.\n\nFrance is facing widespread disruption as public workers down tools over frozen pay and rising costs. Meanwhile, the statutory minimum wage rose by just 1.6 percent to 1,502 euros. You do not need a degree in economics to see why the streets are full.\n\n🎧 Full episode: https://open.spotify.com/episode/29M12xUJxkaTIJCZdVRZBM\n\nAI-generated newscast about real news. Sources: Riviera Radio, connexionfrance, FrenchEntrée.",
+        "tiktok": "Wages up one point six, gas up five point eight. Surprise! Full episode: link in bio. AI-generated newscast about real news. Sources: Riviera Radio, connexionfrance, FrenchEntrée. #France #FrenchStrike #Paris #EuroOnTheRocks #Europe",
+        "youtube_title": "France Downed Tools: Strikes and Stagnant Wages #Shorts",
+        "youtube_description": "France's statutory minimum wage rose by 1.6 percent to 1,502 euros per month.\n\nFull episode: https://open.spotify.com/episode/29M12xUJxkaTIJCZdVRZBM\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Riviera Radio, connexionfrance, FrenchEntrée.\n\n#Shorts #France #FrenchStrike #Paris #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-01T21:58:33.068930+00:00"
+    }
+  ],
+  "files": {
+    "carousel_00_cover": "carousel_00_cover.png",
+    "carousel_01": "carousel_01_spain.png",
+    "card_1": "story1_card_vertical.png",
+    "quote_1": "story1_quote_square.png",
+    "carousel_02": "carousel_02_france.png",
+    "card_2": "story2_card_vertical.png",
+    "quote_2": "story2_quote_square.png",
+    "carousel_03": "carousel_03_germany.png",
+    "card_3": "story3_card_vertical.png",
+    "quote_3": "story3_quote_square.png",
+    "carousel_04": "carousel_04_markets.png",
+    "card_4": "story4_card_vertical.png",
+    "quote_4": "story4_quote_square.png",
+    "carousel_99_cta": "carousel_99_cta.png",
+    "reel_1": "story1_audiogram.mp4",
+    "reel_2": "story2_audiogram.mp4"
+  },
+  "hosted": true,
+  "drive_folder": "https://drive.google.com/drive/folders/1L3iKcTZWQ9CxFjBf3aDSFdLbdBg8EKZg"
+}
