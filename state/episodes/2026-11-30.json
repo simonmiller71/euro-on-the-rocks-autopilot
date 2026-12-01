@@ -1,0 +1,337 @@
+{
+  "day": "2026-11-30",
+  "title": "Sad Night in Madrid",
+  "spotify_url": "https://open.spotify.com/episode/7zPtpPBeTnhbaaSkWw4VLT",
+  "plan_source": "gemini",
+  "factcheck_status": "ok",
+  "factcheck_problems": [],
+  "stories": [
+    {
+      "country": "Spain",
+      "flag": "🇪🇸",
+      "kicker": "MADRID SHIFT",
+      "headline": "Spain ends eight years of Sanchez as the right claims a majority",
+      "dek": "Voters ended eight years of Pedro Sanchez, handing the conservative Popular Party 132 seats and Vox 52 seats.",
+      "stats": [
+        {
+          "value": "132",
+          "label": "PP seats"
+        },
+        {
+          "value": "116",
+          "label": "Socialist seats"
+        },
+        {
+          "value": "52",
+          "label": "Vox seats"
+        }
+      ],
+      "quote_sentences": [
+        24,
+        24
+      ],
+      "clip_sentences": [
+        4,
+        10
+      ],
+      "outlets": [
+        "The Guardian",
+        "Financial Times",
+        "BBC",
+        "Reuters"
+      ],
+      "hashtags": [
+        "#Spain",
+        "#SpainElection",
+        "#Madrid"
+      ],
+      "blurb": "Spain has voted out Pedro Sanchez after eight years, with the conservative Popular Party and Vox securing a governing majority. Brussels managed the impressive feat of congratulating the election result while pretending half of it didn't happen.",
+      "tiktok_line": "Brussels just congratulated an election result while pretending half of it didn't happen.",
+      "youtube_title": "Spain Votes Out Sanchez as the Right Secures Majority",
+      "id": 1,
+      "quote": "Brussels has a gift for congratulating an election result while pretending half of it did not happen.",
+      "clip_text": "Let us start in Madrid, because Madrid has just changed the map. On Sunday, nearly eighty percent of Spanish voters turned out, the highest in years, and they ended eight years of Pedro Sanchez. The conservative Popular Party, led by Alberto Nunez Feijoo, won one hundred thirty two seats. The Socialists fell to one hundred sixteen. And Vox, the party the polite classes in Brussels spent years pretending did not exist, won fifty two seats, nineteen more than last time. Add the two seats of their Navarrese allies and the right commands one hundred eighty six seats in a chamber of three hundred fifty, ten more than the one hundred seventy six needed for a majority. Sanchez conceded within hours."
+    },
+    {
+      "country": "Albania",
+      "flag": "🇦🇱",
+      "kicker": "TIRANA UNREST",
+      "headline": "Protesters storm Tirana central bank and torch campus buildings",
+      "dek": "Violent protests against Prime Minister Edi Rama entered a second day as demonstrators stormed the central bank and set fire to a campus.",
+      "stats": [
+        {
+          "value": "2013",
+          "label": "Rama in power"
+        },
+        {
+          "value": "73",
+          "label": "Total injured"
+        }
+      ],
+      "quote_sentences": [
+        43,
+        43
+      ],
+      "clip_sentences": [
+        32,
+        40
+      ],
+      "outlets": [
+        "POLITICO.eu",
+        "albania daily news",
+        "Bloomberg"
+      ],
+      "hashtags": [
+        "#Albania",
+        "#Tirana",
+        "#Protests"
+      ],
+      "blurb": "Protests in Tirana turned increasingly violent over the weekend, with demonstrators storming the central bank and torching a College of Europe campus. Brussels responded by calling the chaos proof that democracy is working.",
+      "tiktok_line": "Brussels called a burning central bank proof that democracy is working.",
+      "youtube_title": "Tirana Protests Turn Violent as Central Bank is Stormed",
+      "id": 2,
+      "quote": "That is a brave thing to say about a weekend in which a central bank was stormed and a campus was torched, but then Brussels has always had a talent for describing a fire as a fireplace.",
+      "clip_text": "Meanwhile, in Tirana, the second day was worse than the first. On Saturday, the Flamingo movement turned violent on Independence Day, with tens of thousands demanding that Prime Minister Edi Rama resign. On Sunday, they came back. Protesters stormed the central bank and smashed its windows. They threw stones and fireworks and petrol bombs at the ministries of the environment, transport and the interior. They seized two police drones and destroyed them. The College of Europe campus was looted and set on fire. Sixty one people needed medical treatment on Saturday, and twelve more were injured on Sunday, including an opposition member of parliament, Kliti Hoti, who was hit in the back by a rubber bullet. The officer who fired it has been suspended."
+    },
+    {
+      "country": "France",
+      "flag": "🇫🇷",
+      "kicker": "FRENCH STRIKES",
+      "headline": "Millions of French workers walk out as unions reject government crumbs",
+      "dek": "Eight French unions bring out millions of public and private sector workers in a massive national day of action.",
+      "stats": [
+        {
+          "value": "5.8M",
+          "label": "Target workers"
+        },
+        {
+          "value": "1,502€",
+          "label": "New minimum wage"
+        }
+      ],
+      "quote_sentences": [
+        55,
+        56
+      ],
+      "clip_sentences": [
+        47,
+        51
+      ],
+      "outlets": [
+        "connexionfrance",
+        "The Local France",
+        "Bloomberg.com"
+      ],
+      "hashtags": [
+        "#France",
+        "#FrenchStrike",
+        "#Paris"
+      ],
+      "blurb": "France is grinding to a halt as eight unions bring out millions of public workers in a massive national strike. It's a classic French standoff between a government that can't pay more and unions refusing less.",
+      "tiktok_line": "France is coming to a halt because nobody can agree on the math.",
+      "youtube_title": "Millions of French Workers Walk Out in National Strike",
+      "id": 3,
+      "quote": "The French have a word for this sort of thing. Actually, the French have several words for it, most of them unprintable.",
+      "clip_text": "And France, never one to be left out, is about to stop work. Tomorrow, Tuesday the first of December, eight unions will bring out five point eight million public workers in the fourth national day of action since September. The talks with Prime Minister Sebastien Lecornu on Friday failed, the unions say the government offers crumbs, and they have now widened the call to private sector workers, retirees and students. Between forty thousand and eighty thousand people are expected in Paris alone, and up to three hundred thousand across France. The dispute is about the index point, the little number that sets the pay of every public servant in France, frozen now for a fourth year running."
+    },
+    {
+      "country": "Markets",
+      "flag": "📈",
+      "kicker": "EURO SLIDE",
+      "headline": "Euro slips toward multi-month lows as rate hikes loom",
+      "dek": "The euro hovers near 1.09 against the dollar amid growing reports of a technical recession in France.",
+      "stats": [
+        {
+          "value": "1.09",
+          "label": "Euro/USD rate"
+        },
+        {
+          "value": "2.75%",
+          "label": "Expected ECB rate"
+        }
+      ],
+      "quote_sentences": [
+        57,
+        57
+      ],
+      "clip_sentences": [
+        57,
+        61
+      ],
+      "outlets": [
+        "Financial Times",
+        "FXStreet",
+        "Morningstar"
+      ],
+      "hashtags": [
+        "#Euro",
+        "#Economy",
+        "#Markets"
+      ],
+      "blurb": "The euro continues to slide toward multi-month lows as markets digest reports of a technical recession in France. Central banks are lining up to hike rates just as political friction mounts across the continent.",
+      "tiktok_line": "The euro is sliding and central banks are ready to hike rates again.",
+      "youtube_title": "Euro Slips Near Multi-Month Lows as Rate Hikes Loom",
+      "id": 4,
+      "quote": "Now the markets, and the markets are not in a forgiving mood.",
+      "clip_text": "Now the markets, and the markets are not in a forgiving mood. The euro is hovering around one dollar nine, near its weakest in about nineteen months, after falling roughly two and a half percent across November. The dollar index sits above one hundred four, near a nineteen month high. Word is spreading that France has slipped into a technical recession, and the European Central Bank is expected to raise its deposit rate to two point seven five percent on the seventeenth of December, while the American Federal Reserve is expected to raise its own rate to between four and four point two five percent on the ninth. Christine Lagarde testifies before the European Parliament today, and German inflation figures land later today, with eurozone inflation to follow on Tuesday."
+    }
+  ],
+  "clips": {},
+  "posts": [
+    {
+      "id": "carousel",
+      "kind": "carousel",
+      "story": null,
+      "time": "07:30",
+      "assets": [
+        "carousel_00_cover.png",
+        "carousel_01_madrid-shift.png",
+        "carousel_02_tirana-unrest.png",
+        "carousel_03_french-strikes.png",
+        "carousel_04_euro-slide.png",
+        "carousel_99_cta.png"
+      ],
+      "caption": {
+        "instagram": "Pour something strong. This daily look at Europe's political tremors needs it. ⬅️ Swipe for today in Europe.\n\n1. 🇪🇸 Spain ends eight years of Sanchez as the right claims a majority\n2. 🇦🇱 Protesters storm Tirana central bank and torch campus buildings\n3. 🇫🇷 Millions of French workers walk out as unions reject government crumbs\n4. 📈 Euro slips toward multi-month lows as rate hikes loom\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: BBC, Bloomberg, Bloomberg.com, FXStreet, Financial Times, Morningstar, POLITICO.eu, Reuters, The Guardian, The Local France, albania daily news, connexionfrance.\n\n#Spain #SpainElection #Albania #Tirana #France #FrenchStrike #Euro #Economy #EuroOnTheRocks #Europe",
+        "facebook": "Sad Night in Madrid: Spain voted. Albania burns. France strikes. Brussels pretends.\n\n🇪🇸 Voters ended eight years of Pedro Sanchez, handing the conservative Popular Party 132 seats and Vox 52 seats.\n🇦🇱 Violent protests against Prime Minister Edi Rama entered a second day as demonstrators stormed the central bank and set fire to a campus.\n🇫🇷 Eight French unions bring out millions of public and private sector workers in a massive national day of action.\n📈 The euro hovers near 1.09 against the dollar amid growing reports of a technical recession in France.\n\n🎧 Listen: https://open.spotify.com/episode/7zPtpPBeTnhbaaSkWw4VLT\n\nAI-generated newscast about real news. Sources: BBC, Bloomberg, Bloomberg.com, FXStreet, Financial Times, Morningstar, POLITICO.eu, Reuters, The Guardian, The Local France, albania daily news, connexionfrance."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-01T06:30:00+00:00"
+    },
+    {
+      "id": "reel_1",
+      "kind": "story_card",
+      "story": 1,
+      "time": "12:30",
+      "assets": [
+        "story1_card_vertical.png"
+      ],
+      "caption": {
+        "instagram": "🇪🇸 Spain ends eight years of Sanchez as the right claims a majority\n\nSpain has voted out Pedro Sanchez after eight years, with the conservative Popular Party and Vox securing a governing majority. Brussels managed the impressive feat of congratulating the election result while pretending half of it didn't happen.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: The Guardian, Financial Times, BBC, Reuters.\n\n#Spain #SpainElection #Madrid #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇪🇸 Spain ends eight years of Sanchez as the right claims a majority\n\nSpain has voted out Pedro Sanchez after eight years, with the conservative Popular Party and Vox securing a governing majority. Brussels managed the impressive feat of congratulating the election result while pretending half of it didn't happen.\n\n🎧 Full episode: https://open.spotify.com/episode/7zPtpPBeTnhbaaSkWw4VLT\n\nAI-generated newscast about real news. Sources: The Guardian, Financial Times, BBC, Reuters.",
+        "tiktok": "Brussels just congratulated an election result while pretending half of it didn't happen. Full episode: link in bio. AI-generated newscast about real news. Sources: The Guardian, Financial Times, BBC, Reuters. #Spain #SpainElection #Madrid #EuroOnTheRocks #Europe",
+        "youtube_title": "Spain Votes Out Sanchez as the Right Secures Majority #Shorts",
+        "youtube_description": "Voters ended eight years of Pedro Sanchez, handing the conservative Popular Party 132 seats and Vox 52 seats.\n\nFull episode: https://open.spotify.com/episode/7zPtpPBeTnhbaaSkWw4VLT\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: The Guardian, Financial Times, BBC, Reuters.\n\n#Shorts #Spain #SpainElection #Madrid #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "skipped",
+          "reason": "video only"
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-01T11:30:00+00:00"
+    },
+    {
+      "id": "quote_2",
+      "kind": "quote",
+      "story": 2,
+      "time": "17:00",
+      "assets": [
+        "story2_quote_square.png"
+      ],
+      "caption": {
+        "instagram": "🇦🇱 Protesters storm Tirana central bank and torch campus buildings\n\nViolent protests against Prime Minister Edi Rama entered a second day as demonstrators stormed the central bank and set fire to a campus.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: POLITICO.eu, albania daily news, Bloomberg.\n\n#Albania #Tirana #Protests #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "“That is a brave thing to say about a weekend in which a central bank was stormed and a campus was torched, but then Brussels has always had a talent for describing a fire as a fireplace.”\n\nViolent protests against Prime Minister Edi Rama entered a second day as demonstrators stormed the central bank and set fire to a campus.\n\n🎧 https://open.spotify.com/episode/7zPtpPBeTnhbaaSkWw4VLT\n\nAI-generated newscast about real news. Sources: POLITICO.eu, albania daily news, Bloomberg."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-01T16:00:00+00:00"
+    },
+    {
+      "id": "reel_2",
+      "kind": "story_card",
+      "story": 2,
+      "time": "19:30",
+      "assets": [
+        "story2_card_vertical.png"
+      ],
+      "caption": {
+        "instagram": "🇦🇱 Protesters storm Tirana central bank and torch campus buildings\n\nProtests in Tirana turned increasingly violent over the weekend, with demonstrators storming the central bank and torching a College of Europe campus. Brussels responded by calling the chaos proof that democracy is working.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: POLITICO.eu, albania daily news, Bloomberg.\n\n#Albania #Tirana #Protests #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇦🇱 Protesters storm Tirana central bank and torch campus buildings\n\nProtests in Tirana turned increasingly violent over the weekend, with demonstrators storming the central bank and torching a College of Europe campus. Brussels responded by calling the chaos proof that democracy is working.\n\n🎧 Full episode: https://open.spotify.com/episode/7zPtpPBeTnhbaaSkWw4VLT\n\nAI-generated newscast about real news. Sources: POLITICO.eu, albania daily news, Bloomberg.",
+        "tiktok": "Brussels called a burning central bank proof that democracy is working. Full episode: link in bio. AI-generated newscast about real news. Sources: POLITICO.eu, albania daily news, Bloomberg. #Albania #Tirana #Protests #EuroOnTheRocks #Europe",
+        "youtube_title": "Tirana Protests Turn Violent as Central Bank is Stormed #Shorts",
+        "youtube_description": "Violent protests against Prime Minister Edi Rama entered a second day as demonstrators stormed the central bank and set fire to a campus.\n\nFull episode: https://open.spotify.com/episode/7zPtpPBeTnhbaaSkWw4VLT\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: POLITICO.eu, albania daily news, Bloomberg.\n\n#Shorts #Albania #Tirana #Protests #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "skipped",
+          "reason": "video only"
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-01T18:30:00+00:00"
+    }
+  ],
+  "files": {
+    "carousel_00_cover": "carousel_00_cover.png",
+    "carousel_01": "carousel_01_madrid-shift.png",
+    "card_1": "story1_card_vertical.png",
+    "quote_1": "story1_quote_square.png",
+    "carousel_02": "carousel_02_tirana-unrest.png",
+    "card_2": "story2_card_vertical.png",
+    "quote_2": "story2_quote_square.png",
+    "carousel_03": "carousel_03_french-strikes.png",
+    "card_3": "story3_card_vertical.png",
+    "quote_3": "story3_quote_square.png",
+    "carousel_04": "carousel_04_euro-slide.png",
+    "card_4": "story4_card_vertical.png",
+    "quote_4": "story4_quote_square.png",
+    "carousel_99_cta": "carousel_99_cta.png"
+  },
+  "hosted": true,
+  "drive_folder": "https://drive.google.com/drive/folders/1yhuw9xZpJALdDJKeMlaUIWmX4bNS6i8G"
+}
