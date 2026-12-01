@@ -114,8 +114,12 @@ def build_plan(t: Transcript, fc: dict, llm: Gemini, cfg: dict) -> dict:
             words_min=int(cmin * WORDS_PER_SECOND), words_max=int(cmax * WORDS_PER_SECOND))
         try:
             plan = llm.generate_json(prompt, system=SYSTEM)
+            if isinstance(plan, list):
+                plan = {"stories": plan}
             plan["source"] = "gemini"
-        except (LLMUnavailable, ValueError) as e:
+            if not isinstance(plan.get("stories"), list):
+                raise ValueError("plan has no stories list")
+        except (LLMUnavailable, ValueError, AttributeError, TypeError) as e:
             log.warning("Editorial LLM failed, using heuristic plan: %s", e)
     if not plan or not plan.get("stories"):
         plan = heuristic_plan(t, sents, cfg)
@@ -260,11 +264,13 @@ def review(items: dict[str, str], fc: dict, llm: Gemini) -> dict[str, dict]:
     try:
         res = llm.generate_json(REVIEW_PROMPT.format(problems=plist, items=ilist), temperature=0)
         out = {k: {"hold": False, "reason": ""} for k in items}
-        for it in res.get("items", []):
+        for it in (res.get("items", []) if isinstance(res, dict) else res):
+            if not isinstance(it, dict):
+                continue
             if it.get("id") in out and it.get("repeats_wrong_claim"):
                 out[it["id"]] = {"hold": True, "reason": it.get("which", "")}
         return out
-    except (LLMUnavailable, ValueError) as e:
+    except (LLMUnavailable, ValueError, AttributeError, TypeError) as e:
         log.warning("Review step failed: %s", e)
         return {k: {"hold": None, "reason": "review unavailable"} for k in items}
 

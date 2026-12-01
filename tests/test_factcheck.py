@@ -47,3 +47,15 @@ def test_run_news_factcheck():
     assert len(probs) == 1 and probs[0]["verdict"] == "outdated"
     assert probs[0]["evidence"][0]["outlet"] == "CNN"
     assert "OUTDATED" in factcheck.to_markdown(fc)
+
+
+class ListLLM(FakeLLM):
+    def generate_json(self, prompt, system=None, temperature=0.6):
+        out = super().generate_json(prompt, system, temperature)
+        return out["claims"] if "search query" not in prompt else out  # judge answers with a bare list
+
+
+def test_judge_answers_with_bare_list():
+    t = parse((FX / NAME).read_text(), NAME)
+    fc = factcheck.run(t, ListLLM(), search=lambda q: factcheck.parse_news_rss(RSS))
+    assert fc["status"] == "ok" and len(factcheck.problems(fc)) == 1

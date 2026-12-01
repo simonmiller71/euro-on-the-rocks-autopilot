@@ -119,6 +119,14 @@ def outlet_name(url_or_title: str) -> str:
 
 
 def run(t: Transcript, llm: Gemini, n_claims: int = 12, search=search_news) -> dict:
+    try:
+        return _run(t, llm, n_claims, search)
+    except Exception as e:  # never let the fact-check crash the day's pack
+        log.exception("Fact-check crashed")
+        return {"status": "unavailable", "reason": f"fact-check error: {e}"[:300], "claims": []}
+
+
+def _run(t: Transcript, llm: Gemini, n_claims: int, search) -> dict:
     if not llm.available:
         return {"status": "unavailable", "reason": "GEMINI_API_KEY not set", "claims": []}
     try:
@@ -148,7 +156,15 @@ def run(t: Transcript, llm: Gemini, n_claims: int = 12, search=search_news) -> d
     except (LLMUnavailable, ValueError) as e:
         log.warning("Fact-check failed: %s", e)
         return {"status": "unavailable", "reason": str(e)[:300], "claims": []}
-    verdicts = {int(j.get("n", 0)): j for j in judged.get("claims", []) if isinstance(j, dict)}
+    if isinstance(judged, dict):
+        judged = judged.get("claims", [])
+    verdicts = {}
+    for k, j in enumerate(judged or [], 1):
+        if isinstance(j, dict):
+            try:
+                verdicts[int(j.get("n", k))] = j
+            except (TypeError, ValueError):
+                verdicts[k] = j
     clean = []
     for i, c in enumerate(claims, 1):
         j = verdicts.get(i, {})
