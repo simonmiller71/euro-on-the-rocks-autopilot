@@ -43,27 +43,28 @@ class Gemini:
         if not self.key:
             raise LLMUnavailable("GEMINI_API_KEY is not set")
         last = None
-        for model in self.models:
-            for attempt in range(3):
+        models = list(self.models)
+        for rnd in range(4):  # rounds over all models: a busy (503) or rate-limited model is skipped for now
+            for model in list(models):
                 try:
                     r = requests.post(API.format(model=model), params={"key": self.key},
                                       json=body, timeout=180)
                 except requests.RequestException as e:
-                    last = str(e)
-                    time.sleep(5 * (attempt + 1))
+                    last = f"{model}: {e}"
                     continue
                 if r.status_code == 200:
                     data = r.json()
                     if data.get("candidates"):
                         return data, model
                     last = f"{model}: empty response {str(data)[:300]}"
-                    break
-                last = f"{model}: HTTP {r.status_code} {r.text[:300]}"
-                if r.status_code in (429, 500, 502, 503, 504):
-                    time.sleep(15 * (attempt + 1))
                     continue
-                break  # 400/403/404: try next model
-            log.warning("Gemini model failed, trying next: %s", last)
+                last = f"{model}: HTTP {r.status_code} {r.text[:200]}"
+                log.warning("Gemini %s", last.split("\n")[0][:160])
+                if r.status_code not in (429, 500, 502, 503, 504):
+                    models.remove(model)  # unknown or retired model id: stop trying it
+            if not models:
+                break
+            time.sleep(20 * (rnd + 1))
         raise LLMUnavailable(last or "no model answered")
 
     @staticmethod

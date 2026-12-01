@@ -12,6 +12,7 @@ import email.utils
 import html
 import logging
 import re
+import time
 import xml.etree.ElementTree as ET
 from urllib.parse import urlparse
 
@@ -127,6 +128,7 @@ def run(t: Transcript, llm: Gemini, n_claims: int = 12, search=search_news) -> d
                   if isinstance(c, dict) and c.get("claim")][:n_claims]
         reports, seen = [], set()
         for c in claims:
+            time.sleep(2)  # be polite to the free news feed
             c["refs"] = []
             for rep in search(str(c.get("query") or c["claim"])[:120]):
                 if rep["url"] in seen:

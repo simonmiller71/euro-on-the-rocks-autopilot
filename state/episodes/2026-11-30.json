@@ -197,12 +197,14 @@
       },
       "platforms": {
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "skipped",
+          "attempts": 0,
+          "reason": "first live test, not posted"
         },
         "facebook": {
-          "status": "pending",
-          "attempts": 0
+          "status": "skipped",
+          "attempts": 0,
+          "reason": "first live test, not posted"
         }
       },
       "review": {
@@ -228,12 +230,14 @@
       },
       "platforms": {
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "skipped",
+          "attempts": 0,
+          "reason": "first live test, not posted"
         },
         "facebook": {
-          "status": "pending",
-          "attempts": 0
+          "status": "skipped",
+          "attempts": 0,
+          "reason": "first live test, not posted"
         },
         "youtube": {
           "status": "skipped",
@@ -263,12 +267,14 @@
       },
       "platforms": {
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "skipped",
+          "attempts": 0,
+          "reason": "first live test, not posted"
         },
         "facebook": {
-          "status": "pending",
-          "attempts": 0
+          "status": "skipped",
+          "attempts": 0,
+          "reason": "first live test, not posted"
         }
       },
       "review": {
@@ -294,12 +300,14 @@
       },
       "platforms": {
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "skipped",
+          "attempts": 0,
+          "reason": "first live test, not posted"
         },
         "facebook": {
-          "status": "pending",
-          "attempts": 0
+          "status": "skipped",
+          "attempts": 0,
+          "reason": "first live test, not posted"
         },
         "youtube": {
           "status": "skipped",

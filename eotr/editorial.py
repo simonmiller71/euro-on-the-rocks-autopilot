@@ -39,7 +39,7 @@ social appeal (not episode order). Return ONLY JSON:
     {{
       "country": "Spain",
       "flag": "single flag emoji, or 🇪🇺 for EU-wide, 📈 for markets",
-      "kicker": "SHORT LABEL IN CAPS, max 3 words, e.g. SPAIN or MARKETS",
+      "kicker": "THE COUNTRY NAME IN CAPS, e.g. SPAIN; or EU or MARKETS for non-country stories",
       "headline": "max 12 words in the show's dry voice, factually safe",
       "dek": "one factual sentence, max 25 words, using corrected facts",
       "stats": [{{"value": "132", "label": "seats for the PP"}}],
@@ -65,6 +65,7 @@ Rules:
 - stats: 0 to 3 hard numbers that are confirmed or corrected by the fact-check. Short labels.
 - seats_chart only for election results with confirmed seat numbers; otherwise null. The parties
   you list are drawn; the rest is shown as "Others".
+- Keep tenses exact: events scheduled for later (strikes, votes, meetings) stay in the future tense.
 - Never invent facts, quotes or outlets that are not in the transcript or the fact-check.
 """
 
