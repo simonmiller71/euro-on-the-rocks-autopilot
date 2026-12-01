@@ -203,7 +203,10 @@ def press_headline(story: dict, fc: dict) -> dict | None:
         if not title or not r.get("outlet") or not 25 <= len(title) <= 140:
             return
         low = title.lower()
-        score = bonus + len(words & set(re.findall(r"[a-z]{5,}", low))) * 0.6
+        overlap = len((words - {country}) & set(re.findall(r"[a-z]{5,}", low)))
+        if overlap < 2:  # must be about this story, not just the same country
+            return
+        score = bonus + overlap * 0.6
         if country and country in low:
             score += 2
         if r["outlet"].lower() in wanted:
