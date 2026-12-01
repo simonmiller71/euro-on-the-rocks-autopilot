@@ -1,0 +1,352 @@
+"""Daily pipeline: new transcript -> fact-check -> plan -> images, clips, captions
+-> pack in Drive -> scheduled posts -> publish when due."""
+from __future__ import annotations
+
+import datetime as dt
+import json
+import logging
+import shutil
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+from . import audiogram, captions, editorial, factcheck, hosting, render
+from .config import ROOT, have, load_config
+from .llm import Gemini
+from .transcript import Transcript, date_from_filename, parse
+
+log = logging.getLogger(__name__)
+STATE = ROOT / "state" / "episodes"
+OUT = ROOT / "out"
+
+
+# ---------------------------------------------------------------------------
+# Building a pack
+
+def episode_labels(t: Transcript) -> dict:
+    d = t.date
+    return {"title": t.title, "spotify_url": t.spotify_url,
+            "date_short": d.strftime("%a %-d %b").upper(), "date_long": d.strftime("%-d %b %Y"),
+            "day": d.isoformat()}
+
+
+def build_pack(t: Transcript, cfg: dict, out_dir: Path, audio: Path | None = None,
+               plan_override: dict | None = None, fc_override: dict | None = None) -> dict:
+    out_dir.mkdir(parents=True, exist_ok=True)
+    llm = Gemini(cfg["llm"]["models"])
+    ep = episode_labels(t)
+
+    fc = fc_override or factcheck.run(t, llm)
+    (out_dir / "factcheck.md").write_text(factcheck.to_markdown(fc), encoding="utf-8")
+
+    if plan_override:
+        sents, _ = editorial.numbered(t)
+        plan = editorial._sanitise(dict(plan_override), sents, cfg)
+        plan["sentences"] = sents
+        plan.setdefault("source", "override")
+    else:
+        plan = editorial.build_plan(t, fc, llm, cfg)
+    caps = captions.build(plan, ep, cfg)
+    (out_dir / "captions.md").write_text(captions.to_markdown(caps, plan), encoding="utf-8")
+
+    files = render.render_all(plan, ep, out_dir, cfg["show"]["host"])
+
+    clips = {}
+    reel_stories = sorted({s.get("story", 1) for s in cfg["schedule"] if s["kind"] == "reel"})
+    if audio:
+        for sid in reel_stories:
+            if sid > len(plan["stories"]):
+                continue
+            st = plan["stories"][sid - 1]
+            mp4 = out_dir / f"story{sid}_audiogram.mp4"
+            try:
+                info = audiogram.make(audio, files[f"audiogram_bg_{sid}"], t.text, st["clip_text"], mp4)
+                clips[sid] = {"file": mp4.name, **info}
+                files[f"reel_{sid}"] = mp4
+            except Exception as e:  # keep the rest of the pack
+                log.exception("Audiogram %s failed: %s", sid, e)
+    for k in list(files):
+        if k.startswith("audiogram_bg_"):
+            files.pop(k).unlink(missing_ok=True)
+
+    posts = plan_posts(plan, caps, files, cfg)
+    gate(posts, plan, caps, fc, llm, cfg)
+
+    pack = {"day": ep["day"], "title": t.title, "spotify_url": t.spotify_url, "plan_source": plan.get("source"),
+            "factcheck_status": fc.get("status"), "factcheck_problems": factcheck.problems(fc),
+            "stories": [{k: v for k, v in s.items() if k not in ("seats_chart",)} for s in plan["stories"]],
+            "clips": clips, "posts": posts,
+            "files": {k: Path(v).name for k, v in files.items()}}
+    (out_dir / "pack.json").write_text(json.dumps(pack, indent=2, ensure_ascii=False), encoding="utf-8")
+    (out_dir / "README.md").write_text(pack_readme(pack, cfg), encoding="utf-8")
+    return pack
+
+
+def plan_posts(plan: dict, caps: dict, files: dict, cfg: dict) -> list[dict]:
+    posts = []
+    n = len(plan["stories"])
+    for slot in cfg["schedule"]:
+        kind, sid = slot["kind"], slot.get("story")
+        if sid and sid > n:
+            continue
+        if kind == "carousel":
+            pid = "carousel"
+            assets = sorted(Path(v).name for k, v in files.items() if k.startswith("carousel_"))
+            cap = caps["carousel"]
+        elif kind == "reel":
+            pid = f"reel_{sid}"
+            if f"reel_{sid}" in files:
+                assets = [Path(files[f"reel_{sid}"]).name]
+            else:  # no audio: fall back to the vertical card as an image post
+                kind, assets = "story_card", [Path(files[f"card_{sid}"]).name]
+            cap = caps[f"reel_{sid}"]
+        elif kind == "quote":
+            pid, assets, cap = f"quote_{sid}", [Path(files[f"quote_{sid}"]).name], caps[f"quote_{sid}"]
+        elif kind == "story_card":
+            pid, assets, cap = f"card_{sid}", [Path(files[f"card_{sid}"]).name], caps[f"card_{sid}"]
+        else:
+            continue
+        plats = {}
+        for p in slot["platforms"]:
+            pc = cfg["platforms"].get(p, {})
+            if not pc.get("enabled"):
+                plats[p] = {"status": "disabled"}
+            elif p in ("youtube", "tiktok") and kind != "reel":
+                plats[p] = {"status": "skipped", "reason": "video only"}
+            else:
+                plats[p] = {"status": "pending", "attempts": 0}
+        posts.append({"id": pid, "kind": kind, "story": sid, "time": slot["time"], "assets": assets,
+                      "caption": cap, "platforms": plats})
+    return posts
+
+
+def gate(posts: list[dict], plan: dict, caps: dict, fc: dict, llm: Gemini, cfg: dict) -> None:
+    required = cfg["factcheck"]["required"]
+    items = {}
+    for p in posts:
+        s = plan["stories"][p["story"] - 1] if p["story"] else None
+        text = " | ".join(v for v in p["caption"].values())
+        if s:
+            text += f" | headline: {s['headline']} | dek: {s['dek']}"
+            text += f" | audio clip: {s['clip_text']}" if p["kind"] == "reel" else f" | quote: {s['quote']}"
+        else:
+            text += " | " + " | ".join(f"{x['headline']} {x['dek']}" for x in plan["stories"])
+        items[p["id"]] = text
+    verdicts = editorial.review(items, fc, llm) if llm.available else \
+        {k: {"hold": None, "reason": "fact-check unavailable"} for k in items}
+    for p in posts:
+        v = verdicts.get(p["id"], {"hold": None, "reason": "no review"})
+        hold = v["hold"] or (v["hold"] is None and required)
+        p["review"] = v
+        if hold:
+            for st in p["platforms"].values():
+                if st["status"] == "pending":
+                    st.update(status="held", reason=v["reason"] or "fact-check")
+
+
+def pack_readme(pack: dict, cfg: dict) -> str:
+    lines = [f"# {pack['title']} · {pack['day']}", "",
+             f"Episode: {pack.get('spotify_url') or cfg['show']['spotify_show_url']}", "",
+             "## Today's posts", "",
+             f"Times are {cfg['show']['timezone']}. \"held\" posts were not published automatically "
+             "because of the fact-check; post them by hand after a look, or skip them.", "",
+             "| Time | Post | Files | Instagram | Facebook | YouTube | TikTok |", "|---|---|---|---|---|---|---|"]
+    for p in pack["posts"]:
+        st = lambda k: p["platforms"].get(k, {}).get("status", "-")
+        lines.append(f"| {p['time']} | {p['id']} ({p['kind']}) | {', '.join(p['assets'])} | "
+                     f"{st('instagram')} | {st('facebook')} | {st('youtube')} | {st('tiktok')} |")
+    lines += ["", "## Fact-check", ""]
+    if pack["factcheck_status"] != "ok":
+        lines.append("The fact-check could not run today. See factcheck.md.")
+    elif pack["factcheck_problems"]:
+        for c in pack["factcheck_problems"]:
+            lines.append(f"- {c['verdict'].upper()}: {c['claim']} -> {c['correction']}")
+    else:
+        lines.append("No problems found.")
+    lines += ["", "Captions for every platform are in captions.md. Full fact-check in factcheck.md.", ""]
+    return "\n".join(lines)
+
+
+# ---------------------------------------------------------------------------
+# Scheduling and state
+
+def schedule(pack: dict, cfg: dict, now: dt.datetime) -> None:
+    """Gives each post an absolute due time (UTC). Slots already past today are
+    moved to the next free hour, keeping their order."""
+    tz = ZoneInfo(cfg["show"]["timezone"])
+    local_now = now.astimezone(tz)
+    day = local_now.date()
+    nxt = now + dt.timedelta(minutes=5)
+    for p in sorted(pack["posts"], key=lambda x: x["time"]):
+        hh, mm = (int(x) for x in p["time"].split(":"))
+        due = dt.datetime(day.year, day.month, day.day, hh, mm, tzinfo=tz).astimezone(dt.timezone.utc)
+        if due < nxt:
+            due = nxt
+        p["due_utc"] = due.isoformat()
+        nxt = due + dt.timedelta(minutes=60)
+
+
+def state_path(day: str) -> Path:
+    return STATE / f"{day}.json"
+
+
+def load_states() -> list[dict]:
+    STATE.mkdir(parents=True, exist_ok=True)
+    return [json.loads(p.read_text()) for p in sorted(STATE.glob("*.json"))]
+
+
+def save_state(pack: dict) -> None:
+    STATE.mkdir(parents=True, exist_ok=True)
+    state_path(pack["day"]).write_text(json.dumps(pack, indent=2, ensure_ascii=False), encoding="utf-8")
+
+
+# ---------------------------------------------------------------------------
+# Daily run on GitHub Actions
+
+def process_new(cfg: dict, now: dt.datetime) -> list[str]:
+    from .audio import from_drive, from_rss
+    from .drive import Drive
+    if not have("GOOGLE_CLIENT_ID", "GOOGLE_CLIENT_SECRET", "GOOGLE_REFRESH_TOKEN"):
+        log.warning("Google Drive secrets missing; nothing to process")
+        return []
+    drive = Drive()
+    folder = cfg["drive"]["scripts_folder_id"]
+    start = dt.date.fromisoformat(str(cfg["start_date"]))
+    done = {s["day"] for s in load_states()}
+    processed = []
+    for f in drive.list_children(folder, "name contains 'transcript'"):
+        d = date_from_filename(f["name"])
+        if not d or d < start or d.isoformat() in done:
+            continue
+        log.info("New transcript: %s", f["name"])
+        raw = drive.download(f["id"]).decode("utf-8", errors="replace")
+        t = parse(raw, f["name"], cfg["show"]["host"])
+        out_dir = OUT / t.date.isoformat()
+        work = out_dir / ".work"
+        work.mkdir(parents=True, exist_ok=True)
+        audio = from_drive(drive, folder, t.date, work) or from_rss(t.date, t.title, work)
+        if not audio:
+            log.warning("No episode audio found; reels fall back to image cards")
+        pack = build_pack(t, cfg, out_dir, audio)
+        shutil.rmtree(work, ignore_errors=True)
+        # the pack is posted only if it is fresh (not a backlog episode)
+        fresh = (now.date() - t.date).days <= 1
+        if not fresh:
+            for p in pack["posts"]:
+                for st in p["platforms"].values():
+                    if st["status"] == "pending":
+                        st.update(status="skipped", reason="episode older than a day")
+        schedule(pack, cfg, now)
+        media = [out_dir / n for n in pack["files"].values()]
+        pack["hosted"] = hosting.publish_day(pack["day"], media)
+        # Drive pack
+        parent = drive.ensure_folder(cfg["drive"]["packs_folder_name"])
+        day_folder = drive.ensure_folder(pack["day"], parent)
+        for p in sorted(out_dir.iterdir()):
+            if p.is_file() and not p.name.startswith("."):
+                drive.upload(p, day_folder)
+        pack["drive_folder"] = drive.folder_link(day_folder)
+        save_state(pack)
+        processed.append(pack["day"])
+    return processed
+
+
+def publish_due(cfg: dict, now: dt.datetime) -> None:
+    from .publish import tiktok, youtube
+    from .publish.meta import Meta
+    meta = Meta(cfg["meta"]["graph_version"])
+    for pack in load_states():
+        due_posts = [p for p in pack["posts"] if p.get("due_utc")
+                     and dt.datetime.fromisoformat(p["due_utc"]) <= now
+                     and any(s["status"] in ("pending", "error") and s.get("attempts", 0) < 3
+                             for s in p["platforms"].values())]
+        if not due_posts:
+            continue
+        media_dir = OUT / pack["day"]
+        if not media_dir.exists() or not any(media_dir.iterdir()):
+            hosting.fetch_day(pack["day"], media_dir)
+        for p in due_posts:
+            if now - dt.datetime.fromisoformat(p["due_utc"]) > dt.timedelta(hours=18):
+                for st in p["platforms"].values():
+                    if st["status"] in ("pending", "error"):
+                        st.update(status="skipped", reason="too late")
+                continue
+            paths = [media_dir / a for a in p["assets"]]
+            urls = [hosting.raw_url(pack["day"], a) for a in p["assets"]]
+            cap = p["caption"]
+            for plat, st in p["platforms"].items():
+                if st["status"] not in ("pending", "error") or st.get("attempts", 0) >= 3:
+                    continue
+                st["attempts"] = st.get("attempts", 0) + 1
+                try:
+                    if not all(x.exists() for x in paths):
+                        raise RuntimeError("media files missing")
+                    rid = _publish_one(plat, p, paths, urls, cap, cfg, meta, youtube, tiktok)
+                    if rid is None:
+                        st.update(status="pending", reason="credentials not set yet")
+                        st["attempts"] -= 1
+                        continue
+                    st.update(status="done", id=rid, at=now.isoformat())
+                    log.info("Published %s to %s: %s", p["id"], plat, rid)
+                except Exception as e:
+                    st.update(status="error", error=str(e)[:500])
+                    log.error("Publishing %s to %s failed: %s", p["id"], plat, e)
+        save_state(pack)
+
+
+def _publish_one(plat, p, paths, urls, cap, cfg, meta, youtube, tiktok):
+    kind = p["kind"]
+    if plat == "instagram":
+        if not meta.ig_ready:
+            return None
+        if kind == "carousel":
+            return meta.ig_carousel(urls, cap["instagram"])
+        if kind == "reel":
+            return meta.ig_reel(paths[0], cap["instagram"])
+        return meta.ig_image(urls[0], cap["instagram"])
+    if plat == "facebook":
+        if not meta.fb_ready:
+            return None
+        if kind == "reel":
+            return meta.fb_video(paths[0], cap["facebook"], title=cap.get("youtube_title", ""))
+        return meta.fb_photos(paths, cap["facebook"])
+    if plat == "youtube":
+        if not youtube.ready():
+            return None
+        return youtube.upload_short(paths[0], cap["youtube_title"], cap["youtube_description"],
+                                    [], cfg["platforms"]["youtube"].get("privacy", "private"))
+    if plat == "tiktok":
+        if not tiktok.ready():
+            return None
+        return tiktok.post_video(paths[0], cap["tiktok"], cfg["platforms"]["tiktok"].get("privacy", "SELF_ONLY"))
+    raise ValueError(plat)
+
+
+def write_status(cfg: dict) -> None:
+    """STATUS.md at the repo root: the last 7 days at a glance."""
+    lines = ["# Autopilot status", "", "Updated automatically after every run.", ""]
+    for pack in reversed(load_states()[-7:]):
+        lines += [f"## {pack['day']} · {pack['title']}", ""]
+        if pack.get("drive_folder"):
+            lines += [f"Pack: {pack['drive_folder']}", ""]
+        lines += ["| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |", "|---|---|---|---|---|---|"]
+        for p in pack["posts"]:
+            def cell(k):
+                s = p["platforms"].get(k, {})
+                txt = s.get("status", "-")
+                if s.get("error"):
+                    txt += f": {s['error'][:80]}"
+                elif s.get("reason") and txt in ("held", "skipped"):
+                    txt += f" ({s['reason'][:60]})"
+                return txt.replace("|", "/")
+            lines.append(f"| {p.get('due_utc', '')[:16]} | {p['id']} | {cell('instagram')} | {cell('facebook')} | "
+                         f"{cell('youtube')} | {cell('tiktok')} |")
+        lines.append("")
+    (ROOT / "STATUS.md").write_text("\n".join(lines), encoding="utf-8")
+
+
+def run(now: dt.datetime | None = None) -> None:
+    cfg = load_config()
+    now = now or dt.datetime.now(dt.timezone.utc)
+    process_new(cfg, now)
+    publish_due(cfg, now)
+    write_status(cfg)

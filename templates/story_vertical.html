@@ -1,0 +1,13 @@
+{% extends "_base.html" %}{% block body %}
+<div class="top"><div class="brand"><div class="cube"></div>EURO ON THE ROCKS</div><div class="pill">{{ date_short }}</div></div>
+<div class="kick" style="margin-top:110px">{{ s.flag }} {{ s.kicker }}</div>
+<div class="hl" style="font-size:{{ hl_size }}px;margin-top:26px">{{ s.headline }}</div>
+{% if s.seats_chart %}{% with chart=chart, tall=true %}{% include "_seats.html" %}{% endwith %}
+{% else %}
+<div class="dek" style="margin-top:44px;max-width:900px">{{ s.dek }}</div>
+{% if s.stats %}<div class="stats" style="grid-template-columns:repeat({{ s.stats|length }},1fr);margin-top:70px">
+{% for x in s.stats %}<div class="stat"><b>{{ x.value }}</b><span>{{ x.label }}</span></div>{% endfor %}</div>{% endif %}
+{% endif %}
+{% with cta="Full episode on Spotify · link in bio", outlets=s.outlets %}{% include "_footer.html" %}{% endwith %}
+<div style="height:150px"></div>
+{% endblock %}

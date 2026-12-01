@@ -1,0 +1,7 @@
+{% extends "_base.html" %}{% block body %}
+<div class="top"><div class="brand"><div class="cube"></div>EURO ON THE ROCKS</div><div class="pill">{{ date_short }}</div></div>
+<div class="kick" style="margin-top:240px">{{ s.flag }} {{ s.kicker }}</div>
+<div class="hl" style="font-size:{{ hl_size }}px;margin-top:20px;height:250px">{{ s.headline }}</div>
+{% with cta="Full episode on Spotify · link in bio", outlets=s.outlets %}{% include "_footer.html" %}{% endwith %}
+<div style="height:220px"></div>
+{% endblock %}

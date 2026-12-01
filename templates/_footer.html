@@ -1,0 +1,4 @@
+<div class="foot">
+  {% if cta %}<div class="cta">{{ cta }}</div>{% endif %}
+  <div class="meta"><span class="ai">AI-generated newscast</span>{% if outlets %}<span>Sources: {{ outlets|join(', ') }}</span>{% endif %}</div>
+</div>

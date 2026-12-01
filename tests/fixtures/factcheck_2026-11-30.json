@@ -1,0 +1,6 @@
+{"status": "ok", "claims": [
+ {"claim": "Sánchez is expected to face pressure to step down as party leader", "quote": "He is now expected to face pressure from inside his own party to step down as leader", "verdict": "outdated", "correction": "Sánchez already resigned as Socialist leader on Monday.", "story": "Spain election", "outlets": ["CNN", "TIME"]},
+ {"claim": "PP and Vox plus Navarrese allies hold 186 seats", "quote": "the right commands one hundred eighty six seats", "verdict": "unverified", "correction": "Press totals give PP + Vox 184 seats; the 186 figure includes allies.", "story": "Spain election", "outlets": ["The Guardian"]},
+ {"claim": "PP won 132 seats, PSOE 116, Vox 52", "quote": "won one hundred thirty two seats", "verdict": "correct", "correction": "", "story": "Spain election", "outlets": ["The Guardian", "DW"]},
+ {"claim": "5.8 million public workers called out on 1 December", "quote": "five point eight million public workers", "verdict": "correct", "correction": "", "story": "France strike", "outlets": ["Euronews"]}
+], "web_sources": []}

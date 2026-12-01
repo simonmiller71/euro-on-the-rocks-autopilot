@@ -1,0 +1,10 @@
+{% extends "_base.html" %}{% block body %}
+<div class="top"><div class="brand"><div class="cube"></div>EURO ON THE ROCKS</div><div class="pill">{{ date_short }}</div></div>
+<div class="kick" style="margin-top:70px">Today in Europe</div>
+<div class="hl" style="font-size:{{ hl_size }}px;margin-top:18px">{{ hook }}</div>
+<div style="margin-top:44px;display:flex;flex-direction:column;gap:18px">
+{% for s in stories %}<div style="display:flex;gap:20px;align-items:baseline;font-size:30px;line-height:1.3"><span style="font-size:34px">{{ s.flag }}</span><span>{{ s.headline }}</span></div>{% endfor %}
+</div>
+<div class="foot"><div class="cta" style="font-size:30px">Swipe for the stories</div>
+<div class="meta"><span class="ai">AI-generated newscast</span></div></div>
+{% endblock %}

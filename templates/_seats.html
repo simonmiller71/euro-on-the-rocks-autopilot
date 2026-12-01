@@ -1,0 +1,9 @@
+{% if chart %}
+<div style="margin-top:{{ 60 if tall else 30 }}px">
+<svg viewBox="0 0 {{ chart.w }} {{ chart.h }}" width="100%">
+{% for d in chart.dots %}<circle cx="{{ d.x }}" cy="{{ d.y }}" r="{{ chart.r }}" fill="{{ d.c }}"/>{% endfor %}
+</svg>
+<div class="legend">{% for p in chart.legend %}<span><i style="background:{{ p.c }}"></i>{{ p.name }} {{ p.seats }}</span>{% endfor %}</div>
+<div class="sub">{{ chart.total }} seats{% if chart.majority %} · majority {{ chart.majority }}{% endif %}</div>
+</div>
+{% endif %}

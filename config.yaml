@@ -1,0 +1,56 @@
+# Euro on the Rocks autopilot settings. Secrets never go here: they live in
+# GitHub Secrets (see docs/SETUP.md). Everything below is safe to commit.
+
+show:
+  name: Euro on the Rocks
+  host: Justin
+  spotify_show_url: https://open.spotify.com/show/5p3PitDrvBUOCPYkuZ5GtG
+  instagram: euro_on_the_rocks
+  tiktok: euro_on_the_rocks
+  timezone: Europe/Paris          # all posting slots below are in this zone
+  ai_disclosure: AI-generated newscast about real news.
+
+drive:
+  # Folder where the daily transcript lands (DD_MM_YYYY_transcript_euroontherocks.md).
+  # An episode MP3 with the same date prefix in this folder is used for audiograms.
+  scripts_folder_id: 1_XPqJzKuQS9cJQa44g0ePcmKtCcgDrB4
+  # Ready-to-post packs are written here, one subfolder per day. Created if missing.
+  packs_folder_name: Euro on the Rocks - social packs
+
+# Only transcripts dated on or after this day are processed (stops the first run
+# from posting the whole back catalogue).
+start_date: 2026-12-01
+
+content:
+  max_stories: 4        # branded cards + carousel slides
+  clip_seconds: [25, 50]  # audiogram length range
+  hashtags_base: ["#EuroOnTheRocks", "#Europe", "#EuropeNews", "#EUpolitics"]
+
+factcheck:
+  # true: if the fact-check could not run, or it found a claim that is wrong and
+  # the post still relies on it, that post is held (left in the pack, not posted).
+  required: true
+
+# What gets published each day, and when (local time in show.timezone).
+# kinds: carousel | reel | quote | story_card
+schedule:
+  - {time: "07:30", kind: carousel, platforms: [instagram, facebook]}
+  - {time: "12:30", kind: reel, story: 1, platforms: [instagram, facebook, youtube, tiktok]}
+  - {time: "17:00", kind: quote, story: 2, platforms: [instagram, facebook]}
+  - {time: "19:30", kind: reel, story: 2, platforms: [instagram, facebook, youtube, tiktok]}
+
+platforms:
+  instagram: {enabled: true}
+  facebook: {enabled: true}
+  # YouTube and TikTok keep uploads private until each app passes its audit.
+  # Flip privacy to public / PUBLIC_TO_EVERYONE once approved.
+  youtube: {enabled: true, privacy: private}
+  tiktok: {enabled: false, privacy: SELF_ONLY}
+
+llm:
+  # Google Gemini free tier (key from https://aistudio.google.com/apikey).
+  # Tried in order until one answers. Use any id listed in AI Studio.
+  models: [gemini-flash-latest, gemini-2.5-flash, gemini-flash-lite-latest]
+
+meta:
+  graph_version: v24.0

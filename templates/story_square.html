@@ -1,0 +1,12 @@
+{% extends "_base.html" %}{% block body %}
+<div class="top"><div class="brand"><div class="cube"></div>EURO ON THE ROCKS</div><div class="kick" style="font-size:26px">{{ slide }}</div></div>
+<div class="kick" style="margin-top:56px">{{ s.flag }} {{ s.kicker }}</div>
+<div class="hl" style="font-size:{{ hl_size }}px;margin-top:18px">{{ s.headline }}</div>
+{% if s.seats_chart %}{% with chart=chart, tall=false %}{% include "_seats.html" %}{% endwith %}
+{% else %}
+<div class="dek" style="margin-top:28px;font-size:30px">{{ s.dek }}</div>
+{% if s.stats %}<div class="stats" style="grid-template-columns:repeat({{ s.stats|length }},1fr);margin-top:40px">
+{% for x in s.stats %}<div class="stat"><b style="font-size:72px">{{ x.value }}</b><span style="font-size:24px">{{ x.label }}</span></div>{% endfor %}</div>{% endif %}
+{% endif %}
+{% with cta=None, outlets=s.outlets %}{% include "_footer.html" %}{% endwith %}
+{% endblock %}

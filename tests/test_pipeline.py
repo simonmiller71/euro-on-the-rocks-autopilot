@@ -1,0 +1,64 @@
+import datetime as dt
+import json
+from pathlib import Path
+
+from eotr import captions, editorial, pipeline
+from eotr.config import load_config
+from eotr.transcript import date_from_filename, parse
+
+FX = Path(__file__).parent / "fixtures"
+NAME = "30_11_2026_transcript_euroontherocks.md"
+
+
+def transcript():
+    return parse((FX / NAME).read_text(), NAME)
+
+
+def test_parse():
+    t = transcript()
+    assert t.title == "Sad Night in Madrid"
+    assert t.date == dt.date(2026, 11, 30)
+    assert t.spotify_url.endswith("7zPtpPBeTnhbaaSkWw4VLT")
+    assert len(t.paragraphs) == 16
+    assert date_from_filename("01_12_2026_transcript_euroontherocks.md") == dt.date(2026, 12, 1)
+
+
+def test_plan_and_captions():
+    cfg = load_config()
+    t = transcript()
+    sents, _ = editorial.numbered(t)
+    plan = editorial._sanitise(json.loads((FX / "plan_2026-11-30.json").read_text()), sents, cfg)
+    s1 = plan["stories"][0]
+    assert s1["quote"].startswith("Brussels has a gift")
+    lo, hi = cfg["content"]["clip_seconds"]
+    secs = len(s1["clip_text"].split()) / editorial.WORDS_PER_SECOND
+    assert lo - 1 <= secs <= hi + 1
+    ep = pipeline.episode_labels(t)
+    caps = captions.build(plan, ep, cfg)
+    for key in ("carousel", "reel_1", "quote_2"):
+        for text in caps[key].values():
+            if "youtube_title" in text:
+                continue
+        assert "AI-generated" in caps[key]["instagram"]
+    assert t.spotify_url in caps["reel_1"]["facebook"]
+
+
+def test_heuristic_plan_without_llm():
+    cfg = load_config()
+    t = transcript()
+    sents, _ = editorial.numbered(t)
+    plan = editorial._sanitise(editorial.heuristic_plan(t, sents, cfg), sents, cfg)
+    countries = [s["country"] for s in plan["stories"]]
+    assert countries[:3] == ["Spain", "Albania", "France"]
+
+
+def test_schedule_moves_past_slots():
+    cfg = load_config()
+    pack = {"posts": [{"time": "07:30"}, {"time": "12:30"}, {"time": "17:00"}]}
+    now = dt.datetime(2026, 12, 1, 11, 0, tzinfo=dt.timezone.utc)  # 12:00 in Paris
+    pipeline.schedule(pack, cfg, now)
+    dues = [dt.datetime.fromisoformat(p["due_utc"]) for p in pack["posts"]]
+    assert dues[0] == now + dt.timedelta(minutes=5)          # missed 07:30 -> asap
+    assert dues[1] == now + dt.timedelta(minutes=65)               # keeps posts an hour apart
+    assert dues[2] == dt.datetime(2026, 12, 1, 16, 0, tzinfo=dt.timezone.utc)  # 17:00 Paris kept
+    assert dues == sorted(dues)

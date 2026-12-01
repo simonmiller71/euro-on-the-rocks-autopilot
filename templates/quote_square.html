@@ -1,0 +1,7 @@
+{% extends "_base.html" %}{% block body %}
+<div class="top"><div class="brand"><div class="cube"></div>EURO ON THE ROCKS</div><div class="kick" style="font-size:26px">{{ s.kicker }}</div></div>
+<div style="font-family:Fraunces,serif;color:var(--amber);font-size:170px;line-height:1;margin-top:40px;height:110px">“</div>
+<div class="hl" style="font-weight:600;font-variation-settings:'opsz' 40;letter-spacing:0;font-size:{{ q_size }}px;line-height:1.22;margin-top:90px">{{ s.quote }}</div>
+<div class="foot"><div style="color:var(--muted);font-size:25px">{{ host }}, Euro on the Rocks · {{ date_long }}</div>
+<div class="meta"><span class="ai">AI-generated newscast</span>{% if s.outlets %}<span>Sources: {{ s.outlets|join(', ') }}</span>{% endif %}</div></div>
+{% endblock %}

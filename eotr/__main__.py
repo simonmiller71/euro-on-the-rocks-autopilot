@@ -1,0 +1,45 @@
+"""Command line.
+
+  python -m eotr run                      # what GitHub Actions runs every hour
+  python -m eotr pack --transcript FILE   # build a pack locally (no posting)
+        [--audio episode.mp3] [--plan plan.json] [--factcheck fc.json] [--out DIR]
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import logging
+from pathlib import Path
+
+from . import pipeline
+from .config import ROOT, load_config
+from .transcript import parse
+
+
+def main() -> None:
+    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
+    ap = argparse.ArgumentParser(prog="eotr")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    sub.add_parser("run")
+    pk = sub.add_parser("pack")
+    pk.add_argument("--transcript", required=True, type=Path)
+    pk.add_argument("--audio", type=Path)
+    pk.add_argument("--plan", type=Path, help="use this editorial plan instead of the LLM")
+    pk.add_argument("--factcheck", type=Path, help="use this fact-check JSON instead of running it")
+    pk.add_argument("--out", type=Path)
+    a = ap.parse_args()
+
+    if a.cmd == "run":
+        pipeline.run()
+        return
+    cfg = load_config()
+    t = parse(a.transcript.read_text(encoding="utf-8"), a.transcript.name, cfg["show"]["host"])
+    out = a.out or ROOT / "out" / t.date.isoformat()
+    plan = json.loads(a.plan.read_text()) if a.plan else None
+    fc = json.loads(a.factcheck.read_text()) if a.factcheck else None
+    pack = pipeline.build_pack(t, cfg, out, a.audio, plan_override=plan, fc_override=fc)
+    print(f"Pack written to {out} ({len(pack['posts'])} posts, plan from {pack['plan_source']})")
+
+
+if __name__ == "__main__":
+    main()
