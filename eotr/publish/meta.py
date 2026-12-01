@@ -125,10 +125,20 @@ class Meta:
             if platform == "instagram":
                 return self._req("GET", media_id, params={"fields": "permalink"}).get("permalink", "")
             if platform == "facebook":
-                return self._fb("GET", media_id, params={"fields": "permalink_url"}).get("permalink_url", "")
+                return f"https://www.facebook.com/{media_id}"
         except MetaError as e:
             log.warning("No permalink for %s: %s", media_id, e)
         return ""
+
+    def token_info(self) -> str:
+        try:
+            d = self._req("GET", "debug_token", params={"input_token": self.token}).get("data", {})
+        except MetaError as e:
+            return f"could not inspect token: {e}"
+        import datetime as _dt
+        exp = d.get("expires_at", 0)
+        when = "never" if not exp else _dt.datetime.fromtimestamp(exp, _dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+        return f"type={d.get('type')} valid={d.get('is_valid')} expires={when} scopes={','.join(d.get('scopes', []))}"
 
     # ---------------- Facebook Page ----------------
     def _fb(self, method: str, path: str, **kw) -> dict:

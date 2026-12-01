@@ -21,6 +21,7 @@ def main() -> None:
     ap = argparse.ArgumentParser(prog="eotr")
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("run")
+    sub.add_parser("check")
     tp = sub.add_parser("test-post")
     tp.add_argument("--day", required=True)
     tp.add_argument("--post", required=True, help="e.g. quote_2, carousel, reel_1")
@@ -35,6 +36,13 @@ def main() -> None:
 
     if a.cmd == "run":
         pipeline.run()
+        return
+    if a.cmd == "check":
+        from .publish.meta import Meta
+        m = Meta(load_config()["meta"]["graph_version"])
+        print("META_PAGE_TOKEN:", m.token_info() if m.token else "not set")
+        if m.fb_ready:
+            m.page_token()
         return
     if a.cmd == "test-post":
         cfg = load_config()

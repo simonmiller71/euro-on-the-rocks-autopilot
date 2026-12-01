@@ -58,7 +58,9 @@ jobs:
           RSS_FEED_URL: ${{ secrets.RSS_FEED_URL }}
           TEST_POST: ${{ github.event.inputs.test_post }}
         run: |
-          if [ -n "$TEST_POST" ]; then
+          if [ "$TEST_POST" = "check" ]; then
+            python -m eotr check
+          elif [ -n "$TEST_POST" ]; then
             IFS=: read -r DAY POST PLATS <<< "$TEST_POST"
             python -m eotr test-post --day "$DAY" --post "$POST" --platforms "${PLATS:-instagram,facebook}"
           else
