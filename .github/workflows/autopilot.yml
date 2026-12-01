@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       test_post:
-        description: "Optional: publish one post now, as DAY:POST (e.g. 2026-11-30:quote_2). Leave empty for a normal run."
+        description: "Optional: publish one post now, as DAY:POST[:PLATFORMS] (e.g. 2026-11-30:quote_2 or 2026-11-30:quote_2:facebook). Leave empty for a normal run."
         required: false
         default: ""
 
@@ -59,7 +59,8 @@ jobs:
           TEST_POST: ${{ github.event.inputs.test_post }}
         run: |
           if [ -n "$TEST_POST" ]; then
-            python -m eotr test-post --day "${TEST_POST%%:*}" --post "${TEST_POST##*:}"
+            IFS=: read -r DAY POST PLATS <<< "$TEST_POST"
+            python -m eotr test-post --day "$DAY" --post "$POST" --platforms "${PLATS:-instagram,facebook}"
           else
             python -m eotr run
           fi

@@ -37,6 +37,28 @@ class Meta:
     def fb_ready(self) -> bool:
         return bool(self.page_id and self.token)
 
+    _page_token: str | None = None
+
+    def page_token(self) -> str:
+        """Facebook Page posts need a Page token. If the saved token is a user token,
+        swap it for the Page's own token (never expires if the user token is long-lived)."""
+        if self._page_token:
+            return self._page_token
+        try:
+            me = self._req("GET", "me", params={"fields": "id,name"})
+            if me.get("id") == self.page_id:
+                log.info("META_PAGE_TOKEN is a Page token for %s", me.get("name"))
+                self._page_token = self.token
+            else:
+                log.info("META_PAGE_TOKEN is a user token (%s); fetching the Page token", me.get("name"))
+                res = self._req("GET", self.page_id, params={"fields": "access_token,name"})
+                self._page_token = res["access_token"]
+                log.info("Got the Page token for %s", res.get("name"))
+        except (MetaError, KeyError) as e:
+            log.warning("Could not get a Page token: %s", e)
+            self._page_token = self.token
+        return self._page_token
+
     def _req(self, method: str, path: str, base: str | None = None, **kw) -> dict:
         url = path if path.startswith("http") else f"{base or self.base}/{path.lstrip('/')}"
         params = kw.pop("params", {})
@@ -103,31 +125,35 @@ class Meta:
             if platform == "instagram":
                 return self._req("GET", media_id, params={"fields": "permalink"}).get("permalink", "")
             if platform == "facebook":
-                return self._req("GET", media_id, params={"fields": "permalink_url"}).get("permalink_url", "")
+                return self._fb("GET", media_id, params={"fields": "permalink_url"}).get("permalink_url", "")
         except MetaError as e:
             log.warning("No permalink for %s: %s", media_id, e)
         return ""
 
     # ---------------- Facebook Page ----------------
+    def _fb(self, method: str, path: str, **kw) -> dict:
+        kw.setdefault("params", {})["access_token"] = self.page_token()
+        return self._req(method, path, **kw)
+
     def fb_photos(self, images: list[Path], message: str) -> str:
         if len(images) == 1:
             with open(images[0], "rb") as f:
-                return self._req("POST", f"{self.page_id}/photos", params={"message": message},
+                return self._fb("POST", f"{self.page_id}/photos", params={"message": message},
                                  files={"source": (images[0].name, f, "image/png")})["id"]
         ids = []
         for img in images:  # upload unpublished, then attach all to one feed post
             with open(img, "rb") as f:
-                res = self._req("POST", f"{self.page_id}/photos", params={"published": "false"},
+                res = self._fb("POST", f"{self.page_id}/photos", params={"published": "false"},
                                 files={"source": (img.name, f, "image/png")})
             ids.append(res["id"])
         data = {"message": message}
         for i, pid in enumerate(ids):
             data[f"attached_media[{i}]"] = f'{{"media_fbid":"{pid}"}}'
-        return self._req("POST", f"{self.page_id}/feed", data=data)["id"]
+        return self._fb("POST", f"{self.page_id}/feed", data=data)["id"]
 
     def fb_video(self, video: Path, description: str, title: str = "") -> str:
         with open(video, "rb") as f:
-            res = self._req("POST", f"{self.page_id}/videos",
+            res = self._fb("POST", f"{self.page_id}/videos",
                             base=f"https://graph-video.facebook.com/{self.v}",
                             data={"description": description, "title": title[:250]},
                             files={"source": (video.name, f, "video/mp4")})
