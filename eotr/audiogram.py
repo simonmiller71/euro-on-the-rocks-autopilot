@@ -42,23 +42,25 @@ def _whisper_words(audio: Path, start: float, end: float) -> list[Word] | None:
     except ImportError:
         log.info("faster-whisper not installed; using estimated timings")
         return None
-    tmp = audio.with_suffix(".window.wav")
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{start:.2f}", "-to", f"{end:.2f}", "-i",
-                    str(audio), "-ac", "1", "-ar", "16000", str(tmp)], check=True)
     try:
+        import numpy as np
+        # Decode with ffmpeg ourselves and hand Whisper a float32 array, so it never
+        # touches PyAV (whose API changes broke file decoding inside faster-whisper).
+        pcm = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{start:.2f}", "-to", f"{end:.2f}",
+                              "-i", str(audio), "-ac", "1", "-ar", "16000", "-f", "f32le", "-"],
+                             check=True, capture_output=True).stdout
+        samples = np.frombuffer(pcm, dtype=np.float32)
         model = WhisperModel("base.en", device="cpu", compute_type="int8")
-        segs, _ = model.transcribe(str(tmp), word_timestamps=True, language="en", vad_filter=False)
+        segs, _ = model.transcribe(samples, word_timestamps=True, language="en", vad_filter=False)
         words = [Word(w.word.strip(), start + w.start, start + w.end) for s in segs for w in (s.words or [])]
         return words or None
     except Exception as e:  # model download or decode problems: fall back
         log.warning("Whisper alignment failed: %s", e)
         return None
-    finally:
-        tmp.unlink(missing_ok=True)
 
 
-def locate(audio: Path, full_text: str, clip_text: str) -> tuple[float, float, list[Word]]:
-    """Returns (start, end, words with absolute times) for clip_text in the audio."""
+def locate(audio: Path, full_text: str, clip_text: str) -> tuple[float, float, list[Word], bool]:
+    """Returns (start, end, words with absolute times, aligned_by_whisper) for clip_text."""
     total = duration(audio)
     all_words = normalise(full_text).split()
     clip_words_raw = clip_text.split()
@@ -80,11 +82,11 @@ def locate(audio: Path, full_text: str, clip_text: str) -> tuple[float, float, l
                 mapping[blk.b + k] = ww[blk.a + k]
         if len(mapping) >= 0.5 * len(clip_norm):
             words = _interpolate(clip_words_raw, clip_norm, mapping)
-            return max(0, words[0].start - 0.15), min(total, words[-1].end + 0.35), words
+            return max(0, words[0].start - 0.15), min(total, words[-1].end + 0.35), words, True
         log.warning("Whisper match too weak (%d/%d words); using estimate", len(mapping), len(clip_norm))
     step = (est_end - est_start) / max(len(clip_words_raw), 1)
     words = [Word(t, est_start + i * step, est_start + (i + 1) * step) for i, t in enumerate(clip_words_raw)]
-    return est_start, min(total, est_end + 0.3), words
+    return est_start, min(total, est_end + 0.3), words, False
 
 
 def _interpolate(raw: list[str], norm: list[str], mapping: dict[int, Word]) -> list[Word]:
@@ -168,7 +170,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 
 def make(audio: Path, background_png: Path, full_text: str, clip_text: str, out: Path) -> dict:
-    start, end, words = locate(audio, full_text, clip_text)
+    start, end, words, aligned = locate(audio, full_text, clip_text)
     clip_len = end - start
     ass = out.with_suffix(".ass")
     build_ass(words, start, clip_len, ass)
@@ -188,4 +190,4 @@ def make(audio: Path, background_png: Path, full_text: str, clip_text: str, out:
     subprocess.run(cmd, check=True, cwd=out.parent)
     ass.unlink(missing_ok=True)
     return {"start": round(start, 2), "end": round(end, 2), "seconds": round(clip_len, 1),
-            "aligned": bool(words and words[0].end - words[0].start != words[-1].end - words[-1].start)}
+            "aligned": aligned}
