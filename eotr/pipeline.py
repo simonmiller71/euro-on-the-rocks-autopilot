@@ -213,9 +213,13 @@ def process_new(cfg: dict, now: dt.datetime) -> list[str]:
     start = dt.date.fromisoformat(str(cfg["start_date"]))
     done = {s["day"] for s in load_states()}
     processed = []
-    for f in drive.list_children(folder, "name contains 'transcript'"):
+    found = drive.list_children(folder, "name contains 'transcript'")
+    log.info("Drive: %d transcript files in the scripts folder; already done: %s", len(found), sorted(done) or "none")
+    for f in found:
         d = date_from_filename(f["name"])
         if not d or d < start or d.isoformat() in done:
+            if d and d < start:
+                log.info("Skipping %s (before start_date %s)", f["name"], start)
             continue
         log.info("New transcript: %s", f["name"])
         raw = drive.download(f["id"]).decode("utf-8", errors="replace")
