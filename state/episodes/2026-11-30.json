@@ -1,0 +1,350 @@
+{
+  "day": "2026-11-30",
+  "title": "Sad Night in Madrid",
+  "spotify_url": "https://open.spotify.com/episode/7zPtpPBeTnhbaaSkWw4VLT",
+  "plan_source": "gemini",
+  "factcheck_status": "ok",
+  "factcheck_problems": [],
+  "stories": [
+    {
+      "country": "Albania",
+      "flag": "🇦🇱",
+      "kicker": "ALBANIA",
+      "headline": "Tirana protests turn violent as central bank windows are smashed",
+      "dek": "Protesters in Tirana stormed the central bank and torched a campus during anti-government demonstrations.",
+      "stats": [
+        {
+          "value": "2013",
+          "label": "Rama in power"
+        }
+      ],
+      "quote_sentences": [
+        43,
+        43
+      ],
+      "clip_sentences": [
+        32,
+        37
+      ],
+      "outlets": [
+        "Українські Національні Новини (УНН)",
+        "AzerNews",
+        "NDTV",
+        "Nacionale"
+      ],
+      "hashtags": [
+        "#Albania",
+        "#Tirana",
+        "#EdiRama"
+      ],
+      "blurb": "Things in Tirana got heated over the weekend as demonstrations turned destructive. Brussels insists democracy is working, proving once again its unique talent for describing a fire as a cozy fireplace.",
+      "tiktok_line": "When Brussels calls a burning campus democracy at work.",
+      "youtube_title": "Tirana Protests: When Brussels Calls a Fire a Fireplace",
+      "id": 1,
+      "quote": "That is a brave thing to say about a weekend in which a central bank was stormed and a campus was torched, but then Brussels has always had a talent for describing a fire as a fireplace.",
+      "clip_text": "Meanwhile, in Tirana, the second day was worse than the first. On Saturday, the Flamingo movement turned violent on Independence Day, with tens of thousands demanding that Prime Minister Edi Rama resign. On Sunday, they came back. Protesters stormed the central bank and smashed its windows. They threw stones and fireworks and petrol bombs at the ministries of the environment, transport and the interior. They seized two police drones and destroyed them."
+    },
+    {
+      "country": "Spain",
+      "flag": "🇪🇸",
+      "kicker": "SPAIN",
+      "headline": "Spain ends eight years of Sanchez as the right wins majority",
+      "dek": "Voters turned out in historic numbers, ending Pedro Sanchez's tenure and handing the right 186 seats.",
+      "stats": [
+        {
+          "value": "132",
+          "label": "PP seats"
+        },
+        {
+          "value": "116",
+          "label": "Socialist seats"
+        },
+        {
+          "value": "52",
+          "label": "Vox seats"
+        }
+      ],
+      "quote_sentences": [
+        24,
+        24
+      ],
+      "clip_sentences": [
+        4,
+        8
+      ],
+      "outlets": [],
+      "hashtags": [
+        "#Spain",
+        "#SpainElection",
+        "#Madrid"
+      ],
+      "blurb": "Spain has a brand new political map after nearly 80 percent of voters turned out to end eight years of Pedro Sanchez. Brussels is already hard at work congratulating the election while pretending half of it didn't happen.",
+      "tiktok_line": "Brussels congratulates an election while pretending half of it didn't happen.",
+      "youtube_title": "Spain Shifts Right: Madrid Changes the European Map",
+      "id": 2,
+      "quote": "Brussels has a gift for congratulating an election result while pretending half of it did not happen.",
+      "clip_text": "Let us start in Madrid, because Madrid has just changed the map. On Sunday, nearly eighty percent of Spanish voters turned out, the highest in years, and they ended eight years of Pedro Sanchez. The conservative Popular Party, led by Alberto Nunez Feijoo, won one hundred thirty two seats. The Socialists fell to one hundred sixteen. And Vox, the party the polite classes in Brussels spent years pretending did not exist, won fifty two seats, nineteen more than last time."
+    },
+    {
+      "country": "France",
+      "flag": "🇫🇷",
+      "kicker": "FRANCE",
+      "headline": "French unions prepare for nationwide strikes as talks fail",
+      "dek": "Millions of public workers are set to walk out following failed talks over pay and index points.",
+      "stats": [
+        {
+          "value": "1.6%",
+          "label": "Min wage rise"
+        }
+      ],
+      "quote_sentences": [
+        56,
+        56
+      ],
+      "clip_sentences": [
+        47,
+        49
+      ],
+      "outlets": [],
+      "hashtags": [
+        "#France",
+        "#FrenchStrike",
+        "#Paris"
+      ],
+      "blurb": "France is about to grind to a halt once again as unions bring out millions of workers. The French have several colorful words for this exact situation, most of them entirely unprintable.",
+      "tiktok_line": "France prepares to stop work as union talks collapse.",
+      "youtube_title": "France Prepares for Massive Nationwide Strikes",
+      "id": 3,
+      "quote": "Actually, the French have several words for it, most of them unprintable.",
+      "clip_text": "And France, never one to be left out, is about to stop work. Tomorrow, Tuesday the first of December, eight unions will bring out five point eight million public workers in the fourth national day of action since September. The talks with Prime Minister Sebastien Lecornu on Friday failed, the unions say the government offers crumbs, and they have now widened the call to private sector workers, retirees and students."
+    },
+    {
+      "country": "Markets",
+      "flag": "📈",
+      "kicker": "MARKETS",
+      "headline": "Euro hovers near 19-month low as central banks eye rate hikes",
+      "dek": "The euro hovers around 1.09 against the dollar ahead of expected December rate hikes.",
+      "stats": [
+        {
+          "value": "1.09",
+          "label": "Euro/USD rate"
+        },
+        {
+          "value": "2.75%",
+          "label": "Expected ECB rate"
+        }
+      ],
+      "quote_sentences": [
+        68,
+        68
+      ],
+      "clip_sentences": [
+        57,
+        60
+      ],
+      "outlets": [
+        "Financial Times",
+        "WSJ",
+        "Reuters",
+        "Morningstar"
+      ],
+      "hashtags": [
+        "#Euro",
+        "#ECB",
+        "#FederalReserve",
+        "#Markets"
+      ],
+      "blurb": "The markets aren't feeling particularly forgiving as the euro hovers near a 19-month low. Central bankers on both sides of the Atlantic are gearing up to move rates higher this December.",
+      "tiktok_line": "The euro slides toward a level not seen in a year and a half.",
+      "youtube_title": "Markets Slide: Euro Hits 19-Month Low Ahead of Rate Hikes",
+      "id": 4,
+      "quote": "They are widening, and the interesting thing is that nobody in power seems able to say so out loud.",
+      "clip_text": "Now the markets, and the markets are not in a forgiving mood. The euro is hovering around one dollar nine, near its weakest in about nineteen months, after falling roughly two and a half percent across November. The dollar index sits above one hundred four, near a nineteen month high. Word is spreading that France has slipped into a technical recession, and the European Central Bank is expected to raise its deposit rate to two point seven five percent on the seventeenth of December, while the American Federal Reserve is expected to raise its own rate to between four and four point two five percent on the ninth."
+    }
+  ],
+  "clips": {
+    "1": {
+      "file": "story1_audiogram.mp4",
+      "start": 210.22,
+      "end": 236.04,
+      "seconds": 25.8,
+      "aligned": false
+    },
+    "2": {
+      "file": "story2_audiogram.mp4",
+      "start": 19.14,
+      "end": 47.8,
+      "seconds": 28.7,
+      "aligned": true
+    }
+  },
+  "posts": [
+    {
+      "id": "carousel",
+      "kind": "carousel",
+      "story": null,
+      "time": "07:30",
+      "assets": [
+        "carousel_00_cover.png",
+        "carousel_01_albania.png",
+        "carousel_02_spain.png",
+        "carousel_03_france.png",
+        "carousel_04_markets.png",
+        "carousel_99_cta.png"
+      ],
+      "caption": {
+        "instagram": "Pour something strong. Here is your European briefing for Monday, November 30. ⬅️ Swipe for today in Europe.\n\n1. 🇦🇱 Tirana protests turn violent as central bank windows are smashed\n2. 🇪🇸 Spain ends eight years of Sanchez as the right wins majority\n3. 🇫🇷 French unions prepare for nationwide strikes as talks fail\n4. 📈 Euro hovers near 19-month low as central banks eye rate hikes\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: AzerNews, Financial Times, Morningstar, NDTV, Nacionale, Reuters, WSJ, Українські Національні Новини (УНН).\n\n#Albania #Tirana #Spain #SpainElection #France #FrenchStrike #Euro #ECB #EuroOnTheRocks #Europe",
+        "facebook": "Sad Night in Madrid: Spain voted. Albania burns. France strikes.\n\n🇦🇱 Protesters in Tirana stormed the central bank and torched a campus during anti-government demonstrations.\n🇪🇸 Voters turned out in historic numbers, ending Pedro Sanchez's tenure and handing the right 186 seats.\n🇫🇷 Millions of public workers are set to walk out following failed talks over pay and index points.\n📈 The euro hovers around 1.09 against the dollar ahead of expected December rate hikes.\n\n🎧 Listen: https://open.spotify.com/episode/7zPtpPBeTnhbaaSkWw4VLT\n\nAI-generated newscast about real news. Sources: AzerNews, Financial Times, Morningstar, NDTV, Nacionale, Reuters, WSJ, Українські Національні Новини (УНН)."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "skipped",
+          "attempts": 0,
+          "reason": "test episode, not posted"
+        },
+        "facebook": {
+          "status": "skipped",
+          "attempts": 0,
+          "reason": "test episode, not posted"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-01T06:30:00+00:00"
+    },
+    {
+      "id": "reel_1",
+      "kind": "reel",
+      "story": 1,
+      "time": "12:30",
+      "assets": [
+        "story1_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇦🇱 Tirana protests turn violent as central bank windows are smashed\n\nThings in Tirana got heated over the weekend as demonstrations turned destructive. Brussels insists democracy is working, proving once again its unique talent for describing a fire as a cozy fireplace.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Українські Національні Новини (УНН), AzerNews, NDTV, Nacionale.\n\n#Albania #Tirana #EdiRama #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇦🇱 Tirana protests turn violent as central bank windows are smashed\n\nThings in Tirana got heated over the weekend as demonstrations turned destructive. Brussels insists democracy is working, proving once again its unique talent for describing a fire as a cozy fireplace.\n\n🎧 Full episode: https://open.spotify.com/episode/7zPtpPBeTnhbaaSkWw4VLT\n\nAI-generated newscast about real news. Sources: Українські Національні Новини (УНН), AzerNews, NDTV, Nacionale.",
+        "tiktok": "When Brussels calls a burning campus democracy at work. Full episode: link in bio. AI-generated newscast about real news. Sources: Українські Національні Новини (УНН), AzerNews, NDTV, Nacionale. #Albania #Tirana #EdiRama #EuroOnTheRocks #Europe",
+        "youtube_title": "Tirana Protests: When Brussels Calls a Fire a Fireplace #Shorts",
+        "youtube_description": "Protesters in Tirana stormed the central bank and torched a campus during anti-government demonstrations.\n\nFull episode: https://open.spotify.com/episode/7zPtpPBeTnhbaaSkWw4VLT\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Українські Національні Новини (УНН), AzerNews, NDTV, Nacionale.\n\n#Shorts #Albania #Tirana #EdiRama #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "skipped",
+          "attempts": 0,
+          "reason": "test episode, not posted"
+        },
+        "facebook": {
+          "status": "skipped",
+          "attempts": 0,
+          "reason": "test episode, not posted"
+        },
+        "youtube": {
+          "status": "skipped",
+          "attempts": 0,
+          "reason": "test episode, not posted"
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-01T11:30:00+00:00"
+    },
+    {
+      "id": "quote_2",
+      "kind": "quote",
+      "story": 2,
+      "time": "17:00",
+      "assets": [
+        "story2_quote_square.png"
+      ],
+      "caption": {
+        "instagram": "🇪🇸 Spain ends eight years of Sanchez as the right wins majority\n\nVoters turned out in historic numbers, ending Pedro Sanchez's tenure and handing the right 186 seats.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news.\n\n#Spain #SpainElection #Madrid #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "“Brussels has a gift for congratulating an election result while pretending half of it did not happen.”\n\nVoters turned out in historic numbers, ending Pedro Sanchez's tenure and handing the right 186 seats.\n\n🎧 https://open.spotify.com/episode/7zPtpPBeTnhbaaSkWw4VLT\n\nAI-generated newscast about real news."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "skipped",
+          "attempts": 0,
+          "reason": "test episode, not posted"
+        },
+        "facebook": {
+          "status": "skipped",
+          "attempts": 0,
+          "reason": "test episode, not posted"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-01T16:00:00+00:00"
+    },
+    {
+      "id": "reel_2",
+      "kind": "reel",
+      "story": 2,
+      "time": "19:30",
+      "assets": [
+        "story2_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇪🇸 Spain ends eight years of Sanchez as the right wins majority\n\nSpain has a brand new political map after nearly 80 percent of voters turned out to end eight years of Pedro Sanchez. Brussels is already hard at work congratulating the election while pretending half of it didn't happen.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news.\n\n#Spain #SpainElection #Madrid #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇪🇸 Spain ends eight years of Sanchez as the right wins majority\n\nSpain has a brand new political map after nearly 80 percent of voters turned out to end eight years of Pedro Sanchez. Brussels is already hard at work congratulating the election while pretending half of it didn't happen.\n\n🎧 Full episode: https://open.spotify.com/episode/7zPtpPBeTnhbaaSkWw4VLT\n\nAI-generated newscast about real news.",
+        "tiktok": "Brussels congratulates an election while pretending half of it didn't happen. Full episode: link in bio. AI-generated newscast about real news. #Spain #SpainElection #Madrid #EuroOnTheRocks #Europe",
+        "youtube_title": "Spain Shifts Right: Madrid Changes the European Map #Shorts",
+        "youtube_description": "Voters turned out in historic numbers, ending Pedro Sanchez's tenure and handing the right 186 seats.\n\nFull episode: https://open.spotify.com/episode/7zPtpPBeTnhbaaSkWw4VLT\n\nEuro on the Rocks is an AI-generated daily newscast about real European news.\n\n#Shorts #Spain #SpainElection #Madrid #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "skipped",
+          "attempts": 0,
+          "reason": "test episode, not posted"
+        },
+        "facebook": {
+          "status": "skipped",
+          "attempts": 0,
+          "reason": "test episode, not posted"
+        },
+        "youtube": {
+          "status": "skipped",
+          "attempts": 0,
+          "reason": "test episode, not posted"
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-01T18:30:00+00:00"
+    }
+  ],
+  "files": {
+    "carousel_00_cover": "carousel_00_cover.png",
+    "carousel_01": "carousel_01_albania.png",
+    "card_1": "story1_card_vertical.png",
+    "quote_1": "story1_quote_square.png",
+    "carousel_02": "carousel_02_spain.png",
+    "card_2": "story2_card_vertical.png",
+    "quote_2": "story2_quote_square.png",
+    "carousel_03": "carousel_03_france.png",
+    "card_3": "story3_card_vertical.png",
+    "quote_3": "story3_quote_square.png",
+    "carousel_04": "carousel_04_markets.png",
+    "card_4": "story4_card_vertical.png",
+    "quote_4": "story4_quote_square.png",
+    "carousel_99_cta": "carousel_99_cta.png",
+    "reel_1": "story1_audiogram.mp4",
+    "reel_2": "story2_audiogram.mp4"
+  },
+  "hosted": true,
+  "drive_folder": "https://drive.google.com/drive/folders/1yhuw9xZpJALdDJKeMlaUIWmX4bNS6i8G"
+}
