@@ -307,6 +307,10 @@ def publish_due(cfg: dict, now: dt.datetime) -> None:
                         st["attempts"] -= 1
                         continue
                     st.update(status="done", id=rid, at=now.isoformat())
+                    try:
+                        st["link"] = meta.permalink(plat, rid)
+                    except Exception as e:  # the post is live; a missing link is cosmetic
+                        log.warning("No link for %s on %s: %s", p["id"], plat, e)
                     log.info("Published %s to %s: %s", p["id"], plat, rid)
                 except Exception as e:
                     st.update(status="error", error=str(e)[:500])
