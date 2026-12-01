@@ -275,10 +275,13 @@
           "link": "https://www.instagram.com/p/DgZFX3_DWqX/"
         },
         "facebook": {
-          "status": "error",
+          "status": "done",
           "attempts": 0,
-          "reason": "first live test, not posted",
-          "error": "POST 1537853982738883/photos: 403 {'message': '(#200) The permission(s) publish_actions are not available. It has been deprecated. If you want to provide a way for your app users to share content to Facebook, we encourage you to use our Sharing products instead.', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'A8UO47rOIEuzhcb4B7OgmnP'}"
+          "reason": "manual test post",
+          "error": "POST 1537853982738883/photos: 403 {'message': '(#200) The permission(s) publish_actions are not available. It has been deprecated. If you want to provide a way for your app users to share content to Facebook, we encourage you to use our Sharing products instead.', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'A8UO47rOIEuzhcb4B7OgmnP'}",
+          "id": "122103930141562549",
+          "at": "2026-12-01T04:09:07.508591+00:00",
+          "link": ""
         }
       },
       "review": {
