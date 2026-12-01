@@ -267,14 +267,18 @@
       },
       "platforms": {
         "instagram": {
-          "status": "skipped",
+          "status": "done",
           "attempts": 0,
-          "reason": "first live test, not posted"
+          "reason": "manual test post",
+          "id": "18470293654187040",
+          "at": "2026-12-01T04:07:15.110654+00:00",
+          "link": "https://www.instagram.com/p/DgZFX3_DWqX/"
         },
         "facebook": {
-          "status": "skipped",
+          "status": "error",
           "attempts": 0,
-          "reason": "first live test, not posted"
+          "reason": "first live test, not posted",
+          "error": "POST 1537853982738883/photos: 403 {'message': '(#200) The permission(s) publish_actions are not available. It has been deprecated. If you want to provide a way for your app users to share content to Facebook, we encourage you to use our Sharing products instead.', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'A8UO47rOIEuzhcb4B7OgmnP'}"
         }
       },
       "review": {
