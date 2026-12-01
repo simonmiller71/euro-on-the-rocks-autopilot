@@ -43,6 +43,16 @@ def main() -> None:
         print("META_PAGE_TOKEN:", m.token_info() if m.token else "not set")
         if m.fb_ready:
             m.page_token()
+        import requests, xml.etree.ElementTree as ET
+        from .config import secret
+        url = secret("RSS_FEED_URL") or load_config().get("rss_feed_url")
+        if url:
+            items = ET.fromstring(requests.get(url, timeout=60, headers={"User-Agent": "eotr-autopilot"}).content).findall("./channel/item")
+            print(f"RSS: {len(items)} episodes")
+            for it in items[:3]:
+                enc = it.find("enclosure")
+                print(" -", it.findtext("pubDate"), "|", it.findtext("title"), "|", enc.get("type") if enc is not None else "NO AUDIO",
+                      enc.get("length") if enc is not None else "")
         return
     if a.cmd == "test-post":
         cfg = load_config()

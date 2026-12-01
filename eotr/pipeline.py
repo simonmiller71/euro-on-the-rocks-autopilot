@@ -227,18 +227,20 @@ def process_new(cfg: dict, now: dt.datetime) -> list[str]:
         out_dir = OUT / t.date.isoformat()
         work = out_dir / ".work"
         work.mkdir(parents=True, exist_ok=True)
-        audio = from_drive(drive, folder, t.date, work) or from_rss(t.date, t.title, work)
+        audio = from_drive(drive, folder, t.date, work) or from_rss(t.date, t.title, work, cfg.get("rss_feed_url"))
         if not audio:
             log.warning("No episode audio found; reels fall back to image cards")
         pack = build_pack(t, cfg, out_dir, audio)
         shutil.rmtree(work, ignore_errors=True)
         # the pack is posted only if it is fresh (not a backlog episode)
         fresh = (now.date() - t.date).days <= 1
-        if not fresh:
+        post_from = dt.date.fromisoformat(str(cfg.get("post_from_date") or cfg["start_date"]))
+        if not fresh or t.date < post_from:
             for p in pack["posts"]:
                 for st in p["platforms"].values():
                     if st["status"] == "pending":
-                        st.update(status="skipped", reason="episode older than a day")
+                        st.update(status="skipped", reason="test episode, not posted" if fresh else
+                                  "episode older than a day")
         schedule(pack, cfg, now)
         media = [out_dir / n for n in pack["files"].values()]
         pack["hosted"] = hosting.publish_day(pack["day"], media)

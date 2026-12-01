@@ -17,9 +17,14 @@ drive:
   # Ready-to-post packs are written here, one subfolder per day. Created if missing.
   packs_folder_name: Euro on the Rocks - social packs
 
+# Episode audio for the audiogram reels (Spotify for Creators feed).
+rss_feed_url: https://anchor.fm/s/118af7d78/podcast/rss
+
 # Only transcripts dated on or after this day are processed (stops the first run
 # from posting the whole back catalogue).
 start_date: 2026-11-30
+# Episodes before this day get a pack but are never posted (used for tests).
+post_from_date: 2026-12-01
 
 content:
   max_stories: 4        # branded cards + carousel slides

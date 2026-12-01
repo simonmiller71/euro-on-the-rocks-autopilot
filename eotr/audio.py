@@ -28,7 +28,7 @@ def from_drive(drive, folder_id: str, date: dt.date, dest_dir: Path) -> Path | N
 
 
 def from_rss(date: dt.date, title: str, dest_dir: Path, feed_url: str | None = None) -> Path | None:
-    feed_url = feed_url or secret("RSS_FEED_URL")
+    feed_url = secret("RSS_FEED_URL") or feed_url
     if not feed_url:
         return None
     try:

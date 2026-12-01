@@ -75,7 +75,7 @@ settings › Linked accounts).
 5. Run `GET <the page id>?fields=instagram_business_account`. Save the `id` inside as
    `META_IG_USER_ID`.
 
-## 5. Episode audio, for the audiogram reels (2 min)
+## 5. Episode audio, for the audiogram reels (done: feed URL is in config.yaml)
 
 Either one works:
 - In Spotify for Creators: Settings › Availability › **RSS distribution**, copy the feed
