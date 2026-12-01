@@ -48,9 +48,10 @@ platforms:
   tiktok: {enabled: false, privacy: SELF_ONLY}
 
 llm:
-  # Google Gemini free tier (key from https://aistudio.google.com/apikey).
+  # Google Gemini free tier (key from https://aistudio.google.com/apikey). Search grounding is
+  # not in the free tier, so fact-checks use Google News RSS as evidence instead.
   # Tried in order until one answers. Use any id listed in AI Studio.
-  models: [gemini-flash-latest, gemini-2.5-flash, gemini-flash-lite-latest]
+  models: [gemini-flash-latest, gemini-3.8-flash, gemini-flash-lite-latest]
 
 meta:
   graph_version: v24.0

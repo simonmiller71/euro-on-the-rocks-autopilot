@@ -1,14 +1,23 @@
-"""Fact-checks the episode against live web results (Gemini + Google Search).
+"""Fact-checks the episode against recent news reports, for free: Gemini pulls out the
+claims and a search query for each, Google News RSS supplies matching reports, and Gemini
+judges each claim against those reports only.
 
 The result feeds the editorial step (so posts use corrected facts) and the
 review gate (so a post that repeats a wrong claim is held, not published).
 """
 from __future__ import annotations
 
+import datetime as dt
+import email.utils
+import html
 import logging
+import re
+import xml.etree.ElementTree as ET
 from urllib.parse import urlparse
 
-from .llm import Gemini, LLMUnavailable, parse_json
+import requests
+
+from .llm import Gemini, LLMUnavailable
 from .transcript import Transcript
 
 log = logging.getLogger(__name__)
@@ -26,12 +35,11 @@ OUTLETS = {
 }
 
 SYSTEM = (
-    "You are a meticulous news fact-checker for a daily European news podcast. "
-    "Use Google Search to verify claims against reporting published on or shortly before the "
-    "episode date. Be strict about numbers, names, titles and whether events already happened."
+    "You are a meticulous news fact-checker for a daily European news podcast. Be strict about "
+    "numbers, names, offices, dates and whether events already happened."
 )
 
-PROMPT = """Episode date: {date}
+EXTRACT = """Episode date: {date}
 Episode title: {title}
 
 Transcript:
@@ -40,17 +48,63 @@ Transcript:
 >>>
 
 Pick the {n} most important checkable factual claims (numbers, names, offices, dates, results,
-events said to have happened or to be scheduled). Skip opinions and jokes.
-Verify each one with Google Search as of {date}.
+events said to have happened or to be scheduled). Skip opinions and jokes. For each, write a short
+news search query (3 to 7 words, names and key nouns, no quotes) that would find reporting on it.
 
-Answer with ONLY a JSON array, no prose, where each item is:
-{{"claim": "the claim as said in the episode (short)",
-  "quote": "the exact words from the transcript that make the claim (max 25 words)",
-  "verdict": "correct" | "wrong" | "outdated" | "unverified",
-  "correction": "the accurate version, or empty if correct",
-  "story": "one or two words naming the story, e.g. Spain election",
-  "outlets": ["names of the news outlets you used, e.g. Reuters"]}}
+Return ONLY JSON: {{"claims": [{{"claim": "...", "quote": "exact words from the transcript, max 25 words",
+"story": "one or two words, e.g. Spain election", "query": "..."}}]}}
 """
+
+JUDGE = """Episode date: {date}. Today is {today}.
+
+Claims made in the episode:
+{claims}
+
+News reports found for them (headline, outlet, date, snippet):
+{evidence}
+
+For each claim, judge it ONLY against these reports:
+- "correct": a report confirms it.
+- "wrong": a report clearly contradicts it (different number, name, result).
+- "outdated": it was true or expected, but reports show events moved on (e.g. someone already resigned).
+- "unverified": the reports do not settle it. Use this whenever in doubt.
+
+Return ONLY JSON: {{"claims": [{{"n": 1, "verdict": "...", "correction": "accurate version or empty",
+"outlets": ["outlets of the reports you relied on"], "evidence": [report numbers]}}]}}
+"""
+
+NEWS_RSS = "https://news.google.com/rss/search"
+
+
+def search_news(query: str, limit: int = 6) -> list[dict]:
+    """Free news search via Google News RSS (no key). Returns recent reports."""
+    try:
+        r = requests.get(NEWS_RSS, timeout=30, headers={"User-Agent": "Mozilla/5.0 eotr-autopilot"},
+                         params={"q": f"{query} when:7d", "hl": "en-GB", "gl": "GB", "ceid": "GB:en"})
+        r.raise_for_status()
+        return parse_news_rss(r.content, limit)
+    except (requests.RequestException, ET.ParseError) as e:
+        log.warning("News search failed for %r: %s", query, e)
+        return []
+
+
+def parse_news_rss(xml: bytes, limit: int = 6) -> list[dict]:
+    out = []
+    for it in ET.fromstring(xml).findall("./channel/item")[:limit]:
+        title = (it.findtext("title") or "").strip()
+        src_el = it.find("source")
+        outlet = (src_el.text or "").strip() if src_el is not None else ""
+        if outlet and title.endswith(" - " + outlet):
+            title = title[: -len(outlet) - 3]
+        desc = re.sub(r"<[^>]+>", " ", html.unescape(it.findtext("description") or ""))
+        desc = re.sub(r"\s+", " ", desc).strip()
+        try:
+            date = email.utils.parsedate_to_datetime(it.findtext("pubDate") or "").date().isoformat()
+        except (TypeError, ValueError):
+            date = ""
+        out.append({"title": title, "outlet": outlet or outlet_name(it.findtext("link") or ""),
+                    "date": date, "url": (it.findtext("link") or "").strip(), "snippet": desc[:300]})
+    return out
 
 
 def outlet_name(url_or_title: str) -> str:
@@ -63,36 +117,54 @@ def outlet_name(url_or_title: str) -> str:
     return host or s
 
 
-def run(t: Transcript, llm: Gemini, n_claims: int = 12) -> dict:
+def run(t: Transcript, llm: Gemini, n_claims: int = 12, search=search_news) -> dict:
     if not llm.available:
         return {"status": "unavailable", "reason": "GEMINI_API_KEY not set", "claims": []}
-    prompt = PROMPT.format(date=t.date.isoformat(), title=t.title, text=t.text, n=n_claims)
     try:
-        text, sources = llm.grounded(prompt, system=SYSTEM)
-        claims = parse_json(text)
-        if isinstance(claims, dict):
-            claims = claims.get("claims", [])
+        ext = llm.generate_json(EXTRACT.format(date=t.date.isoformat(), title=t.title, text=t.text, n=n_claims),
+                                system=SYSTEM, temperature=0.2)
+        claims = [c for c in (ext.get("claims", []) if isinstance(ext, dict) else ext)
+                  if isinstance(c, dict) and c.get("claim")][:n_claims]
+        reports, seen = [], set()
+        for c in claims:
+            c["refs"] = []
+            for rep in search(str(c.get("query") or c["claim"])[:120]):
+                if rep["url"] in seen:
+                    c["refs"].append(next(i for i, x in enumerate(reports, 1) if x["url"] == rep["url"]))
+                    continue
+                seen.add(rep["url"])
+                reports.append(rep)
+                c["refs"].append(len(reports))
+        if not reports:
+            return {"status": "unavailable", "reason": "news search returned nothing", "claims": []}
+        claims_txt = "\n".join(f"{i}. {c['claim']} (said as: {c.get('quote', '')}) [reports {c['refs']}]"
+                               for i, c in enumerate(claims, 1))
+        ev_txt = "\n".join(f"[{i}] {r['title']} | {r['outlet']} | {r['date']} | {r['snippet'][:200]}"
+                           for i, r in enumerate(reports, 1))
+        judged = llm.generate_json(JUDGE.format(date=t.date.isoformat(), today=dt.date.today().isoformat(),
+                                                claims=claims_txt, evidence=ev_txt), system=SYSTEM, temperature=0)
     except (LLMUnavailable, ValueError) as e:
         log.warning("Fact-check failed: %s", e)
         return {"status": "unavailable", "reason": str(e)[:300], "claims": []}
+    verdicts = {int(j.get("n", 0)): j for j in judged.get("claims", []) if isinstance(j, dict)}
     clean = []
-    for c in claims or []:
-        if not isinstance(c, dict) or not c.get("claim"):
-            continue
-        verdict = str(c.get("verdict", "unverified")).lower().strip()
+    for i, c in enumerate(claims, 1):
+        j = verdicts.get(i, {})
+        verdict = str(j.get("verdict", "unverified")).lower().strip()
         if verdict not in {"correct", "wrong", "outdated", "unverified"}:
             verdict = "unverified"
+        used = [reports[k - 1] for k in (j.get("evidence") or []) if isinstance(k, int) and 0 < k <= len(reports)]
         clean.append({
-            "claim": str(c.get("claim", ""))[:300],
-            "quote": str(c.get("quote", ""))[:300],
-            "verdict": verdict,
-            "correction": str(c.get("correction", "") or "")[:400],
+            "claim": str(c.get("claim", ""))[:300], "quote": str(c.get("quote", ""))[:300],
+            "verdict": verdict, "correction": str(j.get("correction", "") or "")[:400],
             "story": str(c.get("story", ""))[:60],
-            "outlets": [str(o) for o in (c.get("outlets") or [])][:5],
+            "outlets": list(dict.fromkeys([str(o) for o in (j.get("outlets") or [])] + [u["outlet"] for u in used]))[:5],
+            "evidence": [{"title": u["title"], "outlet": u["outlet"], "url": u["url"], "date": u["date"]} for u in used][:4],
         })
-    web = [{"title": s["title"], "url": s["url"], "outlet": outlet_name(s["title"] or s["url"])}
-           for s in sources]
-    return {"status": "ok", "claims": clean, "web_sources": web}
+    web = [{"title": r["title"], "url": r["url"], "outlet": r["outlet"]} for r in reports]
+    log.info("Fact-check: %d claims, %d news reports, %d problems", len(clean), len(reports),
+             sum(c["verdict"] in ("wrong", "outdated") for c in clean))
+    return {"status": "ok", "method": "news-search", "claims": clean, "web_sources": web}
 
 
 def problems(fc: dict) -> list[dict]:

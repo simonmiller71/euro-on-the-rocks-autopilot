@@ -32,7 +32,14 @@ class Gemini:
     def available(self) -> bool:
         return bool(self.key)
 
+    _last_call = 0.0
+    MIN_GAP = 7.0  # seconds between calls: stays under the free tier's per-minute limit
+
     def _call(self, body: dict) -> tuple[dict, str]:
+        wait = Gemini._last_call + self.MIN_GAP - time.time()
+        if wait > 0:
+            time.sleep(wait)
+        Gemini._last_call = time.time()
         if not self.key:
             raise LLMUnavailable("GEMINI_API_KEY is not set")
         last = None
@@ -53,7 +60,7 @@ class Gemini:
                     break
                 last = f"{model}: HTTP {r.status_code} {r.text[:300]}"
                 if r.status_code in (429, 500, 502, 503, 504):
-                    time.sleep(10 * (attempt + 1))
+                    time.sleep(15 * (attempt + 1))
                     continue
                 break  # 400/403/404: try next model
             log.warning("Gemini model failed, trying next: %s", last)
