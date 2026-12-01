@@ -179,10 +179,54 @@ def _run(t: Transcript, llm: Gemini, n_claims: int, search) -> dict:
             "outlets": list(dict.fromkeys([str(o) for o in (j.get("outlets") or [])] + [u["outlet"] for u in used]))[:5],
             "evidence": [{"title": u["title"], "outlet": u["outlet"], "url": u["url"], "date": u["date"]} for u in used][:4],
         })
-    web = [{"title": r["title"], "url": r["url"], "outlet": r["outlet"]} for r in reports]
+    web = [{"title": r["title"], "url": r["url"], "outlet": r["outlet"], "date": r.get("date", "")} for r in reports]
     log.info("Fact-check: %d claims, %d news reports, %d problems", len(clean), len(reports),
              sum(c["verdict"] in ("wrong", "outdated") for c in clean))
     return {"status": "ok", "method": "news-search", "claims": clean, "web_sources": web}
+
+
+MAJOR = {"Reuters", "AP", "BBC", "The Guardian", "Financial Times", "Politico Europe", "Euronews",
+         "DW", "France 24", "Le Monde", "The New York Times", "Bloomberg", "AFP", "The Economist",
+         "El País", "Der Spiegel", "The Independent", "Sky News", "The Times", "The Telegraph"}
+
+
+def press_headline(story: dict, fc: dict) -> dict | None:
+    """Picks a real outlet's headline about this story, from the reports the fact-check
+    read, for the headline card. Prefers reports that backed a correct claim."""
+    country = (story.get("country") or "").lower()
+    words = {w for w in re.findall(r"[a-z]{5,}", (story.get("headline", "") + " " + story.get("dek", "")).lower())}
+    wanted = {o.lower() for o in story.get("outlets", [])}
+    cands: dict[str, tuple[float, dict]] = {}
+
+    def consider(r: dict, bonus: float) -> None:
+        title = (r.get("title") or "").strip()
+        if not title or not r.get("outlet") or not 25 <= len(title) <= 140:
+            return
+        low = title.lower()
+        score = bonus + len(words & set(re.findall(r"[a-z]{5,}", low))) * 0.6
+        if country and country in low:
+            score += 2
+        if r["outlet"].lower() in wanted:
+            score += 1
+        if r["outlet"] in MAJOR:
+            score += 1
+        if score > cands.get(r["url"], (-1, None))[0]:
+            cands[r["url"]] = (score, r)
+
+    for c in fc.get("claims", []):
+        if c.get("verdict") in ("wrong", "outdated"):
+            continue
+        same_story = country and country in (c.get("story", "") + " " + c.get("claim", "")).lower()
+        for r in c.get("evidence", []):
+            consider(r, (2 if same_story else 0) + (1 if c.get("verdict") == "correct" else 0))
+    for r in fc.get("web_sources", []):
+        consider(r, 0)
+    if not cands:
+        return None
+    score, best = max(cands.values(), key=lambda x: x[0])
+    if score < 3:
+        return None
+    return {"title": best["title"], "outlet": best["outlet"], "url": best["url"], "date": best.get("date", "")}
 
 
 def problems(fc: dict) -> list[dict]:

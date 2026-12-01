@@ -45,6 +45,12 @@ def build_pack(t: Transcript, cfg: dict, out_dir: Path, audio: Path | None = Non
         plan.setdefault("source", "override")
     else:
         plan = editorial.build_plan(t, fc, llm, cfg)
+    for st in plan["stories"]:
+        try:
+            st["press"] = factcheck.press_headline(st, fc)
+        except Exception as e:  # never let this optional card break the pack
+            log.warning("No press headline for story %s: %s", st.get("id"), e)
+            st["press"] = None
     caps = captions.build(plan, ep, cfg)
     (out_dir / "captions.md").write_text(captions.to_markdown(caps, plan), encoding="utf-8")
 
@@ -101,6 +107,13 @@ def plan_posts(plan: dict, caps: dict, files: dict, cfg: dict) -> list[dict]:
             cap = caps[f"reel_{sid}"]
         elif kind == "quote":
             pid, assets, cap = f"quote_{sid}", [Path(files[f"quote_{sid}"]).name], caps[f"quote_{sid}"]
+        elif kind == "headline":
+            if f"headline_{sid}" in files:
+                pid, assets, cap = f"headline_{sid}", [Path(files[f"headline_{sid}"]).name], caps[f"headline_{sid}"]
+            else:  # no matching news headline found: use the quote card instead
+                kind, pid, assets, cap = "quote", f"quote_{sid}", [Path(files[f"quote_{sid}"]).name], caps[f"quote_{sid}"]
+            if any(x["id"] == pid for x in posts):
+                continue
         elif kind == "story_card":
             pid, assets, cap = f"card_{sid}", [Path(files[f"card_{sid}"]).name], caps[f"card_{sid}"]
         else:
@@ -128,6 +141,8 @@ def gate(posts: list[dict], plan: dict, caps: dict, fc: dict, llm: Gemini, cfg: 
         if s:
             text += f" | headline: {s['headline']} | dek: {s['dek']}"
             text += f" | audio clip: {s['clip_text']}" if p["kind"] == "reel" else f" | quote: {s['quote']}"
+            if p["kind"] == "headline" and s.get("press"):
+                text += f" | news headline shown (from {s['press']['outlet']}): {s['press']['title']}"
         else:
             text += " | " + " | ".join(f"{x['headline']} {x['dek']}" for x in plan["stories"])
         items[p["id"]] = text

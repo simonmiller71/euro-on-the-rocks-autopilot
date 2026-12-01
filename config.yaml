@@ -37,9 +37,11 @@ factcheck:
   required: true
 
 # What gets published each day, and when (local time in show.timezone).
-# kinds: carousel | reel | quote | story_card
+# kinds: carousel | reel | quote | headline | story_card
+# headline: a real outlet's headline about the story, in our own design, credited.
 schedule:
   - {time: "07:30", kind: carousel, platforms: [instagram, facebook]}
+  - {time: "10:00", kind: headline, story: 3, platforms: [instagram, facebook]}
   - {time: "12:30", kind: reel, story: 1, platforms: [instagram, facebook, youtube, tiktok]}
   - {time: "17:00", kind: quote, story: 2, platforms: [instagram, facebook]}
   - {time: "19:30", kind: reel, story: 2, platforms: [instagram, facebook, youtube, tiktok]}

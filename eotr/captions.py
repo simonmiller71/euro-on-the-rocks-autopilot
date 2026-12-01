@@ -57,6 +57,16 @@ def build(plan: dict, ep: dict, cfg: dict) -> dict:
             "facebook": f"“{s['quote']}”\n\n{s['dek']}\n\n🎧 {link}\n\n{disclosure}{src}",
         }
         caps[f"card_{sid}"] = caps[f"quote_{sid}"]
+        pr = s.get("press")
+        if pr:
+            credit = f"Headline: {pr['outlet']}."
+            comment = s.get("tiktok_line") or s["headline"]
+            caps[f"headline_{sid}"] = {
+                "instagram": f"{s['flag']} {comment}\n\n{s['dek']}\n\n🎧 Full episode on Spotify, link in bio.\n\n"
+                             f"{credit} {disclosure}{src}\n\n{tags}",
+                "facebook": f"{s['flag']} {comment}\n\n“{pr['title']}” ({pr['outlet']}): {pr['url']}\n\n"
+                            f"{s['dek']}\n\n🎧 {link}\n\n{disclosure}{src}",
+            }
     return caps
 
 
@@ -70,7 +80,7 @@ def to_markdown(caps: dict, plan: dict) -> str:
         if key.startswith("card_"):
             continue
         kind, _, sid = key.partition("_")
-        head = {"carousel": "Carousel (all stories)", "reel": "Audiogram reel", "quote": "Quote card"}[kind]
+        head = {"carousel": "Carousel (all stories)", "reel": "Audiogram reel", "quote": "Quote card", "headline": "Headline card"}[kind]
         if sid:
             head += f" · story {sid}: {titles.get(int(sid), '')}"
         out += [f"## {head}", ""]

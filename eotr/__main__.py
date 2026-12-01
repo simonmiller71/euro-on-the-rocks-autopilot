@@ -26,6 +26,8 @@ def main() -> None:
     tp.add_argument("--day", required=True)
     tp.add_argument("--post", required=True, help="e.g. quote_2, carousel, reel_1")
     tp.add_argument("--platforms", default="instagram,facebook")
+    hp = sub.add_parser("headline-preview", help="render headline cards for a saved day into previews/")
+    hp.add_argument("--day", required=True)
     pk = sub.add_parser("pack")
     pk.add_argument("--transcript", required=True, type=Path)
     pk.add_argument("--audio", type=Path)
@@ -53,6 +55,29 @@ def main() -> None:
                 enc = it.find("enclosure")
                 print(" -", it.findtext("pubDate"), "|", it.findtext("title"), "|", enc.get("type") if enc is not None else "NO AUDIO",
                       enc.get("length") if enc is not None else "")
+        return
+    if a.cmd == "headline-preview":
+        import re, time
+        from . import factcheck, render
+        st = json.loads((ROOT / "state" / "episodes" / f"{a.day}.json").read_text())
+        out = ROOT / "previews" / a.day
+        out.mkdir(parents=True, exist_ok=True)
+        plan = {"stories": []}
+        for s in st["stories"]:
+            words = [w for w in re.findall(r"[A-Za-z]{5,}", s["dek"])][:4]
+            reports = factcheck.search_news(" ".join([s.get("country") or s["kicker"].title()] + words), 10)
+            reports += factcheck.search_news(s.get("country") or s["kicker"].title(), 10)
+            time.sleep(2)
+            s["press"] = factcheck.press_headline(s, {"web_sources": reports})
+            print(s["kicker"], "->", s["press"])
+            plan["stories"].append(s)
+        import datetime as _dt
+        d = _dt.date.fromisoformat(a.day)
+        ep = {"date_short": d.strftime("%a %-d %b").upper()}
+        with render.Renderer(out) as r:
+            for i, s in enumerate(plan["stories"], 1):
+                if s.get("press"):
+                    render.render_headline(r, s, i, ep)
         return
     if a.cmd == "test-post":
         cfg = load_config()

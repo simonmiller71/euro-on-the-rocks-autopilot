@@ -60,6 +60,8 @@ jobs:
         run: |
           if [ "$TEST_POST" = "check" ]; then
             python -m eotr check
+          elif [[ "$TEST_POST" == headline-preview:* ]]; then
+            python -m eotr headline-preview --day "${TEST_POST#headline-preview:}"
           elif [ -n "$TEST_POST" ]; then
             IFS=: read -r DAY POST PLATS <<< "$TEST_POST"
             python -m eotr test-post --day "$DAY" --post "$POST" --platforms "${PLATS:-instagram,facebook}"
@@ -73,6 +75,7 @@ jobs:
           git config user.name "eotr-autopilot"
           git config user.email "actions@users.noreply.github.com"
           git add state STATUS.md 2>/dev/null || true
+          if [ -d previews ]; then git add previews; fi
           if ! git diff --cached --quiet; then
             git commit -q -m "autopilot: update state"
             for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
