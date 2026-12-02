@@ -1,0 +1,296 @@
+{
+  "day": "2026-12-02",
+  "title": "Letters From the War Office",
+  "spotify_url": "https://open.spotify.com/episode/6D6gdSlAGoCSnczHDRGZLU",
+  "plan_source": "heuristic",
+  "factcheck_status": "ok",
+  "factcheck_problems": [],
+  "stories": [
+    {
+      "country": "Europe",
+      "flag": "🇪🇺",
+      "kicker": "EUROPE",
+      "headline": "Not love letters.",
+      "dek": "Not letters to the editor.",
+      "stats": [],
+      "quote_sentences": [
+        2,
+        2
+      ],
+      "clip_sentences": [
+        2,
+        4
+      ],
+      "outlets": [],
+      "hashtags": [
+        "#Europe"
+      ],
+      "blurb": "Not love letters. Not letters to the editor.",
+      "tiktok_line": "Not love letters.",
+      "youtube_title": "Not love letters.",
+      "id": 1,
+      "quote": "Not love letters.",
+      "clip_text": "Not love letters. Not letters to the editor. The Ministry of Defence has written to about one hundred thousand former service personnel, the men and women of the Strategic Reserve, asking them, very politely, whether they might fancy another go.",
+      "press": null
+    },
+    {
+      "country": "France",
+      "flag": "🇫🇷",
+      "kicker": "FRANCE",
+      "headline": "Pause and admire the scene.",
+      "dek": "Britain left the European Union years ago, and while Paris and Berlin have spent the autumn arguing over who pays for whose budget, London has…",
+      "stats": [],
+      "quote_sentences": [
+        30,
+        30
+      ],
+      "clip_sentences": [
+        6,
+        8
+      ],
+      "outlets": [],
+      "hashtags": [
+        "#France"
+      ],
+      "blurb": "Now, pause and admire the scene. Britain left the European Union years ago, and while Paris and Berlin have spent the autumn arguing over who pays for whose budget, London has quietly decided to update its address book, just in case.",
+      "tiktok_line": "Now, pause and admire the scene.",
+      "youtube_title": "Now, pause and admire the scene.",
+      "id": 2,
+      "quote": "A hospital worker called Marie Josee, fifty four years old, told a reporter that every strike day costs her eighty euros, and one less day counted toward her pension.",
+      "clip_text": "Now, pause and admire the scene. Britain left the European Union years ago, and while Paris and Berlin have spent the autumn arguing over who pays for whose budget, London has quietly decided to update its address book, just in case. It is the most British approach to the prospect of war imaginable.",
+      "press": null
+    },
+    {
+      "country": "Spain",
+      "flag": "🇪🇸",
+      "kicker": "SPAIN",
+      "headline": "Over in Spain, the courtship continues, and it is moving at the…",
+      "dek": "On Tuesday, Alberto Nunez Feijoo convened the Popular Party board in Madrid, and he brought the old guard with him.",
+      "stats": [],
+      "quote_sentences": [
+        76,
+        76
+      ],
+      "clip_sentences": [
+        38,
+        40
+      ],
+      "outlets": [],
+      "hashtags": [
+        "#Spain"
+      ],
+      "blurb": "Over in Spain, the courtship continues, and it is moving at the speed of a very polite chess game. On Tuesday, Alberto Nunez Feijoo convened the Popular Party board in Madrid, and he brought the old guard with him.",
+      "tiktok_line": "Over in Spain, the courtship continues, and it is moving at the speed of a…",
+      "youtube_title": "Over in Spain, the courtship continues, and it is moving…",
+      "id": 3,
+      "quote": "The fines took effect at once, but parliament must approve them within forty five days, and the students have already turned down the stipend increase he offered them instead.",
+      "clip_text": "Over in Spain, the courtship continues, and it is moving at the speed of a very polite chess game. On Tuesday, Alberto Nunez Feijoo convened the Popular Party board in Madrid, and he brought the old guard with him. Jose Maria Aznar and Mariano Rajoy, the only two prime ministers the party has produced since the return of democracy, sat beside him for the cameras.",
+      "press": {
+        "title": "Who is Alberto Nuñez Feijoo, the 'predictable' conservative set to be Spain's next PM?",
+        "outlet": "France 24",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQXlUTnNIVHFlb1pfTWMtNFdWSmNsdm5fa3ByYzhUVnB3NGVTZ3lidVhVUnpwekY4NmF1Wk41T3pLWVB3NXB0dHQ4WnVteUIyd3ZaV19OQnN3OVlzOVFWdXRoYi1nQ0x0Mk9qZVV0Ul92UWZaVGx2MElnUjdQUlNlWHhyVGdoQUMwcWhOLWdBTG1wUmVOMElhTjNKRk9sVHB0dWNSZlkxVHRYUlVVS2ZRZ1ItVzRYNkE4ZERxSFFsRUZmRmc?oc=5",
+        "date": "2026-11-30"
+      }
+    }
+  ],
+  "clips": {
+    "1": {
+      "file": "story1_audiogram.mp4",
+      "start": 24.61,
+      "end": 40.19,
+      "seconds": 15.6,
+      "aligned": true
+    },
+    "2": {
+      "file": "story2_audiogram.mp4",
+      "start": 57.38,
+      "end": 76.88,
+      "seconds": 19.5,
+      "aligned": true
+    }
+  },
+  "posts": [
+    {
+      "id": "carousel",
+      "kind": "carousel",
+      "story": null,
+      "time": "07:30",
+      "assets": [
+        "carousel_00_cover.png",
+        "carousel_01_europe.png",
+        "carousel_02_france.png",
+        "carousel_03_spain.png",
+        "carousel_99_cta.png"
+      ],
+      "caption": {
+        "instagram": "Letters From the War Office: today in Europe. ⬅️ Swipe for today in Europe.\n\n1. 🇪🇺 Not love letters.\n2. 🇫🇷 Pause and admire the scene.\n3. 🇪🇸 Over in Spain, the courtship continues, and it is moving at the…\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news.\n\n#Europe #France #Spain #EuroOnTheRocks #EuropeNews #EUpolitics",
+        "facebook": "Letters From the War Office: Letters From the War Office\n\n🇪🇺 Not letters to the editor.\n🇫🇷 Britain left the European Union years ago, and while Paris and Berlin have spent the autumn arguing over who pays for whose budget, London has…\n🇪🇸 On Tuesday, Alberto Nunez Feijoo convened the Popular Party board in Madrid, and he brought the old guard with him.\n\n🎧 Listen: https://open.spotify.com/episode/6D6gdSlAGoCSnczHDRGZLU\n\nAI-generated newscast about real news."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-02T15:07:50.985185+00:00"
+    },
+    {
+      "id": "headline_3",
+      "kind": "headline",
+      "story": 3,
+      "time": "10:00",
+      "assets": [
+        "story3_headline_square.png"
+      ],
+      "caption": {
+        "instagram": "🇪🇸 Over in Spain, the courtship continues, and it is moving at the speed of a…\n\nOn Tuesday, Alberto Nunez Feijoo convened the Popular Party board in Madrid, and he brought the old guard with him.\n\n🎧 Full episode on Spotify, link in bio.\n\nHeadline: France 24. AI-generated newscast about real news.\n\n#Spain #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇪🇸 Over in Spain, the courtship continues, and it is moving at the speed of a…\n\n“Who is Alberto Nuñez Feijoo, the 'predictable' conservative set to be Spain's next PM?” (France 24): https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQXlUTnNIVHFlb1pfTWMtNFdWSmNsdm5fa3ByYzhUVnB3NGVTZ3lidVhVUnpwekY4NmF1Wk41T3pLWVB3NXB0dHQ4WnVteUIyd3ZaV19OQnN3OVlzOVFWdXRoYi1nQ0x0Mk9qZVV0Ul92UWZaVGx2MElnUjdQUlNlWHhyVGdoQUMwcWhOLWdBTG1wUmVOMElhTjNKRk9sVHB0dWNSZlkxVHRYUlVVS2ZRZ1ItVzRYNkE4ZERxSFFsRUZmRmc?oc=5\n\nOn Tuesday, Alberto Nunez Feijoo convened the Popular Party board in Madrid, and he brought the old guard with him.\n\n🎧 https://open.spotify.com/episode/6D6gdSlAGoCSnczHDRGZLU\n\nAI-generated newscast about real news."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-02T16:07:50.985185+00:00"
+    },
+    {
+      "id": "reel_1",
+      "kind": "reel",
+      "story": 1,
+      "time": "12:30",
+      "assets": [
+        "story1_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇪🇺 Not love letters.\n\nNot love letters. Not letters to the editor.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news.\n\n#Europe #EuroOnTheRocks #EuropeNews #EUpolitics",
+        "facebook": "🇪🇺 Not love letters.\n\nNot love letters. Not letters to the editor.\n\n🎧 Full episode: https://open.spotify.com/episode/6D6gdSlAGoCSnczHDRGZLU\n\nAI-generated newscast about real news.",
+        "tiktok": "Not love letters. Full episode: link in bio. AI-generated newscast about real news. #Europe #EuroOnTheRocks #EuropeNews #EUpolitics",
+        "youtube_title": "Not love letters. #Shorts",
+        "youtube_description": "Not letters to the editor.\n\nFull episode: https://open.spotify.com/episode/6D6gdSlAGoCSnczHDRGZLU\n\nEuro on the Rocks is an AI-generated daily newscast about real European news.\n\n#Shorts #Europe #EuroOnTheRocks #EuropeNews #EUpolitics"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-02T17:07:50.985185+00:00"
+    },
+    {
+      "id": "quote_2",
+      "kind": "quote",
+      "story": 2,
+      "time": "17:00",
+      "assets": [
+        "story2_quote_square.png"
+      ],
+      "caption": {
+        "instagram": "🇫🇷 Pause and admire the scene.\n\nBritain left the European Union years ago, and while Paris and Berlin have spent the autumn arguing over who pays for whose budget, London has…\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news.\n\n#France #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "“A hospital worker called Marie Josee, fifty four years old, told a reporter that every strike day costs her eighty euros, and one less day counted toward her pension.”\n\nBritain left the European Union years ago, and while Paris and Berlin have spent the autumn arguing over who pays for whose budget, London has…\n\n🎧 https://open.spotify.com/episode/6D6gdSlAGoCSnczHDRGZLU\n\nAI-generated newscast about real news."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-02T18:07:50.985185+00:00"
+    },
+    {
+      "id": "reel_2",
+      "kind": "reel",
+      "story": 2,
+      "time": "19:30",
+      "assets": [
+        "story2_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇫🇷 Pause and admire the scene.\n\nNow, pause and admire the scene. Britain left the European Union years ago, and while Paris and Berlin have spent the autumn arguing over who pays for whose budget, London has quietly decided to update its address book, just in case.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news.\n\n#France #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇫🇷 Pause and admire the scene.\n\nNow, pause and admire the scene. Britain left the European Union years ago, and while Paris and Berlin have spent the autumn arguing over who pays for whose budget, London has quietly decided to update its address book, just in case.\n\n🎧 Full episode: https://open.spotify.com/episode/6D6gdSlAGoCSnczHDRGZLU\n\nAI-generated newscast about real news.",
+        "tiktok": "Now, pause and admire the scene. Full episode: link in bio. AI-generated newscast about real news. #France #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "youtube_title": "Now, pause and admire the scene. #Shorts",
+        "youtube_description": "Britain left the European Union years ago, and while Paris and Berlin have spent the autumn arguing over who pays for whose budget, London has…\n\nFull episode: https://open.spotify.com/episode/6D6gdSlAGoCSnczHDRGZLU\n\nEuro on the Rocks is an AI-generated daily newscast about real European news.\n\n#Shorts #France #EuroOnTheRocks #Europe #EuropeNews"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-02T19:07:50.985185+00:00"
+    }
+  ],
+  "files": {
+    "carousel_00_cover": "carousel_00_cover.png",
+    "carousel_01": "carousel_01_europe.png",
+    "card_1": "story1_card_vertical.png",
+    "quote_1": "story1_quote_square.png",
+    "carousel_02": "carousel_02_france.png",
+    "card_2": "story2_card_vertical.png",
+    "quote_2": "story2_quote_square.png",
+    "carousel_03": "carousel_03_spain.png",
+    "card_3": "story3_card_vertical.png",
+    "quote_3": "story3_quote_square.png",
+    "headline_3": "story3_headline_square.png",
+    "carousel_99_cta": "carousel_99_cta.png",
+    "reel_1": "story1_audiogram.mp4",
+    "reel_2": "story2_audiogram.mp4"
+  },
+  "hosted": true,
+  "drive_folder": "https://drive.google.com/drive/folders/1jKxh8Rn526AA-z7sOTQZI0DPuVZjXuHY"
+}

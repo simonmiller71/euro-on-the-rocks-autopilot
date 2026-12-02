@@ -2,6 +2,18 @@
 
 Updated automatically after every run.
 
+## 2026-12-02 · Letters From the War Office
+
+Pack: https://drive.google.com/drive/folders/1jKxh8Rn526AA-z7sOTQZI0DPuVZjXuHY
+
+| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
+|---|---|---|---|---|---|
+| 2026-12-02T15:07 | carousel | pending | pending | - | - |
+| 2026-12-02T16:07 | headline_3 | pending | pending | - | - |
+| 2026-12-02T17:07 | reel_1 | pending | pending | pending | disabled |
+| 2026-12-02T18:07 | quote_2 | pending | pending | - | - |
+| 2026-12-02T19:07 | reel_2 | pending | pending | pending | disabled |
+
 ## 2026-12-01 · The Day France Downed Tools
 
 Pack: https://drive.google.com/drive/folders/1L3iKcTZWQ9CxFjBf3aDSFdLbdBg8EKZg
@@ -9,7 +21,7 @@ Pack: https://drive.google.com/drive/folders/1L3iKcTZWQ9CxFjBf3aDSFdLbdBg8EKZg
 | Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
 |---|---|---|---|---|---|
 | 2026-12-01T18:58 | carousel | done | done ([view](https://www.facebook.com/1537853982738883_122104452741562549)) | - | - |
-| 2026-12-01T19:58 | reel_1 | done ([view](https://www.instagram.com/reel/DgasOAFAdQa/)) | done ([view](https://www.facebook.com/2230896814509841)) | pending | disabled |
+| 2026-12-01T19:58 | reel_1 | done ([view](https://www.instagram.com/reel/DgasOAFAdQa/)) | done ([view](https://www.facebook.com/2230896814509841)) | skipped (too late) | disabled |
 | 2026-12-01T20:58 | quote_2 | done ([view](https://www.instagram.com/p/Dga5xc7DQ4x/)) | done ([view](https://www.facebook.com/122104505103562549)) | - | - |
 | 2026-12-01T21:58 | reel_2 | done ([view](https://www.instagram.com/reel/DgbAlVfqnn_/)) | done ([view](https://www.facebook.com/1179452031691681)) | pending | disabled |
 

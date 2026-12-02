@@ -265,9 +265,9 @@
           "link": "https://www.facebook.com/2230896814509841"
         },
         "youtube": {
-          "status": "pending",
+          "status": "skipped",
           "attempts": 0,
-          "reason": "credentials not set yet"
+          "reason": "too late"
         },
         "tiktok": {
           "status": "disabled"
