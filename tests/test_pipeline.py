@@ -62,3 +62,14 @@ def test_schedule_moves_past_slots():
     assert dues[1] == now + dt.timedelta(minutes=65)               # keeps posts an hour apart
     assert dues[2] == dt.datetime(2026, 12, 1, 16, 0, tzinfo=dt.timezone.utc)  # 17:00 Paris kept
     assert dues == sorted(dues)
+
+
+def test_schedule_catches_up_reels_first():
+    cfg = load_config()
+    pack = {"posts": [{"time": "07:30", "kind": "carousel"}, {"time": "12:30", "kind": "reel"},
+                      {"time": "17:00", "kind": "quote"}, {"time": "19:30", "kind": "reel"}]}
+    now = dt.datetime(2026, 12, 1, 15, 0, tzinfo=dt.timezone.utc)  # 16:00 Paris
+    pipeline.schedule(pack, cfg, now)
+    order = sorted(pack["posts"], key=lambda p: p["due_utc"])
+    assert [p["kind"] for p in order][:2] == ["reel", "carousel"]
+    assert order[0]["due_utc"] == (now + dt.timedelta(minutes=5)).isoformat()

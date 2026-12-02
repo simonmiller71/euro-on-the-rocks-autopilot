@@ -190,12 +190,15 @@ def schedule(pack: dict, cfg: dict, now: dt.datetime) -> None:
     tz = ZoneInfo(cfg["show"]["timezone"])
     local_now = now.astimezone(tz)
     day = local_now.date()
-    nxt = now + dt.timedelta(minutes=5)
-    for p in sorted(pack["posts"], key=lambda x: x["time"]):
+    def slot(p):
         hh, mm = (int(x) for x in p["time"].split(":"))
-        due = dt.datetime(day.year, day.month, day.day, hh, mm, tzinfo=tz).astimezone(dt.timezone.utc)
-        if due < nxt:
-            due = nxt
+        return dt.datetime(day.year, day.month, day.day, hh, mm, tzinfo=tz).astimezone(dt.timezone.utc)
+    nxt = now + dt.timedelta(minutes=5)
+    # slots already missed are caught up first, reels before anything else
+    late = sorted((p for p in pack["posts"] if slot(p) < nxt), key=lambda p: (p.get("kind") != "reel", p["time"]))
+    ontime = sorted((p for p in pack["posts"] if slot(p) >= nxt), key=lambda p: p["time"])
+    for p in late + ontime:
+        due = max(slot(p), nxt)
         p["due_utc"] = due.isoformat()
         nxt = due + dt.timedelta(minutes=60)
 
@@ -243,6 +246,13 @@ def process_new(cfg: dict, now: dt.datetime) -> list[str]:
         work = out_dir / ".work"
         work.mkdir(parents=True, exist_ok=True)
         audio = from_drive(drive, folder, t.date, work) or from_rss(t.date, t.title, work, cfg.get("rss_feed_url"))
+        local_hour = now.astimezone(ZoneInfo(cfg["show"]["timezone"])).hour
+        if not audio and (now.date() - t.date).days < 1 and local_hour < 20:
+            # Reels are the priority: wait for the episode audio (RSS can lag the
+            # transcript) and try again next run, instead of building reels without it.
+            log.warning("No episode audio yet for %s; waiting for it (retry next run)", t.date)
+            shutil.rmtree(work, ignore_errors=True)
+            continue
         if not audio:
             log.warning("No episode audio found; reels fall back to image cards")
         pack = build_pack(t, cfg, out_dir, audio)
@@ -286,7 +296,7 @@ def publish_due(cfg: dict, now: dt.datetime) -> None:
         if not media_dir.exists() or not any(media_dir.iterdir()):
             hosting.fetch_day(pack["day"], media_dir)
         for p in due_posts:
-            if now - dt.datetime.fromisoformat(p["due_utc"]) > dt.timedelta(hours=18):
+            if now - dt.datetime.fromisoformat(p["due_utc"]) > dt.timedelta(hours=48 if p.get("kind") == "reel" else 18):
                 for st in p["platforms"].values():
                     if st["status"] in ("pending", "error"):
                         st.update(status="skipped", reason="too late")
