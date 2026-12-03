@@ -1,7 +1,7 @@
 name: Heartbeat
 
 # Backup timer. GitHub's own hourly schedule has not been firing for this repo,
-# so this job starts the Autopilot once an hour itself, for almost 6 hours, then
+# so this job starts the Autopilot every 20 minutes itself, for almost 6 hours, then
 # starts a fresh copy of itself before it ends. Free on a public repository.
 # Start it once from the Actions tab (Heartbeat > Run workflow) if the chain ever stops.
 
@@ -22,16 +22,17 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 340
     steps:
-      - name: Start the Autopilot every hour
+      - name: Start the Autopilot every 20 minutes
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
         run: |
-          # 5 starts, one an hour, then hand over well before the 6-hour job limit
-          for i in 1 2 3 4 5; do
+          # 15 starts, one every 20 minutes (so posts go out close to their time),
+          # then hand over well before the 6-hour job limit
+          for i in $(seq 1 15); do
             gh api -X POST "repos/$REPO/actions/workflows/autopilot.yml/dispatches" -f ref=main \
               && echo "Autopilot started at $(date -u +%H:%M)" || echo "Could not start Autopilot"
-            sleep 3600
+            sleep 1200
           done
       - name: Hand over to a fresh heartbeat
         if: ${{ !cancelled() }}   # not when replaced by a newer heartbeat
