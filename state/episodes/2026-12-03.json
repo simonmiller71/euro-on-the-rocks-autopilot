@@ -232,12 +232,12 @@
       "platforms": {
         "instagram": {
           "status": "error",
-          "attempts": 1,
+          "attempts": 2,
           "error": "media files missing"
         },
         "facebook": {
           "status": "error",
-          "attempts": 1,
+          "attempts": 2,
           "error": "media files missing"
         }
       },
