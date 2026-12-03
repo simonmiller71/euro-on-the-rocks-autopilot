@@ -231,12 +231,14 @@
       },
       "platforms": {
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "error",
+          "attempts": 1,
+          "error": "media files missing"
         },
         "facebook": {
-          "status": "pending",
-          "attempts": 0
+          "status": "error",
+          "attempts": 1,
+          "error": "media files missing"
         }
       },
       "review": {
