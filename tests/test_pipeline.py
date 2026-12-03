@@ -25,6 +25,7 @@ def test_parse():
 
 def test_plan_and_captions():
     cfg = load_config()
+    cfg["show"]["timezone"] = "Europe/Paris"
     t = transcript()
     sents, _ = editorial.numbered(t)
     plan = editorial._sanitise(json.loads((FX / "plan_2026-11-30.json").read_text()), sents, cfg)
@@ -45,6 +46,7 @@ def test_plan_and_captions():
 
 def test_heuristic_plan_without_llm():
     cfg = load_config()
+    cfg["show"]["timezone"] = "Europe/Paris"
     t = transcript()
     sents, _ = editorial.numbered(t)
     plan = editorial._sanitise(editorial.heuristic_plan(t, sents, cfg), sents, cfg)
@@ -54,6 +56,7 @@ def test_heuristic_plan_without_llm():
 
 def test_schedule_moves_past_slots():
     cfg = load_config()
+    cfg["show"]["timezone"] = "Europe/Paris"
     pack = {"posts": [{"time": "07:30"}, {"time": "12:30"}, {"time": "17:00"}]}
     now = dt.datetime(2026, 12, 1, 11, 0, tzinfo=dt.timezone.utc)  # 12:00 in Paris
     pipeline.schedule(pack, cfg, now)
@@ -66,6 +69,7 @@ def test_schedule_moves_past_slots():
 
 def test_schedule_catches_up_reels_first():
     cfg = load_config()
+    cfg["show"]["timezone"] = "Europe/Paris"
     pack = {"posts": [{"time": "07:30", "kind": "carousel"}, {"time": "12:30", "kind": "reel"},
                       {"time": "17:00", "kind": "quote"}, {"time": "19:30", "kind": "reel"}]}
     now = dt.datetime(2026, 12, 1, 15, 0, tzinfo=dt.timezone.utc)  # 16:00 Paris

@@ -7,7 +7,7 @@ show:
   spotify_show_url: https://open.spotify.com/show/5p3PitDrvBUOCPYkuZ5GtG
   instagram: euro_on_the_rocks
   tiktok: euro_on_the_rocks
-  timezone: Europe/Paris          # all posting slots below are in this zone
+  timezone: America/Sao_Paulo     # all posting slots below are in this zone (Simon's Brazil time)
   ai_disclosure: AI-generated newscast about real news.
 
 drive:
@@ -40,11 +40,11 @@ factcheck:
 # kinds: carousel | reel | quote | headline | story_card
 # headline: a real outlet's headline about the story, in our own design, credited.
 schedule:
-  - {time: "07:30", kind: carousel, platforms: [instagram, facebook]}
-  - {time: "10:00", kind: headline, story: 3, platforms: [instagram, facebook]}
-  - {time: "12:30", kind: reel, story: 1, platforms: [instagram, facebook, youtube, tiktok]}
-  - {time: "17:00", kind: quote, story: 2, platforms: [instagram, facebook]}
-  - {time: "19:30", kind: reel, story: 2, platforms: [instagram, facebook, youtube, tiktok]}
+  - {time: "09:00", kind: reel, story: 1, platforms: [instagram, facebook, youtube, tiktok]}
+  - {time: "10:45", kind: carousel, platforms: [instagram, facebook]}
+  - {time: "12:00", kind: reel, story: 2, platforms: [instagram, facebook, youtube, tiktok]}
+  - {time: "14:15", kind: headline, story: 4, platforms: [instagram, facebook]}
+  - {time: "17:30", kind: reel, story: 3, platforms: [instagram, facebook, youtube, tiktok]}
 
 platforms:
   instagram: {enabled: true}

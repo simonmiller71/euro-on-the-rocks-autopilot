@@ -92,6 +92,8 @@ def plan_posts(plan: dict, caps: dict, files: dict, cfg: dict) -> list[dict]:
     n = len(plan["stories"])
     for slot in cfg["schedule"]:
         kind, sid = slot["kind"], slot.get("story")
+        if kind == "headline" and sid and sid > n:
+            sid = n  # fewer stories today: use the last one
         if sid and sid > n:
             continue
         if kind == "carousel":
