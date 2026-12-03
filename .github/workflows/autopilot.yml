@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: write            # commit state/ and STATUS.md, rewrite the media branch
+  actions: write             # restart the Heartbeat timer if it has stopped
 
 concurrency:
   group: autopilot
@@ -79,4 +80,17 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -q -m "autopilot: update state"
             for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+          fi
+
+      - name: Make sure the Heartbeat timer is alive
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          alive=$(gh api "repos/$REPO/actions/workflows/heartbeat.yml/runs?per_page=5" \
+            --jq '[.workflow_runs[] | select(.status=="in_progress" or .status=="queued")] | length')
+          if [ "$alive" = "0" ]; then
+            echo "Heartbeat not running: restarting it"
+            gh api -X POST "repos/$REPO/actions/workflows/heartbeat.yml/dispatches" -f ref=main
           fi
