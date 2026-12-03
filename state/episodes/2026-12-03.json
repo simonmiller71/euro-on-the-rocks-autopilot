@@ -307,7 +307,8 @@
         },
         "youtube": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 0,
+          "reason": "credentials not set yet"
         },
         "tiktok": {
           "status": "disabled"
