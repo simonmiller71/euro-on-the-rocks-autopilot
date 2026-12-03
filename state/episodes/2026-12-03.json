@@ -232,12 +232,12 @@
       "platforms": {
         "instagram": {
           "status": "error",
-          "attempts": 2,
+          "attempts": 3,
           "error": "media files missing"
         },
         "facebook": {
           "status": "error",
-          "attempts": 2,
+          "attempts": 3,
           "error": "media files missing"
         }
       },
@@ -261,12 +261,18 @@
       },
       "platforms": {
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 1,
+          "id": "18455011306127077",
+          "at": "2026-12-03T19:11:57.483100+00:00",
+          "link": "https://www.instagram.com/p/Dgf2g1jj-Ta/"
         },
         "facebook": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 1,
+          "id": "122106354387562549",
+          "at": "2026-12-03T19:11:57.483100+00:00",
+          "link": "https://www.facebook.com/122106354387562549"
         }
       },
       "review": {
