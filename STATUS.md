@@ -2,6 +2,18 @@
 
 Updated automatically after every run.
 
+## 2026-12-03 · The Wiretappers of Warsaw
+
+Pack: https://drive.google.com/drive/folders/1Y-tRpZLXV-_QPG58OaTVpPG0GLrn28DI
+
+| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
+|---|---|---|---|---|---|
+| 2026-12-03T16:59 | carousel | pending | pending | - | - |
+| 2026-12-03T17:59 | headline_3 | pending | pending | - | - |
+| 2026-12-03T15:59 | reel_1 | pending | pending | pending | disabled |
+| 2026-12-03T18:59 | quote_2 | pending | pending | - | - |
+| 2026-12-03T19:59 | reel_2 | pending | pending | pending | disabled |
+
 ## 2026-12-02 · Letters From the War Office
 
 Pack: https://drive.google.com/drive/folders/1jKxh8Rn526AA-z7sOTQZI0DPuVZjXuHY

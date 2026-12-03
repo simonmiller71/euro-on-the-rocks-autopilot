@@ -1,0 +1,405 @@
+{
+  "day": "2026-12-03",
+  "title": "The Wiretappers of Warsaw",
+  "spotify_url": "https://open.spotify.com/episode/1wqAuG80JiCr3oTwsNY6Aj",
+  "plan_source": "gemini",
+  "factcheck_status": "ok",
+  "factcheck_problems": [],
+  "stories": [
+    {
+      "country": "Poland",
+      "flag": "🇵🇱",
+      "kicker": "POLAND",
+      "headline": "Poland's former government used Israeli spyware to wiretap Donald Tusk",
+      "dek": "Donald Tusk stated that the former Law and Justice government illegally wiretapped his phone calls while he led the European Council.",
+      "stats": [
+        {
+          "value": "578",
+          "label": "people monitored"
+        },
+        {
+          "value": "9",
+          "label": "people charged"
+        }
+      ],
+      "quote_sentences": [
+        21,
+        23
+      ],
+      "clip_sentences": [
+        21,
+        24
+      ],
+      "outlets": [
+        "Meduza",
+        "The Jerusalem Post",
+        "The Straits Times",
+        "Il Politico Web"
+      ],
+      "hashtags": [
+        "#Poland",
+        "#Warsaw",
+        "#Pegasus",
+        "#DonaldTusk"
+      ],
+      "blurb": "Poland's prime minister revealed that the previous nationalist government used Israeli spyware to monitor his phone calls and family. Nobody in Brussels seemed to notice that the naughty child had bugged the headmaster's phone.",
+      "tiktok_line": "Poland used Israeli spyware to wiretap its own opposition and the head of the EU.",
+      "youtube_title": "Poland's Spyware Scandal: When the State Wires Its Own Boss",
+      "id": 1,
+      "quote": "And here is the part Brussels would rather not dwell on. While all of this was happening, the European Commission was lecturing Warsaw about the rule of law, fining it, freezing its money. Nobody in Brussels seems to have noticed that the naughty child had bugged the headmaster's phone.",
+      "clip_text": "And here is the part Brussels would rather not dwell on. While all of this was happening, the European Commission was lecturing Warsaw about the rule of law, fining it, freezing its money. Nobody in Brussels seems to have noticed that the naughty child had bugged the headmaster's phone. There is a second irony, and it belongs to Tusk himself.",
+      "press": {
+        "title": "Poland's Tusk says previous government wiretapped his phone calls",
+        "outlet": "The Straits Times",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV0FOTU5ydmIwelM3ZmF4MFVVRXhzSUZ0ODZ4bnZIMWlJcHlOQ0tYdlhMSEQ4Q2dhNG9iQ2MxQ2NmQjZFakpENUIwRlN3QjNrUDVIRnlocS1xT2NfVGJrdVh4YnR3MnY4S2wzOUMxdVQ0M0t2dVhhTjNwSE85aEhRTVdGVWhablJ2cVFMRGxYNGN0TDd4TXQ5VjhIc3Z6MDJvYnVqam1SVURkdw?oc=5",
+        "date": "2026-12-02"
+      }
+    },
+    {
+      "country": "Portugal",
+      "flag": "🇵🇹",
+      "kicker": "PORTUGAL",
+      "headline": "Portugal's public workers walk out in a twenty-four hour strike",
+      "dek": "Public administration workers in Portugal struck for twenty-four hours, with union participation reaching up to eighty percent.",
+      "stats": [
+        {
+          "value": "80%",
+          "label": "max union turnout"
+        },
+        {
+          "value": "24h",
+          "label": "strike duration"
+        }
+      ],
+      "quote_sentences": [
+        36,
+        37
+      ],
+      "clip_sentences": [
+        30,
+        34
+      ],
+      "outlets": [
+        "Yahoo Finance UK",
+        "Euronews.com",
+        "Portugal Resident",
+        "The Portugal News"
+      ],
+      "hashtags": [
+        "#Portugal",
+        "#Lisbon",
+        "#Strike",
+        "#EuroOnTheRocks"
+      ],
+      "blurb": "Public administration workers in Portugal walked out for a day, shutting schools and postponing surgeries across the country. The Portuguese are asking for pay that keeps up with prices in the only language governments seem to hear.",
+      "tiktok_line": "Portugal's public workers just brought the country to a complete standstill.",
+      "youtube_title": "Portugal Strikes: When a Country Stands Still for Pay",
+      "id": 2,
+      "quote": "Portugal's did not fizzle. The Portuguese are asking for pay that keeps up with prices, and they are asking in the only language governments seem to hear, which is the sound of a country standing still.",
+      "clip_text": "From Warsaw we travel west, to Lisbon, where Portugal has picked up the baton of the strike wave. On Wednesday, public administration workers walked out for twenty four hours, and their union says seventy five to eighty percent of them took part. Schools closed. Surgeries and consultations were postponed across the country. The health service took the hardest hit, which is becoming a familiar sentence in this show, and that is rather the point.",
+      "press": {
+        "title": "Public sector strike threatens disruption across Portugal today",
+        "outlet": "Portugal Resident",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOFYwN2tvR2FWUndxRU55ajZJQ3RBb3pFem5uNDRPNmJyT01KN2drc2lIcGxFN1dhcmd1N083VGZpc2JuSVZEV2hGOFZSclBESGlIRDlvN3VudGJBRHlKOFdRTTNkZHEzMFBRVGFRN2J2TUJBRHo2MFNJQjE5QzgtQ2JueWkxNXNxZXVubW1FM2NpRVBLcklteVJrZTlLdw?oc=5",
+        "date": "2026-12-02"
+      }
+    },
+    {
+      "country": "France",
+      "flag": "🇫🇷",
+      "kicker": "FRANCE",
+      "headline": "French appeals court upholds former president Nicolas Sarkozy's five-year sentence",
+      "dek": "A Paris appeals court has upheld Nicolas Sarkozy's five-year sentence in the Libya funding case.",
+      "stats": [
+        {
+          "value": "5",
+          "label": "years sentence"
+        }
+      ],
+      "quote_sentences": [
+        78,
+        80
+      ],
+      "clip_sentences": [
+        64,
+        66
+      ],
+      "outlets": [
+        "France 24",
+        "BBC",
+        "The Times",
+        "EUalive"
+      ],
+      "hashtags": [
+        "#France",
+        "#Sarkozy",
+        "#Paris",
+        "#Court"
+      ],
+      "blurb": "France does love a courtroom drama as a Paris appeals court upheld Nicolas Sarkozy's five-year sentence in the Libya funding case. The former president of France remains a convicted man.",
+      "tiktok_line": "Nicolas Sarkozy loses his appeal and his prison sentence is locked in.",
+      "youtube_title": "France's Courtroom Drama: Sarkozy's Sentence Upheld",
+      "id": 3,
+      "quote": "A word, too, for Nicolas Sarkozy, because France does love a courtroom drama. A Paris appeals court has upheld his five year sentence in the Libya funding case. The former president of France is a convicted man.",
+      "clip_text": "France, meanwhile, is having its own argument, in public, on television. On Tuesday evening, five contenders for the French presidency in twenty twenty seven debated for three hours on French television. Gabriel Attal, Raphael Glucksmann, Marine Le Pen, Jean-Luc Melenchon and Bruno Retailleau argued about purchasing power, taxation and housing, which is to say they argued about the same things the strikers are arguing about in the streets.",
+      "press": {
+        "title": "Paris appeals court upholds Nicolas Sarkozy’s five-year prison sentence in Libya funding case",
+        "outlet": "EUalive",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSDVWTEZaeHhPX0JLUEsyZmc2OHNnNEpSUF9Yb3pVcDhTMVA4V0c1UE4xVE9sV1dyMWZldWdfNVR2TE1hQmRGVG9hOWJESzZwbVlweG5fMm9lZzBpZElyYkxNVnlqalB1ZWdQaEsyOEtFOG5PdnlSZVRJdVluNDJzU2pYVS1qMXY0eHdfQkVDZXoxX1BLbU1sMkw4NkpBaFV5REQ1YVMtOWdnQ1BuelJKZ1I5dw?oc=5",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "country": "Libya",
+      "flag": "🇱🇾",
+      "kicker": "LIBYA",
+      "headline": "Ukrainian naval drones destroy Russian corvette Merkury in Libyan port",
+      "dek": "President Zelensky confirmed Ukrainian naval drones struck Russian vessels in Benghazi, destroying the corvette Merkury.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "corvette destroyed"
+        }
+      ],
+      "quote_sentences": [
+        76,
+        77
+      ],
+      "clip_sentences": [
+        72,
+        75
+      ],
+      "outlets": [
+        "Just Security",
+        "UNITED24 Media",
+        "Ukrinform",
+        "The Japan Times"
+      ],
+      "hashtags": [
+        "#Libya",
+        "#Ukraine",
+        "#Mediterrenean",
+        "#Benghazi"
+      ],
+      "blurb": "The war has officially reached the Mediterranean after Ukrainian naval drones struck Russian vessels in the port of Benghazi and destroyed a corvette. Europe's answer remains to argue about who pays and who shoots.",
+      "tiktok_line": "Ukraine's naval drones just tracked down and destroyed a Russian ship in Libya.",
+      "youtube_title": "The War Spills Over: Ukrainian Drones Strike in Libya",
+      "id": 4,
+      "quote": "President Zelensky said Ukrainian naval drones struck Russian vessels in the port of Benghazi, in Libya, destroying the corvette Merkury. The war has reached the Mediterranean, and Europe's answer is still, after all this time, to argue about who pays, who shoots, and who talks first.",
+      "clip_text": "And then there is the war itself, which refuses to stay in one place. Russian strikes on Tuesday killed at least twenty four people in Kyiv and Kharkiv, six of them at a bus station in Kharkiv. A Russian drone crashed near the German embassy in Kyiv. The Russian negotiator, Vladimir Medinsky, rejected Western peace terms after talks in Abu Dhabi, and the American envoys have now headed to Moscow.",
+      "press": {
+        "title": "Anti-drone barriers installed at Libyan port of Benghazi after Ukrainian attack on Russian warship",
+        "outlet": "Ukrinform",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORTlEamw2WFhVVFctNU1RbGF0Qk9lWWhSQXZYeUFpRWJoMGNJWEtwa2tObmVQbGFRT0hIN3B6ZUJkTGtFb3VXWFJsbi1Dd3NMMXQ0eHZoNnNkbUFuaE1NMks4ZFk1Xy1vcVFlMDFpeEJTSVo3V1c2dWF1dHFoUXpjTWVTZHZtcjAyME1GOWV6ZUg4Ym00Z0xReUxyclpOZllUdHYxUjBhdGhiMkdicnphZW9teFNWM1M4VFZGZV9RR0thby02Q21CZGVoZFlDWk9XRHhzQUEyXzg5MXZ3Y1pxONIB5gFBVV95cUxPVlU1WmNadDczX3J5WXRfa3BielZEenFkNG9kbjhYaXRCbnBDM0V3OEZaLWx5a29idERTZHNUUmFGbVl0cnVwamlnalZSOE1qQXlQQUxlSHhZSHpXeFVSWTFGdDlvNmtDeUd5UzN0aXB4bDRCR1g5WG9pUXBHWDJsNVFQcThrLWx2OFBfLVdqNWZYZ2pQa2xJdlQ4ZTkybGFpSW9ySUY3cGNBQW92RDVLY2M3V2QxSkZtb0FxTjFsdUZtWTBoUmFBa2pQNlFZT0FhT0VqRDRxS1NnNG1wakxYanc3cnBFdw?oc=5",
+        "date": "2026-11-29"
+      }
+    }
+  ],
+  "clips": {
+    "1": {
+      "file": "story1_audiogram.mp4",
+      "start": 158.95,
+      "end": 180.57,
+      "seconds": 21.6,
+      "aligned": true
+    },
+    "2": {
+      "file": "story2_audiogram.mp4",
+      "start": 207.45,
+      "end": 234.27,
+      "seconds": 26.8,
+      "aligned": true
+    }
+  },
+  "posts": [
+    {
+      "id": "carousel",
+      "kind": "carousel",
+      "story": null,
+      "time": "07:30",
+      "assets": [
+        "carousel_00_cover.png",
+        "carousel_01_poland.png",
+        "carousel_02_portugal.png",
+        "carousel_03_france.png",
+        "carousel_04_libya.png",
+        "carousel_99_cta.png"
+      ],
+      "caption": {
+        "instagram": "Four stories proving Europe is still arguing about everything while the cracks widen. ⬅️ Swipe for today in Europe.\n\n1. 🇵🇱 Poland's former government used Israeli spyware to wiretap Donald Tusk\n2. 🇵🇹 Portugal's public workers walk out in a twenty-four hour strike\n3. 🇫🇷 French appeals court upholds former president Nicolas Sarkozy's five-year sentence\n4. 🇱🇾 Ukrainian naval drones destroy Russian corvette Merkury in Libyan port\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: BBC, EUalive, Euronews.com, France 24, Il Politico Web, Just Security, Meduza, Portugal Resident, The Japan Times, The Jerusalem Post, The Portugal News, The Straits Times, The Times, UNITED24 Media, Ukrinform, Yahoo Finance UK.\n\n#Poland #Warsaw #Portugal #Lisbon #France #Sarkozy #Libya #Ukraine #EuroOnTheRocks #Europe",
+        "facebook": "The Wiretappers of Warsaw: Poland bugged the boss. Portugal walked. Sarkozy fell.\n\n🇵🇱 Donald Tusk stated that the former Law and Justice government illegally wiretapped his phone calls while he led the European Council.\n🇵🇹 Public administration workers in Portugal struck for twenty-four hours, with union participation reaching up to eighty percent.\n🇫🇷 A Paris appeals court has upheld Nicolas Sarkozy's five-year sentence in the Libya funding case.\n🇱🇾 President Zelensky confirmed Ukrainian naval drones struck Russian vessels in Benghazi, destroying the corvette Merkury.\n\n🎧 Listen: https://open.spotify.com/episode/1wqAuG80JiCr3oTwsNY6Aj\n\nAI-generated newscast about real news. Sources: BBC, EUalive, Euronews.com, France 24, Il Politico Web, Just Security, Meduza, Portugal Resident, The Japan Times, The Jerusalem Post, The Portugal News, The Straits Times, The Times, UNITED24 Media, Ukrinform, Yahoo Finance UK."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-03T16:59:44.546140+00:00"
+    },
+    {
+      "id": "headline_3",
+      "kind": "headline",
+      "story": 3,
+      "time": "10:00",
+      "assets": [
+        "story3_headline_square.png"
+      ],
+      "caption": {
+        "instagram": "🇫🇷 Nicolas Sarkozy loses his appeal and his prison sentence is locked in.\n\nA Paris appeals court has upheld Nicolas Sarkozy's five-year sentence in the Libya funding case.\n\n🎧 Full episode on Spotify, link in bio.\n\nHeadline: EUalive. AI-generated newscast about real news. Sources: France 24, BBC, The Times, EUalive.\n\n#France #Sarkozy #Paris #Court #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇫🇷 Nicolas Sarkozy loses his appeal and his prison sentence is locked in.\n\n“Paris appeals court upholds Nicolas Sarkozy’s five-year prison sentence in Libya funding case” (EUalive): https://news.google.com/rss/articles/CBMiswFBVV95cUxPSDVWTEZaeHhPX0JLUEsyZmc2OHNnNEpSUF9Yb3pVcDhTMVA4V0c1UE4xVE9sV1dyMWZldWdfNVR2TE1hQmRGVG9hOWJESzZwbVlweG5fMm9lZzBpZElyYkxNVnlqalB1ZWdQaEsyOEtFOG5PdnlSZVRJdVluNDJzU2pYVS1qMXY0eHdfQkVDZXoxX1BLbU1sMkw4NkpBaFV5REQ1YVMtOWdnQ1BuelJKZ1I5dw?oc=5\n\nA Paris appeals court has upheld Nicolas Sarkozy's five-year sentence in the Libya funding case.\n\n🎧 https://open.spotify.com/episode/1wqAuG80JiCr3oTwsNY6Aj\n\nAI-generated newscast about real news. Sources: France 24, BBC, The Times, EUalive."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-03T17:59:44.546140+00:00"
+    },
+    {
+      "id": "reel_1",
+      "kind": "reel",
+      "story": 1,
+      "time": "12:30",
+      "assets": [
+        "story1_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇵🇱 Poland's former government used Israeli spyware to wiretap Donald Tusk\n\nPoland's prime minister revealed that the previous nationalist government used Israeli spyware to monitor his phone calls and family. Nobody in Brussels seemed to notice that the naughty child had bugged the headmaster's phone.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Meduza, The Jerusalem Post, The Straits Times, Il Politico Web.\n\n#Poland #Warsaw #Pegasus #DonaldTusk #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇵🇱 Poland's former government used Israeli spyware to wiretap Donald Tusk\n\nPoland's prime minister revealed that the previous nationalist government used Israeli spyware to monitor his phone calls and family. Nobody in Brussels seemed to notice that the naughty child had bugged the headmaster's phone.\n\n🎧 Full episode: https://open.spotify.com/episode/1wqAuG80JiCr3oTwsNY6Aj\n\nAI-generated newscast about real news. Sources: Meduza, The Jerusalem Post, The Straits Times, Il Politico Web.",
+        "tiktok": "Poland used Israeli spyware to wiretap its own opposition and the head of the EU. Full episode: link in bio. AI-generated newscast about real news. Sources: Meduza, The Jerusalem Post, The Straits Times, Il Politico Web. #Poland #Warsaw #Pegasus #DonaldTusk #EuroOnTheRocks",
+        "youtube_title": "Poland's Spyware Scandal: When the State Wires Its Own Boss #Shorts",
+        "youtube_description": "Donald Tusk stated that the former Law and Justice government illegally wiretapped his phone calls while he led the European Council.\n\nFull episode: https://open.spotify.com/episode/1wqAuG80JiCr3oTwsNY6Aj\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Meduza, The Jerusalem Post, The Straits Times, Il Politico Web.\n\n#Shorts #Poland #Warsaw #Pegasus #DonaldTusk"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-03T15:59:44.546140+00:00"
+    },
+    {
+      "id": "quote_2",
+      "kind": "quote",
+      "story": 2,
+      "time": "17:00",
+      "assets": [
+        "story2_quote_square.png"
+      ],
+      "caption": {
+        "instagram": "🇵🇹 Portugal's public workers walk out in a twenty-four hour strike\n\nPublic administration workers in Portugal struck for twenty-four hours, with union participation reaching up to eighty percent.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Yahoo Finance UK, Euronews.com, Portugal Resident, The Portugal News.\n\n#Portugal #Lisbon #Strike #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "“Portugal's did not fizzle. The Portuguese are asking for pay that keeps up with prices, and they are asking in the only language governments seem to hear, which is the sound of a country standing still.”\n\nPublic administration workers in Portugal struck for twenty-four hours, with union participation reaching up to eighty percent.\n\n🎧 https://open.spotify.com/episode/1wqAuG80JiCr3oTwsNY6Aj\n\nAI-generated newscast about real news. Sources: Yahoo Finance UK, Euronews.com, Portugal Resident, The Portugal News."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-03T18:59:44.546140+00:00"
+    },
+    {
+      "id": "reel_2",
+      "kind": "reel",
+      "story": 2,
+      "time": "19:30",
+      "assets": [
+        "story2_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇵🇹 Portugal's public workers walk out in a twenty-four hour strike\n\nPublic administration workers in Portugal walked out for a day, shutting schools and postponing surgeries across the country. The Portuguese are asking for pay that keeps up with prices in the only language governments seem to hear.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Yahoo Finance UK, Euronews.com, Portugal Resident, The Portugal News.\n\n#Portugal #Lisbon #Strike #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇵🇹 Portugal's public workers walk out in a twenty-four hour strike\n\nPublic administration workers in Portugal walked out for a day, shutting schools and postponing surgeries across the country. The Portuguese are asking for pay that keeps up with prices in the only language governments seem to hear.\n\n🎧 Full episode: https://open.spotify.com/episode/1wqAuG80JiCr3oTwsNY6Aj\n\nAI-generated newscast about real news. Sources: Yahoo Finance UK, Euronews.com, Portugal Resident, The Portugal News.",
+        "tiktok": "Portugal's public workers just brought the country to a complete standstill. Full episode: link in bio. AI-generated newscast about real news. Sources: Yahoo Finance UK, Euronews.com, Portugal Resident, The Portugal News. #Portugal #Lisbon #Strike #EuroOnTheRocks #Europe",
+        "youtube_title": "Portugal Strikes: When a Country Stands Still for Pay #Shorts",
+        "youtube_description": "Public administration workers in Portugal struck for twenty-four hours, with union participation reaching up to eighty percent.\n\nFull episode: https://open.spotify.com/episode/1wqAuG80JiCr3oTwsNY6Aj\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Yahoo Finance UK, Euronews.com, Portugal Resident, The Portugal News.\n\n#Shorts #Portugal #Lisbon #Strike #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-03T19:59:44.546140+00:00"
+    }
+  ],
+  "files": {
+    "carousel_00_cover": "carousel_00_cover.png",
+    "carousel_01": "carousel_01_poland.png",
+    "card_1": "story1_card_vertical.png",
+    "quote_1": "story1_quote_square.png",
+    "headline_1": "story1_headline_square.png",
+    "carousel_02": "carousel_02_portugal.png",
+    "card_2": "story2_card_vertical.png",
+    "quote_2": "story2_quote_square.png",
+    "headline_2": "story2_headline_square.png",
+    "carousel_03": "carousel_03_france.png",
+    "card_3": "story3_card_vertical.png",
+    "quote_3": "story3_quote_square.png",
+    "headline_3": "story3_headline_square.png",
+    "carousel_04": "carousel_04_libya.png",
+    "card_4": "story4_card_vertical.png",
+    "quote_4": "story4_quote_square.png",
+    "headline_4": "story4_headline_square.png",
+    "carousel_99_cta": "carousel_99_cta.png",
+    "reel_1": "story1_audiogram.mp4",
+    "reel_2": "story2_audiogram.mp4"
+  },
+  "hosted": true,
+  "drive_folder": "https://drive.google.com/drive/folders/1Y-tRpZLXV-_QPG58OaTVpPG0GLrn28DI"
+}
