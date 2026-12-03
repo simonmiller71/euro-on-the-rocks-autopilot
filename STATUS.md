@@ -11,7 +11,7 @@ Pack: https://drive.google.com/drive/folders/1Y-tRpZLXV-_QPG58OaTVpPG0GLrn28DI
 | 2026-12-03T17:59 | carousel | error: media files missing | error: media files missing | - | - |
 | 2026-12-03T18:59 | headline_3 | done ([view](https://www.instagram.com/p/Dgf2g1jj-Ta/)) | done ([view](https://www.facebook.com/122106354387562549)) | - | - |
 | 2026-12-03T15:59 | reel_1 | done ([view](https://www.instagram.com/reel/Dgfhl3lB-GF/)) | done ([view](https://www.facebook.com/1143742825201104)) | pending | disabled |
-| 2026-12-03T19:59 | quote_2 | pending | pending | - | - |
+| 2026-12-03T19:59 | quote_2 | done ([view](https://www.instagram.com/p/Dgf8Bqjmwrl/)) | done ([view](https://www.facebook.com/122106389565562549)) | - | - |
 | 2026-12-03T16:59 | reel_2 | done ([view](https://www.instagram.com/reel/Dgfoy7-zjlb/)) | done ([view](https://www.facebook.com/1171205488943011)) | pending | disabled |
 
 ## 2026-12-02 · Letters From the War Office
