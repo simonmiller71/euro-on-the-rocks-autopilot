@@ -146,7 +146,7 @@ def plan_posts(plan: dict, caps: dict, files: dict, cfg: dict) -> list[dict]:
             pc = cfg["platforms"].get(p, {})
             if not pc.get("enabled"):
                 plats[p] = {"status": "disabled"}
-            elif p in ("youtube", "tiktok") and kind != "reel":
+            elif p in ("youtube", "tiktok") and kind not in ("reel", "video"):
                 plats[p] = {"status": "skipped", "reason": "video only"}
             else:
                 plats[p] = {"status": "pending", "attempts": 0}

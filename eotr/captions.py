@@ -66,6 +66,12 @@ def build(plan: dict, ep: dict, cfg: dict) -> dict:
                              f"{credit} {disclosure}{src}\n\n{tags}",
                 "facebook": f"{s['flag']} {comment}\n\n“{pr['title']}” ({pr['outlet']}): {pr['url']}\n\n"
                             f"{s['dek']}\n\n🎧 {link}\n\n{disclosure}{src}",
+                "tiktok": f"{comment} {credit} Full episode: link in bio. {disclosure}{src} "
+                          f"{_tags(cfg, s['hashtags'], 5)}"[:2150],
+                "youtube_title": comment[:90].rstrip() + " #Shorts",
+                "youtube_description": f"{s['dek']}\n\nHeadline shown: “{pr['title']}” ({pr['outlet']}) {pr['url']}\n\n"
+                                       f"Full episode: {link}\n\n{cfg['show']['name']} is an AI-generated daily "
+                                       f"newscast about real European news.{src}\n\n#Shorts {_tags(cfg, s['hashtags'], 4)}",
             }
     return caps
 

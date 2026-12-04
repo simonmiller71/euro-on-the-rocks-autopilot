@@ -43,7 +43,7 @@ schedule:
   - {time: "09:00", kind: reel, story: 1, platforms: [instagram, facebook, youtube, tiktok]}
   - {time: "10:45", kind: carousel, platforms: [instagram, facebook]}
   - {time: "12:00", kind: reel, story: 2, platforms: [instagram, facebook, youtube, tiktok]}
-  - {time: "14:15", kind: headline, story: 4, platforms: [instagram, facebook]}
+  - {time: "14:15", kind: headline, story: 4, platforms: [instagram, facebook, youtube, tiktok]}
   - {time: "17:30", kind: reel, story: 3, platforms: [instagram, facebook, youtube, tiktok]}
 
 platforms:

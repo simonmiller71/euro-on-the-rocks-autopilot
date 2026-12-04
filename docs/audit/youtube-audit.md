@@ -18,15 +18,15 @@ Choose: "I want to have my API client audited (to make uploads public)".
 | Number of users | 1 (the channel owner) |
 | Channels it uploads to | Only the Euro on the Rocks channel (paste channel URL) |
 | API services used | YouTube Data API v3: `videos.insert` only |
-| Daily quota needed | Default is enough (2 uploads a day) |
+| Daily quota needed | Default is enough (4 uploads a day) |
 
 **Describe your API client and how it uses YouTube API Services**
 
 > Euro on the Rocks Autopilot is a private, server-side tool run by the owner of the
 > Euro on the Rocks podcast, a daily AI-generated newscast about real European news.
-> Once a day it turns the new episode into one or two vertical audiogram clips (25 to 50
-> seconds of the episode's own audio with captions) and uploads them as YouTube Shorts to
-> the show's own channel with `videos.insert`. Every upload sets
+> Once a day it turns the new episode into four short vertical videos (18 to 30 seconds
+> of the episode's own audio, with captions or the news headline being discussed) and
+> uploads them as YouTube Shorts to the show's own channel with `videos.insert`. Every upload sets
 > `containsSyntheticMedia: true` and says in the description that the show is
 > AI-generated. The tool does not read, store or display any YouTube data, has no other
 > users, and only acts on the owner's channel using the owner's own OAuth consent. Code:

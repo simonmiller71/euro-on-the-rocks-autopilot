@@ -126,6 +126,8 @@ class Meta:
                 return self._req("GET", media_id, params={"fields": "permalink"}).get("permalink", "")
             if platform == "facebook":
                 return f"https://www.facebook.com/{media_id}"
+            if platform == "youtube":
+                return f"https://youtube.com/shorts/{media_id}"
         except MetaError as e:
             log.warning("No permalink for %s: %s", media_id, e)
         return ""
