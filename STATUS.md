@@ -2,6 +2,18 @@
 
 Updated automatically after every run.
 
+## 2026-12-04 · Sixteen Ports, No Tugs
+
+Pack: https://drive.google.com/drive/folders/10l5goDZ7h5FDd8rCg78eEzrr3A4KtnoF
+
+| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
+|---|---|---|---|---|---|
+| 2026-12-04T12:00 | reel_1 | pending | pending | pending | disabled |
+| 2026-12-04T13:45 | carousel | pending | pending | - | - |
+| 2026-12-04T15:00 | reel_2 | pending | pending | pending | disabled |
+| 2026-12-04T17:15 | quote_4 | pending | pending | skipped (video only) | disabled |
+| 2026-12-04T20:30 | reel_3 | pending | pending | pending | disabled |
+
 ## 2026-12-03 · The Wiretappers of Warsaw
 
 Pack: https://drive.google.com/drive/folders/1Y-tRpZLXV-_QPG58OaTVpPG0GLrn28DI

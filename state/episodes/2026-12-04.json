@@ -1,0 +1,416 @@
+{
+  "day": "2026-12-04",
+  "title": "Sixteen Ports, No Tugs",
+  "spotify_url": "https://open.spotify.com/episode/36NOKSoOdtO6A6H2sCvlO6",
+  "plan_source": "gemini",
+  "factcheck_status": "ok",
+  "factcheck_problems": [],
+  "stories": [
+    {
+      "country": "France",
+      "flag": "🇫🇷",
+      "kicker": "FRANCE",
+      "headline": "French tugboat crews tie up sixteen ports to fight EU flag rules",
+      "dek": "Tug crews across sixteen major French ports began an open-ended strike on Wednesday to protest European Commission rules on national flags.",
+      "stats": [
+        {
+          "value": "16",
+          "label": "ports on strike"
+        }
+      ],
+      "quote_sentences": [
+        6,
+        6
+      ],
+      "clip_sentences": [
+        2,
+        5
+      ],
+      "outlets": [
+        "Kuehne+Nagel",
+        "Splash247",
+        "The Maritime Executive"
+      ],
+      "hashtags": [
+        "#France",
+        "#Maritime",
+        "#EuroOnTheRocks"
+      ],
+      "blurb": "Sixteen of France's biggest ports woke up to find their tugboats tied up as crews walked out in an open-ended strike. They want the European Commission to drop a legal case forcing French tugs to accept foreign flags. Brussels is in no hurry, leaving cargo ships piling up offshore while everyone waits to see who blinks first.",
+      "tiktok_line": "France found a brand new way to annoy Brussels: refusing to move the boats.",
+      "youtube_title": "French Tugboat Crews Tie Up Sixteen Ports in Brussels Standoff",
+      "id": 1,
+      "quote": "Nearly twenty vessels were anchored off Fos-sur-Mer waiting for a berth, because without a tug, a cargo ship is just a very expensive floating car park.",
+      "clip_text": "Not with a speech, not with a veto, but by simply refusing to move the boats. Sixteen of France's biggest ports woke up on Wednesday to find their tugboats tied up and going nowhere. Marseille, Le Havre, Saint-Nazaire, Fos-sur-Mer, Port-de-Bouc, the whole coastline, all at once. The tug crews walked out in a strike they can renew day by day, for as long as it takes, and the ships are already piling up offshore.",
+      "press": {
+        "title": "French ports brace for open-ended tugboat strike",
+        "outlet": "Splash247",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1CVmh6bGV1Z3hxbmJxWGxSUFVKbjQxYjd1bnFDNTZ6UHMyaHNYd0lNSEdxOUd0cldhY0N3V2phTmVZQWVJckVXbmpsUkhMcUtLVWxFbnhXeDNsdEdqbWpGQzRXcEt2UnJxN0pZc3NZOW5YTWVteENKbVNTaw?oc=5",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "country": "Spain",
+      "flag": "🇪🇸",
+      "kicker": "SPAIN",
+      "headline": "Spain's PP and Vox begin secret talks for a January government",
+      "dek": "Alberto Núñez Feijóo and Santiago Abascal met in Madrid for initial government formation talks aiming for a January inauguration.",
+      "stats": [
+        {
+          "value": "134",
+          "label": "PP seats"
+        },
+        {
+          "value": "52",
+          "label": "Vox seats"
+        }
+      ],
+      "quote_sentences": [
+        39,
+        39
+      ],
+      "clip_sentences": [
+        31,
+        32
+      ],
+      "outlets": [
+        "Olive Press News Spain",
+        "AFP.com",
+        "Sur in English"
+      ],
+      "hashtags": [
+        "#Spain",
+        "#SpainElection",
+        "#EuroOnTheRocks"
+      ],
+      "blurb": "Spain's right is learning how to share a victory as Alberto Núñez Feijóo and Santiago Abascal sit down for face-to-face talks. Together their parties command 186 seats in Congress, easily clearing the majority threshold. Brussels will be watching closely as Spain prepares to bring the far right into government.",
+      "tiktok_line": "Spain's right is haggling over ministries in secret to form a new government.",
+      "youtube_title": "Spain's Right Begins Secret Government Formation Talks",
+      "id": 2,
+      "quote": "He may even prefer a minority government with Vox supporting from outside, which would spare him the sight of Vox ministers at the cabinet table.",
+      "clip_text": "Meanwhile in Madrid, Spain's new right is learning how to share a victory. Alberto Nunez Feijoo and Santiago Abascal sat down together on Wednesday in a Madrid hotel for their first face to face talks since the election, and on Thursday their parties announced a small negotiating team that will work in strict confidence, with no hidden clauses and no half truths, or so they promise.",
+      "press": {
+        "title": "Spain's PP and election-boosted far right open talks, eye government by mid-January",
+        "outlet": "The Straits Times",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNczRUdFQ0XzFrV2J0dm05aG9rUWNXZXRQNG5ueW44Z2JVTGVYdURWRkhKQzk0bTcwcEhvU0pQRG5SdGpJVkRVeG5GcmhKckZMWDhtVW5pUEZHOWhPaTVWbjkxZ2VDYTFGM3BPNGIxWWtOQWtNd2VuQTRvM3BzMXo4QjMycHpJU0Q1eGNHRV9kalJfdkxEZ1l0MS1idF9HLVdVZmFyMFg5aVNVXzNncXdSeDJSa04tOWc4OEVtWGhfdnhWc1U?oc=5",
+        "date": "2026-12-03"
+      }
+    },
+    {
+      "country": "France",
+      "flag": "🇬🇧",
+      "kicker": "PARIS",
+      "headline": "Paris hosts forty nations to crack down on Russia's shadow fleet",
+      "dek": "France and Britain co-chaired talks in Paris with around forty countries targeting Russia's ageing oil tankers and shadow fleet.",
+      "stats": [
+        {
+          "value": "670",
+          "label": "blacklisted vessels"
+        },
+        {
+          "value": "40",
+          "label": "nations meeting"
+        }
+      ],
+      "quote_sentences": [
+        51,
+        51
+      ],
+      "clip_sentences": [
+        44,
+        47
+      ],
+      "outlets": [
+        "Euronews.com",
+        "France 24",
+        "Splash247"
+      ],
+      "hashtags": [
+        "#Russia",
+        "#Sanctions",
+        "#EuroOnTheRocks"
+      ],
+      "blurb": "France and Britain chaired talks at the French foreign ministry with around forty countries aiming at Russia's shadow fleet. The EU has blacklisted some 670 vessels, but hundreds more continue to carry Russian crude oil while dodging sanctions. Paris is pushing for better coordination and a harder squeeze on war financing.",
+      "tiktok_line": "Forty countries meet in Paris to chase ghost tankers across the oceans.",
+      "youtube_title": "Paris Hosts Forty Nations to Target Russia's Shadow Fleet",
+      "id": 3,
+      "quote": "Paris wants better coordination, more inspections, and a harder squeeze on the money that keeps the war going.",
+      "clip_text": "And today, Paris is hosting a very different kind of gathering. France and Britain are chairing talks at the French foreign ministry with around forty countries, all aimed at Russia's shadow fleet, the ageing tankers that carry Russian oil around the world while dodging sanctions. Foreign Minister Jean-Noel Barrot and Defence Minister Catherine Vautrin are chairing alongside their British counterparts, and the European Union's foreign policy chief Kaja Kallas is attending too. The numbers are staggering.",
+      "press": {
+        "title": "France, UK co-host talks to combat Russia's 'shadow fleet'",
+        "outlet": "France 24",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTWdYSm1oU05wenVTM2oyRzNrU1pfZkJqZTJ3U0drZURVS0lwR3E5dmVyTXpsTVZheDdYNktHTlRwdFFZSnQwbFZOc0d0ZHkzRUM0TkVqdDF2ZzJFdjVmemJ2cDI0WnN1dnBsTkl2MTBqWjhoUW9lNHRYQW1xZDBza0FIendfRDFmcmxwd29DeHhZOXdEM2w1ZFJSTEpYSGdYOTZMRA?oc=5",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "country": "Markets",
+      "flag": "📈",
+      "kicker": "MARKETS",
+      "headline": "Euro hits twenty-month low as central banks prepare rate hikes",
+      "dek": "The euro dropped to a twenty-month low as markets priced in upcoming rate hikes from both the ECB and the Federal Reserve.",
+      "stats": [
+        {
+          "value": "$96",
+          "label": "Brent crude"
+        }
+      ],
+      "quote_sentences": [
+        58,
+        58
+      ],
+      "clip_sentences": [
+        53,
+        54
+      ],
+      "outlets": [
+        "Reuters",
+        "RTE.ie",
+        "PrimeXBT"
+      ],
+      "hashtags": [
+        "#Euro",
+        "#ECB",
+        "#EuroOnTheRocks"
+      ],
+      "blurb": "The euro touched one dollar zero eight three five this week, its lowest level in twenty months. ECB Chief Economist Philip Lane signaled a rate rise for December, while Brent crude climbed above ninety-two dollars. Every central bank in the West is tightening, and the euro is losing the race.",
+      "tiktok_line": "The euro slides to a twenty-month low while central banks prepare rate hikes.",
+      "youtube_title": "Euro Hits Twenty-Month Low As Central Banks Prepare Rate Hikes",
+      "id": 4,
+      "quote": "Every central bank in the West is tightening, and the euro is the one losing the race.",
+      "clip_text": "The markets, meanwhile, are telling their own story about the continent. The euro touched one dollar zero eight three five this week, its lowest in twenty months, down more than three percent over the past month and more than seven percent over the past year.",
+      "press": null
+    }
+  ],
+  "clips": {
+    "1": {
+      "file": "story1_audiogram.mp4",
+      "start": 10.3,
+      "end": 42.31,
+      "seconds": 32.0,
+      "aligned": false
+    },
+    "2": {
+      "file": "story2_audiogram.mp4",
+      "start": 230.26,
+      "end": 257.12,
+      "seconds": 26.9,
+      "aligned": false
+    },
+    "3": {
+      "file": "story3_audiogram.mp4",
+      "start": 362.64,
+      "end": 394.24,
+      "seconds": 31.6,
+      "aligned": false
+    }
+  },
+  "posts": [
+    {
+      "id": "reel_1",
+      "kind": "reel",
+      "story": 1,
+      "time": "09:00",
+      "assets": [
+        "story1_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇫🇷 French tugboat crews tie up sixteen ports to fight EU flag rules\n\nSixteen of France's biggest ports woke up to find their tugboats tied up as crews walked out in an open-ended strike. They want the European Commission to drop a legal case forcing French tugs to accept foreign flags. Brussels is in no hurry, leaving cargo ships piling up offshore while everyone waits to see who blinks first.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Kuehne+Nagel, Splash247, The Maritime Executive.\n\n#France #Maritime #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇫🇷 French tugboat crews tie up sixteen ports to fight EU flag rules\n\nSixteen of France's biggest ports woke up to find their tugboats tied up as crews walked out in an open-ended strike. They want the European Commission to drop a legal case forcing French tugs to accept foreign flags. Brussels is in no hurry, leaving cargo ships piling up offshore while everyone waits to see who blinks first.\n\n🎧 Full episode: https://open.spotify.com/episode/36NOKSoOdtO6A6H2sCvlO6\n\nAI-generated newscast about real news. Sources: Kuehne+Nagel, Splash247, The Maritime Executive.",
+        "tiktok": "France found a brand new way to annoy Brussels: refusing to move the boats. Full episode: link in bio. AI-generated newscast about real news. Sources: Kuehne+Nagel, Splash247, The Maritime Executive. #France #Maritime #EuroOnTheRocks #Europe #EuropeNews",
+        "youtube_title": "French Tugboat Crews Tie Up Sixteen Ports in Brussels Standoff #Shorts",
+        "youtube_description": "Tug crews across sixteen major French ports began an open-ended strike on Wednesday to protest European Commission rules on national flags.\n\nFull episode: https://open.spotify.com/episode/36NOKSoOdtO6A6H2sCvlO6\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Kuehne+Nagel, Splash247, The Maritime Executive.\n\n#Shorts #France #Maritime #EuroOnTheRocks #Europe"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-04T12:00:00+00:00"
+    },
+    {
+      "id": "carousel",
+      "kind": "carousel",
+      "story": null,
+      "time": "10:45",
+      "assets": [
+        "carousel_00_cover.png",
+        "carousel_01_france.png",
+        "carousel_02_spain.png",
+        "carousel_03_paris.png",
+        "carousel_04_markets.png",
+        "carousel_99_cta.png"
+      ],
+      "caption": {
+        "instagram": "Four stories shaping Europe today, served dry by Justin on Euro on the Rocks. ⬅️ Swipe for today in Europe.\n\n1. 🇫🇷 French tugboat crews tie up sixteen ports to fight EU flag rules\n2. 🇪🇸 Spain's PP and Vox begin secret talks for a January government\n3. 🇬🇧 Paris hosts forty nations to crack down on Russia's shadow fleet\n4. 📈 Euro hits twenty-month low as central banks prepare rate hikes\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: AFP.com, Euronews.com, France 24, Kuehne+Nagel, Olive Press News Spain, PrimeXBT, RTE.ie, Reuters, Splash247, Sur in English, The Maritime Executive.\n\n#France #Maritime #Spain #SpainElection #Russia #Sanctions #Euro #ECB #EuroOnTheRocks #Europe",
+        "facebook": "Sixteen Ports, No Tugs: France strikes. Spain haggles. Oil spikes.\n\n🇫🇷 Tug crews across sixteen major French ports began an open-ended strike on Wednesday to protest European Commission rules on national flags.\n🇪🇸 Alberto Núñez Feijóo and Santiago Abascal met in Madrid for initial government formation talks aiming for a January inauguration.\n🇬🇧 France and Britain co-chaired talks in Paris with around forty countries targeting Russia's ageing oil tankers and shadow fleet.\n📈 The euro dropped to a twenty-month low as markets priced in upcoming rate hikes from both the ECB and the Federal Reserve.\n\n🎧 Listen: https://open.spotify.com/episode/36NOKSoOdtO6A6H2sCvlO6\n\nAI-generated newscast about real news. Sources: AFP.com, Euronews.com, France 24, Kuehne+Nagel, Olive Press News Spain, PrimeXBT, RTE.ie, Reuters, Splash247, Sur in English, The Maritime Executive."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-04T13:45:00+00:00"
+    },
+    {
+      "id": "reel_2",
+      "kind": "reel",
+      "story": 2,
+      "time": "12:00",
+      "assets": [
+        "story2_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇪🇸 Spain's PP and Vox begin secret talks for a January government\n\nSpain's right is learning how to share a victory as Alberto Núñez Feijóo and Santiago Abascal sit down for face-to-face talks. Together their parties command 186 seats in Congress, easily clearing the majority threshold. Brussels will be watching closely as Spain prepares to bring the far right into government.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Olive Press News Spain, AFP.com, Sur in English.\n\n#Spain #SpainElection #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇪🇸 Spain's PP and Vox begin secret talks for a January government\n\nSpain's right is learning how to share a victory as Alberto Núñez Feijóo and Santiago Abascal sit down for face-to-face talks. Together their parties command 186 seats in Congress, easily clearing the majority threshold. Brussels will be watching closely as Spain prepares to bring the far right into government.\n\n🎧 Full episode: https://open.spotify.com/episode/36NOKSoOdtO6A6H2sCvlO6\n\nAI-generated newscast about real news. Sources: Olive Press News Spain, AFP.com, Sur in English.",
+        "tiktok": "Spain's right is haggling over ministries in secret to form a new government. Full episode: link in bio. AI-generated newscast about real news. Sources: Olive Press News Spain, AFP.com, Sur in English. #Spain #SpainElection #EuroOnTheRocks #Europe #EuropeNews",
+        "youtube_title": "Spain's Right Begins Secret Government Formation Talks #Shorts",
+        "youtube_description": "Alberto Núñez Feijóo and Santiago Abascal met in Madrid for initial government formation talks aiming for a January inauguration.\n\nFull episode: https://open.spotify.com/episode/36NOKSoOdtO6A6H2sCvlO6\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Olive Press News Spain, AFP.com, Sur in English.\n\n#Shorts #Spain #SpainElection #EuroOnTheRocks #Europe"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-04T15:00:00+00:00"
+    },
+    {
+      "id": "quote_4",
+      "kind": "quote",
+      "story": 4,
+      "time": "14:15",
+      "assets": [
+        "story4_quote_square.png"
+      ],
+      "caption": {
+        "instagram": "📈 Euro hits twenty-month low as central banks prepare rate hikes\n\nThe euro dropped to a twenty-month low as markets priced in upcoming rate hikes from both the ECB and the Federal Reserve.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Reuters, RTE.ie, PrimeXBT.\n\n#Euro #ECB #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "“Every central bank in the West is tightening, and the euro is the one losing the race.”\n\nThe euro dropped to a twenty-month low as markets priced in upcoming rate hikes from both the ECB and the Federal Reserve.\n\n🎧 https://open.spotify.com/episode/36NOKSoOdtO6A6H2sCvlO6\n\nAI-generated newscast about real news. Sources: Reuters, RTE.ie, PrimeXBT."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "skipped",
+          "reason": "video only"
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-04T17:15:00+00:00"
+    },
+    {
+      "id": "reel_3",
+      "kind": "reel",
+      "story": 3,
+      "time": "17:30",
+      "assets": [
+        "story3_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇬🇧 Paris hosts forty nations to crack down on Russia's shadow fleet\n\nFrance and Britain chaired talks at the French foreign ministry with around forty countries aiming at Russia's shadow fleet. The EU has blacklisted some 670 vessels, but hundreds more continue to carry Russian crude oil while dodging sanctions. Paris is pushing for better coordination and a harder squeeze on war financing.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Euronews.com, France 24, Splash247.\n\n#Russia #Sanctions #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇬🇧 Paris hosts forty nations to crack down on Russia's shadow fleet\n\nFrance and Britain chaired talks at the French foreign ministry with around forty countries aiming at Russia's shadow fleet. The EU has blacklisted some 670 vessels, but hundreds more continue to carry Russian crude oil while dodging sanctions. Paris is pushing for better coordination and a harder squeeze on war financing.\n\n🎧 Full episode: https://open.spotify.com/episode/36NOKSoOdtO6A6H2sCvlO6\n\nAI-generated newscast about real news. Sources: Euronews.com, France 24, Splash247.",
+        "tiktok": "Forty countries meet in Paris to chase ghost tankers across the oceans. Full episode: link in bio. AI-generated newscast about real news. Sources: Euronews.com, France 24, Splash247. #Russia #Sanctions #EuroOnTheRocks #Europe #EuropeNews",
+        "youtube_title": "Paris Hosts Forty Nations to Target Russia's Shadow Fleet #Shorts",
+        "youtube_description": "France and Britain co-chaired talks in Paris with around forty countries targeting Russia's ageing oil tankers and shadow fleet.\n\nFull episode: https://open.spotify.com/episode/36NOKSoOdtO6A6H2sCvlO6\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Euronews.com, France 24, Splash247.\n\n#Shorts #Russia #Sanctions #EuroOnTheRocks #Europe"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-04T20:30:00+00:00"
+    }
+  ],
+  "files": {
+    "carousel_00_cover": "carousel_00_cover.png",
+    "carousel_01": "carousel_01_france.png",
+    "card_1": "story1_card_vertical.png",
+    "quote_1": "story1_quote_square.png",
+    "headline_1": "story1_headline_square.png",
+    "carousel_02": "carousel_02_spain.png",
+    "card_2": "story2_card_vertical.png",
+    "quote_2": "story2_quote_square.png",
+    "headline_2": "story2_headline_square.png",
+    "carousel_03": "carousel_03_paris.png",
+    "card_3": "story3_card_vertical.png",
+    "quote_3": "story3_quote_square.png",
+    "headline_3": "story3_headline_square.png",
+    "carousel_04": "carousel_04_markets.png",
+    "card_4": "story4_card_vertical.png",
+    "quote_4": "story4_quote_square.png",
+    "carousel_99_cta": "carousel_99_cta.png",
+    "reel_1": "story1_audiogram.mp4",
+    "reel_2": "story2_audiogram.mp4",
+    "reel_3": "story3_audiogram.mp4"
+  },
+  "hosted": true,
+  "drive_folder": "https://drive.google.com/drive/folders/10l5goDZ7h5FDd8rCg78eEzrr3A4KtnoF"
+}
