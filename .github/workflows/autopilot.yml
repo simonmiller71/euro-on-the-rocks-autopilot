@@ -63,6 +63,8 @@ jobs:
         run: |
           if [ "$TEST_POST" = "check" ]; then
             python -m eotr check
+          elif [[ "$TEST_POST" == rebuild-headline:* ]]; then
+            python -m eotr rebuild-headline --day "${TEST_POST#rebuild-headline:}"
           elif [[ "$TEST_POST" == headline-video:* ]]; then
             python -m eotr headline-video --day "${TEST_POST#headline-video:}"
           elif [[ "$TEST_POST" == headline-preview:* ]]; then

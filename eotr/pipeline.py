@@ -71,7 +71,7 @@ def build_pack(t: Transcript, cfg: dict, out_dir: Path, audio: Path | None = Non
             except Exception as e:  # keep the rest of the pack
                 log.exception("Audiogram %s failed: %s", sid, e)
     # the "magazine type clip": headline card as a short video with Justin's voice on that story
-    for sid in sorted({_slot_story(s, len(plan["stories"])) for s in cfg["schedule"] if s["kind"] == "headline"}):
+    for sid in sorted({headline_story(plan["stories"], s, cfg) for s in cfg["schedule"] if s["kind"] == "headline"}):
         bg = files.get(f"headline_bg_{sid}")
         if not bg:
             continue
@@ -105,13 +105,25 @@ def _slot_story(slot: dict, n: int) -> int:
     return min(sid, n) if slot["kind"] == "headline" else sid
 
 
+def headline_story(stories: list[dict], slot: dict, cfg: dict) -> int:
+    """Story for the headline slot: the configured one if a real news headline was found
+    for it, else another story that has one (preferring stories without their own reel)."""
+    sid = _slot_story(slot, len(stories))
+    if stories[sid - 1].get("press"):
+        return sid
+    reels = {x.get("story") for x in cfg["schedule"] if x["kind"] == "reel"}
+    with_press = [s["id"] for s in stories if s.get("press")]
+    others = [i for i in with_press if i not in reels]
+    return (others or with_press or [sid])[0]
+
+
 def plan_posts(plan: dict, caps: dict, files: dict, cfg: dict) -> list[dict]:
     posts = []
     n = len(plan["stories"])
     for slot in cfg["schedule"]:
         kind, sid = slot["kind"], slot.get("story")
-        if kind == "headline" and sid and sid > n:
-            sid = n  # fewer stories today: use the last one
+        if kind == "headline":
+            sid = headline_story(plan["stories"], slot, cfg)
         if sid and sid > n:
             continue
         if kind == "carousel":
@@ -438,3 +450,54 @@ def run(now: dt.datetime | None = None) -> None:
     process_new(cfg, now)
     publish_due(cfg, now)
     write_status(cfg)
+
+
+def rebuild_headline(cfg: dict, day: str) -> None:
+    """Makes the headline video for a saved day (with the story fallback) and swaps it into
+    that day's headline slot if the slot has not been posted yet."""
+    from .audio import from_drive, from_rss
+    from .drive import Drive
+    pack = json.loads(state_path(day).read_text())
+    slot = next(x for x in cfg["schedule"] if x["kind"] == "headline")
+    old = next(p for p in pack["posts"] if p["time"] == slot["time"])
+    if any(st["status"] == "done" for st in old["platforms"].values()):
+        log.info("Headline slot already posted; nothing to do")
+        return
+    sid = headline_story(pack["stories"], slot, cfg)
+    st = pack["stories"][sid - 1]
+    if not st.get("press"):
+        log.warning("No story with a news headline today; keeping %s", old["id"])
+        return
+    d = dt.date.fromisoformat(day)
+    drive, folder = Drive(), cfg["drive"]["scripts_folder_id"]
+    f = next(x for x in drive.list_children(folder, f"name contains '{d.strftime('%d_%m_%Y')}'")
+             if "transcript" in x["name"])
+    t = parse(drive.download(f["id"]).decode("utf-8", errors="replace"), f["name"], cfg["show"]["host"])
+    ep = episode_labels(t)
+    media_dir = OUT / day
+    if not media_dir.exists() or not any(media_dir.iterdir()):
+        hosting.fetch_day(day, media_dir)
+    work = media_dir / ".work"
+    work.mkdir(parents=True, exist_ok=True)
+    audio = from_drive(drive, folder, d, work) or from_rss(d, t.title, work, cfg.get("rss_feed_url"))
+    with render.Renderer(media_dir) as r:
+        bg = render.render_headline_vertical(r, st, sid, ep)
+    mp4 = media_dir / f"story{sid}_headline_video.mp4"
+    info = audiogram.headline_video(audio, bg, t.text, st.get("quote") or st["clip_text"], mp4)
+    bg.unlink(missing_ok=True)
+    shutil.rmtree(work, ignore_errors=True)
+    files = sorted(x for x in media_dir.iterdir() if x.is_file() and not x.name.startswith("."))
+    pack["hosted"] = hosting.publish_day(day, files)
+    caps = captions.build({"stories": pack["stories"]}, ep, cfg)
+    plats = {}
+    for p in slot["platforms"]:
+        pc = cfg["platforms"].get(p, {})
+        plats[p] = {"status": "pending", "attempts": 0} if pc.get("enabled") else {"status": "disabled"}
+    new = {"id": f"headline_{sid}", "kind": "video", "story": sid, "time": old["time"],
+           "due_utc": old.get("due_utc"), "assets": [mp4.name], "caption": caps[f"headline_{sid}"],
+           "platforms": plats, "review": {"hold": False, "reason": "headline video swapped in after the pack was built"}}
+    pack["posts"][pack["posts"].index(old)] = new
+    pack["clips"][f"headline_{sid}"] = {"file": mp4.name, **{k: float(v) if k != "aligned" else v for k, v in info.items()}}
+    pack["files"][f"headline_video_{sid}"] = mp4.name
+    save_state(pack)
+    log.info("Headline slot now: %s (%s)", new["id"], info)

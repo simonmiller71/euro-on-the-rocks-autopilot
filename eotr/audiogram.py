@@ -72,8 +72,10 @@ def locate(audio: Path, full_text: str, clip_text: str) -> tuple[float, float, l
     rate = total / max(len(all_words), 1)
     est_start = first_idx * rate
     est_end = est_start + len(clip_norm) * rate
-    ww = _whisper_words(audio, max(0, est_start - 30), min(total, est_end + 30))
-    if ww:
+    for pad in (30, 120):  # music or an ad at the start can shift the clip by more than 30 s
+        ww = _whisper_words(audio, max(0, est_start - pad), min(total, est_end + pad))
+        if not ww:
+            break
         heard = [normalise(w.text) for w in ww]
         sm2 = difflib.SequenceMatcher(None, heard, clip_norm, autojunk=False)
         mapping: dict[int, Word] = {}
@@ -83,7 +85,7 @@ def locate(audio: Path, full_text: str, clip_text: str) -> tuple[float, float, l
         if len(mapping) >= 0.5 * len(clip_norm):
             words = _interpolate(clip_words_raw, clip_norm, mapping)
             return max(0, words[0].start - 0.15), min(total, words[-1].end + 0.35), words, True
-        log.warning("Whisper match too weak (%d/%d words); using estimate", len(mapping), len(clip_norm))
+        log.warning("Whisper match too weak (%d/%d words, window ±%ds)", len(mapping), len(clip_norm), pad)
     step = (est_end - est_start) / max(len(clip_words_raw), 1)
     words = [Word(t, est_start + i * step, est_start + (i + 1) * step) for i, t in enumerate(clip_words_raw)]
     return est_start, min(total, est_end + 0.3), words, False
