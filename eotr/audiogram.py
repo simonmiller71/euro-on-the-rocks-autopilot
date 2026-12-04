@@ -80,11 +80,18 @@ def locate(audio: Path, full_text: str, clip_text: str) -> tuple[float, float, l
         sm2 = difflib.SequenceMatcher(None, heard, clip_norm, autojunk=False)
         mapping: dict[int, Word] = {}
         for blk in sm2.get_matching_blocks():
+            if blk.size < 3:  # single-word hits in a wide window are often in the wrong place
+                continue
             for k in range(blk.size):
                 mapping[blk.b + k] = ww[blk.a + k]
         if len(mapping) >= 0.5 * len(clip_norm):
             words = _interpolate(clip_words_raw, clip_norm, mapping)
-            return max(0, words[0].start - 0.15), min(total, words[-1].end + 0.35), words, True
+            span = words[-1].end - words[0].start
+            expected = len(clip_norm) / 2.5  # Justin speaks about 2.5 words a second
+            if 0.6 * expected <= span <= 1.5 * expected:
+                return max(0, words[0].start - 0.15), min(total, words[-1].end + 0.35), words, True
+            log.warning("Aligned span %.1fs is implausible for %d words; trying again", span, len(clip_norm))
+            continue
         log.warning("Whisper match too weak (%d/%d words, window ±%ds)", len(mapping), len(clip_norm), pad)
     step = (est_end - est_start) / max(len(clip_words_raw), 1)
     words = [Word(t, est_start + i * step, est_start + (i + 1) * step) for i, t in enumerate(clip_words_raw)]
