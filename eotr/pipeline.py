@@ -501,3 +501,45 @@ def rebuild_headline(cfg: dict, day: str) -> None:
     pack["files"][f"headline_video_{sid}"] = mp4.name
     save_state(pack)
     log.info("Headline slot now: %s (%s)", new["id"], info)
+
+
+def rebuild_reels(cfg: dict, day: str) -> None:
+    """Re-cuts the not-yet-posted reels of a saved day (e.g. after an alignment fix)."""
+    from .audio import from_drive, from_rss
+    from .drive import Drive
+    pack = json.loads(state_path(day).read_text())
+    todo = [p for p in pack["posts"] if p["kind"] == "reel"
+            and not any(st["status"] == "done" for st in p["platforms"].values())]
+    if not todo:
+        log.info("No unposted reels")
+        return
+    d = dt.date.fromisoformat(day)
+    drive, folder = Drive(), cfg["drive"]["scripts_folder_id"]
+    f = next(x for x in drive.list_children(folder, f"name contains '{d.strftime('%d_%m_%Y')}'")
+             if "transcript" in x["name"])
+    t = parse(drive.download(f["id"]).decode("utf-8", errors="replace"), f["name"], cfg["show"]["host"])
+    ep = episode_labels(t)
+    media_dir = OUT / day
+    if not media_dir.exists() or not any(media_dir.iterdir()):
+        hosting.fetch_day(day, media_dir)
+    work = media_dir / ".work"
+    work.mkdir(parents=True, exist_ok=True)
+    audio = from_drive(drive, folder, d, work) or from_rss(d, t.title, work, cfg.get("rss_feed_url"))
+    if not audio:
+        log.warning("No audio; keeping the reels as they are")
+        return
+    for p in todo:
+        st = pack["stories"][p["story"] - 1]
+        with render.Renderer(media_dir) as r:
+            bg = r.png("audiogram_bg.html", f".story{st['id']}_audiogram_bg", 1080, 1920, s=st,
+                       date_short=ep["date_short"], hl_size=render.headline_size(st["headline"], 92, 60, 48))
+        mp4 = media_dir / p["assets"][0]
+        info = audiogram.make(audio, bg, t.text, st["clip_text"], mp4)
+        bg.unlink(missing_ok=True)
+        old = pack["clips"].get(str(st["id"]), {})
+        pack["clips"][str(st["id"])] = {"file": mp4.name, **{k: float(v) if k != "aligned" else v for k, v in info.items()}}
+        log.info("Re-cut %s: was %s-%s, now %s", p["id"], old.get("start"), old.get("end"), info)
+    shutil.rmtree(work, ignore_errors=True)
+    files = sorted(x for x in media_dir.iterdir() if x.is_file() and not x.name.startswith("."))
+    pack["hosted"] = hosting.publish_day(day, files)
+    save_state(pack)

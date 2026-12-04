@@ -26,6 +26,8 @@ def main() -> None:
     tp.add_argument("--day", required=True)
     tp.add_argument("--post", required=True, help="e.g. quote_2, carousel, reel_1")
     tp.add_argument("--platforms", default="instagram,facebook")
+    rr = sub.add_parser("rebuild-reels", help="re-cut a day's unposted reels")
+    rr.add_argument("--day", required=True)
     rh = sub.add_parser("rebuild-headline", help="(re)make a day's headline video and put it in the headline slot")
     rh.add_argument("--day", required=True)
     hv = sub.add_parser("headline-video", help="make the headline video for a saved day into previews/")
@@ -59,6 +61,11 @@ def main() -> None:
                 enc = it.find("enclosure")
                 print(" -", it.findtext("pubDate"), "|", it.findtext("title"), "|", enc.get("type") if enc is not None else "NO AUDIO",
                       enc.get("length") if enc is not None else "")
+        return
+    if a.cmd == "rebuild-reels":
+        cfg = load_config()
+        pipeline.rebuild_reels(cfg, a.day)
+        pipeline.write_status(cfg)
         return
     if a.cmd == "rebuild-headline":
         cfg = load_config()
