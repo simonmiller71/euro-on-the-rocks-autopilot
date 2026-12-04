@@ -211,7 +211,7 @@ def headline_video(audio: Path | None, picture: Path, full_text: str, voice_text
     if audio:  # Justin's voice as an amber waveform in the free space under the commentary line
         af = (f"[1:a]atrim=start={start:.3f}:end={end:.3f},asetpts=PTS-STARTPTS,"
               f"afade=t=in:d=0.25,afade=t=out:st={fade_out:.2f}:d=0.5,asplit=2[a][aw];"
-              f"[aw]volume=4,showwaves=s=920x170:scale=sqrt:mode=cline:rate=30:colors=0xE8A33D@1.0:draw=full,"
+              f"[aw]volume=9,showwaves=s=920x170:scale=sqrt:mode=cline:rate=30:colors=0xE8A33D@1.0:draw=full,"
               f"colorkey=0x000000:0.1:0.0[wave];[vz][wave]overlay=80:1250:format=auto,format=yuv420p[v]")
         vf = vf.replace(",format=yuv420p[v]", "[vz]")
         inputs = ["-i", str(audio)]
