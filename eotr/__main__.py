@@ -26,6 +26,8 @@ def main() -> None:
     tp.add_argument("--day", required=True)
     tp.add_argument("--post", required=True, help="e.g. quote_2, carousel, reel_1")
     tp.add_argument("--platforms", default="instagram,facebook")
+    hv = sub.add_parser("headline-video", help="make the headline video for a saved day into previews/")
+    hv.add_argument("--day", required=True)
     hp = sub.add_parser("headline-preview", help="render headline cards for a saved day into previews/")
     hp.add_argument("--day", required=True)
     pk = sub.add_parser("pack")
@@ -55,6 +57,37 @@ def main() -> None:
                 enc = it.find("enclosure")
                 print(" -", it.findtext("pubDate"), "|", it.findtext("title"), "|", enc.get("type") if enc is not None else "NO AUDIO",
                       enc.get("length") if enc is not None else "")
+        return
+    if a.cmd == "headline-video":
+        import datetime as _dt
+        import shutil
+        from . import audiogram, render
+        from .audio import from_drive, from_rss
+        from .drive import Drive
+        cfg = load_config()
+        st = json.loads((ROOT / "state" / "episodes" / f"{a.day}.json").read_text())
+        d = _dt.date.fromisoformat(a.day)
+        drive, folder = Drive(), cfg["drive"]["scripts_folder_id"]
+        f = next(x for x in drive.list_children(folder, f"name contains '{d.strftime('%d_%m_%Y')}'")
+                 if "transcript" in x["name"])
+        t = parse(drive.download(f["id"]).decode("utf-8", errors="replace"), f["name"], cfg["show"]["host"])
+        out = ROOT / "previews" / a.day
+        work = out / ".work"
+        work.mkdir(parents=True, exist_ok=True)
+        audio = from_drive(drive, folder, d, work) or from_rss(d, t.title, work, cfg.get("rss_feed_url"))
+        ep = pipeline.episode_labels(t)
+        n = len(st["stories"])
+        for sid in sorted({pipeline._slot_story(x, n) for x in cfg["schedule"] if x["kind"] == "headline"}):
+            s = st["stories"][sid - 1]
+            if not s.get("press"):
+                print("story", sid, "has no press headline")
+                continue
+            with render.Renderer(out) as r:
+                bg = render.render_headline_vertical(r, s, sid, ep)
+            info = audiogram.headline_video(audio, bg, t.text, s.get("quote") or s["clip_text"],
+                                            out / f"story{sid}_headline_video.mp4")
+            print("story", sid, info)
+        shutil.rmtree(work, ignore_errors=True)
         return
     if a.cmd == "headline-preview":
         import re, time

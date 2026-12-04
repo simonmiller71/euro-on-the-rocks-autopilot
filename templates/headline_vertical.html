@@ -1,0 +1,17 @@
+{% extends "_base.html" %}{% block body %}
+<div class="top"><div class="brand"><div class="cube"></div>EURO ON THE ROCKS</div><div class="pill">{{ date_short }}</div></div>
+<div class="kick" style="margin-top:120px;font-size:32px">{{ s.flag }} {{ s.kicker }} · as reported by {{ p.outlet }}</div>
+<div style="margin-top:40px;transform:rotate(-1.6deg);background:#F7F3EA;color:#14161A;border-radius:8px;padding:50px 54px 38px;
+  box-shadow:0 30px 70px rgba(0,0,0,.5);background-image:linear-gradient(rgba(0,0,0,.035) 1px,transparent 1px);background-size:100% 6px">
+  <div style="display:flex;justify-content:space-between;align-items:baseline;border-bottom:4px solid #14161A;padding-bottom:16px">
+    <div style="font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:30px">{{ p.outlet }}</div>
+    <div style="font-size:25px;color:#55585F;font-weight:600">{{ p.date_label }}</div></div>
+  <div style="font-family:Fraunces,serif;font-weight:700;font-variation-settings:'opsz' 72;line-height:1.08;letter-spacing:-.01em;
+    font-size:{{ h_size }}px;margin-top:28px;text-wrap:balance">{{ p.title }}</div>
+  <div style="margin-top:26px;font-size:23px;color:#6A6D73;font-weight:600;letter-spacing:.02em">Headline as published by {{ p.outlet }}</div>
+</div>
+<div class="hl" style="font-size:{{ c_size }}px;margin-top:90px;line-height:1.1">{{ comment }}</div>
+<div class="foot"><div class="cta">Full episode on Spotify · link in bio</div>
+<div class="meta"><span class="ai" style="white-space:nowrap">AI-generated newscast</span><span style="font-size:22px">Headline © {{ p.outlet }}. Commentary: Euro on the Rocks.</span></div></div>
+<div style="height:230px"></div>
+{% endblock %}

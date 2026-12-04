@@ -77,3 +77,24 @@ def test_schedule_catches_up_reels_first():
     order = sorted(pack["posts"], key=lambda p: p["due_utc"])
     assert [p["kind"] for p in order][:2] == ["reel", "carousel"]
     assert order[0]["due_utc"] == (now + dt.timedelta(minutes=5)).isoformat()
+
+
+def test_headline_slot_prefers_video():
+    cfg = load_config()
+    t = transcript()
+    sents, _ = editorial.numbered(t)
+    plan = editorial._sanitise(json.loads((FX / "plan_2026-11-30.json").read_text()), sents, cfg)
+    n = len(plan["stories"])
+    for s in plan["stories"]:
+        s["press"] = {"title": "A real headline about this story here", "outlet": "Reuters", "url": "u", "date": None}
+    caps = captions.build(plan, pipeline.episode_labels(t), cfg)
+    sid = min(next(s["story"] for s in cfg["schedule"] if s["kind"] == "headline"), n)
+    files = {k: Path(f"{k}.png") for k in caps if not k.startswith("headline")}
+    files.update({f"carousel_0{i}": Path(f"c{i}.png") for i in range(3)})
+    files.update({f"card_{i}": Path(f"card{i}.png") for i in range(1, n + 1)})
+    files[f"headline_{sid}"] = Path("h.png")
+    files[f"headline_video_{sid}"] = Path(f"story{sid}_headline_video.mp4")
+    posts = pipeline.plan_posts(plan, caps, files, cfg)
+    hv = next(p for p in posts if p["id"] == f"headline_{sid}")
+    assert hv["kind"] == "video" and hv["assets"] == [f"story{sid}_headline_video.mp4"]
+    assert hv["platforms"]["instagram"]["status"] == "pending"

@@ -70,8 +70,21 @@ def build_pack(t: Transcript, cfg: dict, out_dir: Path, audio: Path | None = Non
                 files[f"reel_{sid}"] = mp4
             except Exception as e:  # keep the rest of the pack
                 log.exception("Audiogram %s failed: %s", sid, e)
+    # the "magazine type clip": headline card as a short video with Justin's voice on that story
+    for sid in sorted({_slot_story(s, len(plan["stories"])) for s in cfg["schedule"] if s["kind"] == "headline"}):
+        bg = files.get(f"headline_bg_{sid}")
+        if not bg:
+            continue
+        st = plan["stories"][sid - 1]
+        mp4 = out_dir / f"story{sid}_headline_video.mp4"
+        try:
+            info = audiogram.headline_video(audio, bg, t.text, st.get("quote") or st["clip_text"], mp4)
+            clips[f"headline_{sid}"] = {"file": mp4.name, **info}
+            files[f"headline_video_{sid}"] = mp4
+        except Exception as e:
+            log.exception("Headline video %s failed: %s", sid, e)
     for k in list(files):
-        if k.startswith("audiogram_bg_"):
+        if k.startswith(("audiogram_bg_", "headline_bg_")):
             files.pop(k).unlink(missing_ok=True)
 
     posts = plan_posts(plan, caps, files, cfg)
@@ -85,6 +98,11 @@ def build_pack(t: Transcript, cfg: dict, out_dir: Path, audio: Path | None = Non
     (out_dir / "pack.json").write_text(json.dumps(pack, indent=2, ensure_ascii=False), encoding="utf-8")
     (out_dir / "README.md").write_text(pack_readme(pack, cfg), encoding="utf-8")
     return pack
+
+
+def _slot_story(slot: dict, n: int) -> int:
+    sid = slot.get("story") or 1
+    return min(sid, n) if slot["kind"] == "headline" else sid
 
 
 def plan_posts(plan: dict, caps: dict, files: dict, cfg: dict) -> list[dict]:
@@ -110,7 +128,10 @@ def plan_posts(plan: dict, caps: dict, files: dict, cfg: dict) -> list[dict]:
         elif kind == "quote":
             pid, assets, cap = f"quote_{sid}", [Path(files[f"quote_{sid}"]).name], caps[f"quote_{sid}"]
         elif kind == "headline":
-            if f"headline_{sid}" in files:
+            if f"headline_video_{sid}" in files:  # short video of the headline card
+                kind, pid, cap = "video", f"headline_{sid}", caps[f"headline_{sid}"]
+                assets = [Path(files[f"headline_video_{sid}"]).name]
+            elif f"headline_{sid}" in files:
                 pid, assets, cap = f"headline_{sid}", [Path(files[f"headline_{sid}"]).name], caps[f"headline_{sid}"]
             else:  # no matching news headline found: use the quote card instead
                 kind, pid, assets, cap = "quote", f"quote_{sid}", [Path(files[f"quote_{sid}"]).name], caps[f"quote_{sid}"]
@@ -143,7 +164,7 @@ def gate(posts: list[dict], plan: dict, caps: dict, fc: dict, llm: Gemini, cfg: 
         if s:
             text += f" | headline: {s['headline']} | dek: {s['dek']}"
             text += f" | audio clip: {s['clip_text']}" if p["kind"] == "reel" else f" | quote: {s['quote']}"
-            if p["kind"] == "headline" and s.get("press"):
+            if p["kind"] in ("headline", "video") and s.get("press"):
                 text += f" | news headline shown (from {s['press']['outlet']}): {s['press']['title']}"
         else:
             text += " | " + " | ".join(f"{x['headline']} {x['dek']}" for x in plan["stories"])
@@ -337,13 +358,13 @@ def _publish_one(plat, p, paths, urls, cap, cfg, meta, youtube, tiktok):
             return None
         if kind == "carousel":
             return meta.ig_carousel(urls, cap["instagram"])
-        if kind == "reel":
+        if kind in ("reel", "video"):
             return meta.ig_reel(paths[0], cap["instagram"])
         return meta.ig_image(urls[0], cap["instagram"])
     if plat == "facebook":
         if not meta.fb_ready:
             return None
-        if kind == "reel":
+        if kind in ("reel", "video"):
             return meta.fb_video(paths[0], cap["facebook"], title=cap.get("youtube_title", ""))
         return meta.fb_photos(paths, cap["facebook"])
     if plat == "youtube":

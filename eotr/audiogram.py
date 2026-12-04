@@ -191,3 +191,36 @@ def make(audio: Path, background_png: Path, full_text: str, clip_text: str, out:
     ass.unlink(missing_ok=True)
     return {"start": round(start, 2), "end": round(end, 2), "seconds": round(clip_len, 1),
             "aligned": aligned}
+
+
+def headline_video(audio: Path | None, picture: Path, full_text: str, voice_text: str, out: Path,
+                   max_seconds: float = 20.0, silent_seconds: float = 10.0) -> dict:
+    """Short vertical video of the headline card: a slow zoom on the picture with Justin's
+    voice on that story underneath (or a quiet 10 s if the audio is missing)."""
+    if audio:
+        start, end, _, aligned = locate(audio, full_text, voice_text)
+        end = min(end, start + max_seconds)
+    else:
+        start, end, aligned = 0.0, silent_seconds, False
+    secs = end - start
+    frames = int(round(secs * 30))
+    fade_out = max(secs - 0.5, 0)
+    vf = (f"[0:v]scale=2160:3840,zoompan=z='1+0.05*on/{max(frames, 1)}':"
+          f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s=1080x1920:fps=30,"
+          f"fade=t=in:d=0.4,fade=t=out:st={fade_out:.2f}:d=0.5,format=yuv420p[v]")
+    if audio:  # Justin's voice as an amber waveform in the free space under the commentary line
+        af = (f"[1:a]atrim=start={start:.3f}:end={end:.3f},asetpts=PTS-STARTPTS,"
+              f"afade=t=in:d=0.25,afade=t=out:st={fade_out:.2f}:d=0.5,asplit=2[a][aw];"
+              f"[aw]volume=4,showwaves=s=920x170:scale=sqrt:mode=cline:rate=30:colors=0xE8A33D@1.0:draw=full,"
+              f"colorkey=0x000000:0.1:0.0[wave];[vz][wave]overlay=80:1250:format=auto,format=yuv420p[v]")
+        vf = vf.replace(",format=yuv420p[v]", "[vz]")
+        inputs = ["-i", str(audio)]
+    else:
+        af = "[1:a]anull[a]"
+        inputs = ["-f", "lavfi", "-t", f"{secs:.2f}", "-i", "anullsrc=r=44100:cl=stereo"]
+    cmd = ["ffmpeg", "-y", "-v", "error", "-i", str(picture), *inputs,
+           "-filter_complex", f"{vf};{af}", "-map", "[v]", "-map", "[a]", "-t", f"{secs:.3f}",
+           "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-profile:v", "high", "-r", "30",
+           "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-movflags", "+faststart", str(out)]
+    subprocess.run(cmd, check=True)
+    return {"start": round(start, 2), "end": round(end, 2), "seconds": round(secs, 1), "aligned": aligned}

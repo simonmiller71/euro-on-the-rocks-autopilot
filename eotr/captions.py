@@ -80,7 +80,7 @@ def to_markdown(caps: dict, plan: dict) -> str:
         if key.startswith("card_"):
             continue
         kind, _, sid = key.partition("_")
-        head = {"carousel": "Carousel (all stories)", "reel": "Audiogram reel", "quote": "Quote card", "headline": "Headline card"}[kind]
+        head = {"carousel": "Carousel (all stories)", "reel": "Audiogram reel", "quote": "Quote card", "headline": "Headline card", "video": "Headline video"}[kind]
         if sid:
             head += f" · story {sid}: {titles.get(int(sid), '')}"
         out += [f"## {head}", ""]

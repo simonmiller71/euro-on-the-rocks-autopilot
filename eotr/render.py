@@ -121,6 +121,16 @@ def render_headline(r, s: dict, i: int, ep: dict) -> Path:
                  h_size=headline_size(press["title"], 62, 40, 70), c_size=headline_size(comment, 60, 44, 60))
 
 
+def render_headline_vertical(r, s: dict, i: int, ep: dict) -> Path:
+    """Tall version of the headline card, used as the picture of the headline video."""
+    press = s["press"]
+    comment = s.get("tiktok_line") or s["headline"]
+    return r.png("headline_vertical.html", f".story{i}_headline_vertical", 1080, 1920, s=s,
+                 p={**press, "date_label": _date_label(press.get("date")) or ep["date_short"].title()},
+                 date_short=ep["date_short"], comment=comment,
+                 h_size=headline_size(press["title"], 76, 48, 70), c_size=headline_size(comment, 76, 54, 60))
+
+
 def render_all(plan: dict, ep: dict, out_dir: Path, host: str) -> dict[str, Path]:
     """Renders every image for the day. Returns {asset_key: path}."""
     files: dict[str, Path] = {}
@@ -146,6 +156,7 @@ def render_all(plan: dict, ep: dict, out_dir: Path, host: str) -> dict[str, Path
                 date_long=ep["date_long"], q_size=headline_size(s["quote"], 68, 44, 90))
             if s.get("press"):
                 files[f"headline_{i}"] = render_headline(r, s, i, ep)
+                files[f"headline_bg_{i}"] = render_headline_vertical(r, s, i, ep)
             files[f"audiogram_bg_{i}"] = r.png(
                 "audiogram_bg.html", f".story{i}_audiogram_bg", 1080, 1920, s=s,
                 date_short=ep["date_short"], hl_size=headline_size(s["headline"], 92, 60, 48))

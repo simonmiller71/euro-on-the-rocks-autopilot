@@ -24,6 +24,8 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # the latest state, not the commit from when this run was queued
 
       - uses: actions/setup-python@v5
         with:
@@ -61,6 +63,8 @@ jobs:
         run: |
           if [ "$TEST_POST" = "check" ]; then
             python -m eotr check
+          elif [[ "$TEST_POST" == headline-video:* ]]; then
+            python -m eotr headline-video --day "${TEST_POST#headline-video:}"
           elif [[ "$TEST_POST" == headline-preview:* ]]; then
             python -m eotr headline-preview --day "${TEST_POST#headline-preview:}"
           elif [ -n "$TEST_POST" ]; then
@@ -69,6 +73,14 @@ jobs:
           else
             python -m eotr run
           fi
+
+      - name: Keep preview videos
+        if: always() && hashFiles('previews/**/*.mp4') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: previews
+          path: previews/**/*.mp4
+          retention-days: 7
 
       - name: Save state
         if: always()
