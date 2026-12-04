@@ -36,7 +36,7 @@ Pack: https://drive.google.com/drive/folders/1jKxh8Rn526AA-z7sOTQZI0DPuVZjXuHY
 | 2026-12-02T18:07 | headline_3 | done ([view](https://www.instagram.com/p/DgdOVzym5UH/)) | done ([view](https://www.facebook.com/122105360643562549)) | - | - |
 | 2026-12-02T16:07 | reel_1 | done ([view](https://www.instagram.com/reel/DgdAvm8pLhZ/)) | done ([view](https://www.facebook.com/1184945747417883)) | skipped (too late) | disabled |
 | 2026-12-02T19:07 | quote_2 | done ([view](https://www.instagram.com/p/DgdVrYij9nF/)) | done ([view](https://www.facebook.com/122105397099562549)) | - | - |
-| 2026-12-02T17:07 | reel_2 | done ([view](https://www.instagram.com/reel/DgdHcnnTlmg/)) | done ([view](https://www.facebook.com/2241648277236277)) | pending | disabled |
+| 2026-12-02T17:07 | reel_2 | done ([view](https://www.instagram.com/reel/DgdHcnnTlmg/)) | done ([view](https://www.facebook.com/2241648277236277)) | skipped (too late) | disabled |
 
 ## 2026-12-01 · The Day France Downed Tools
 
