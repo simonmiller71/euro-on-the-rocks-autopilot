@@ -203,6 +203,13 @@
       "end": 394.24,
       "seconds": 31.6,
       "aligned": false
+    },
+    "headline_1": {
+      "file": "story1_headline_video.mp4",
+      "start": 42.62,
+      "end": 51.74,
+      "seconds": 9.1,
+      "aligned": true
     }
   },
   "posts": [
@@ -323,16 +330,20 @@
       "due_utc": "2026-12-04T15:00:00+00:00"
     },
     {
-      "id": "quote_4",
-      "kind": "quote",
-      "story": 4,
+      "id": "headline_1",
+      "kind": "video",
+      "story": 1,
       "time": "14:15",
+      "due_utc": "2026-12-04T17:15:00+00:00",
       "assets": [
-        "story4_quote_square.png"
+        "story1_headline_video.mp4"
       ],
       "caption": {
-        "instagram": "📈 Euro hits twenty-month low as central banks prepare rate hikes\n\nThe euro dropped to a twenty-month low as markets priced in upcoming rate hikes from both the ECB and the Federal Reserve.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Reuters, RTE.ie, PrimeXBT.\n\n#Euro #ECB #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
-        "facebook": "“Every central bank in the West is tightening, and the euro is the one losing the race.”\n\nThe euro dropped to a twenty-month low as markets priced in upcoming rate hikes from both the ECB and the Federal Reserve.\n\n🎧 https://open.spotify.com/episode/36NOKSoOdtO6A6H2sCvlO6\n\nAI-generated newscast about real news. Sources: Reuters, RTE.ie, PrimeXBT."
+        "instagram": "🇫🇷 France found a brand new way to annoy Brussels: refusing to move the boats.\n\nTug crews across sixteen major French ports began an open-ended strike on Wednesday to protest European Commission rules on national flags.\n\n🎧 Full episode on Spotify, link in bio.\n\nHeadline: Splash247. AI-generated newscast about real news. Sources: Kuehne+Nagel, Splash247, The Maritime Executive.\n\n#France #Maritime #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇫🇷 France found a brand new way to annoy Brussels: refusing to move the boats.\n\n“French ports brace for open-ended tugboat strike” (Splash247): https://news.google.com/rss/articles/CBMie0FVX3lxTE1CVmh6bGV1Z3hxbmJxWGxSUFVKbjQxYjd1bnFDNTZ6UHMyaHNYd0lNSEdxOUd0cldhY0N3V2phTmVZQWVJckVXbmpsUkhMcUtLVWxFbnhXeDNsdEdqbWpGQzRXcEt2UnJxN0pZc3NZOW5YTWVteENKbVNTaw?oc=5\n\nTug crews across sixteen major French ports began an open-ended strike on Wednesday to protest European Commission rules on national flags.\n\n🎧 https://open.spotify.com/episode/36NOKSoOdtO6A6H2sCvlO6\n\nAI-generated newscast about real news. Sources: Kuehne+Nagel, Splash247, The Maritime Executive.",
+        "tiktok": "France found a brand new way to annoy Brussels: refusing to move the boats. Headline: Splash247. Full episode: link in bio. AI-generated newscast about real news. Sources: Kuehne+Nagel, Splash247, The Maritime Executive. #France #Maritime #EuroOnTheRocks #Europe #EuropeNews",
+        "youtube_title": "France found a brand new way to annoy Brussels: refusing to move the boats. #Shorts",
+        "youtube_description": "Tug crews across sixteen major French ports began an open-ended strike on Wednesday to protest European Commission rules on national flags.\n\nHeadline shown: “French ports brace for open-ended tugboat strike” (Splash247) https://news.google.com/rss/articles/CBMie0FVX3lxTE1CVmh6bGV1Z3hxbmJxWGxSUFVKbjQxYjd1bnFDNTZ6UHMyaHNYd0lNSEdxOUd0cldhY0N3V2phTmVZQWVJckVXbmpsUkhMcUtLVWxFbnhXeDNsdEdqbWpGQzRXcEt2UnJxN0pZc3NZOW5YTWVteENKbVNTaw?oc=5\n\nFull episode: https://open.spotify.com/episode/36NOKSoOdtO6A6H2sCvlO6\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Kuehne+Nagel, Splash247, The Maritime Executive.\n\n#Shorts #France #Maritime #EuroOnTheRocks #Europe"
       },
       "platforms": {
         "instagram": {
@@ -344,8 +355,8 @@
           "attempts": 0
         },
         "youtube": {
-          "status": "skipped",
-          "reason": "video only"
+          "status": "pending",
+          "attempts": 0
         },
         "tiktok": {
           "status": "disabled"
@@ -353,9 +364,8 @@
       },
       "review": {
         "hold": false,
-        "reason": ""
-      },
-      "due_utc": "2026-12-04T17:15:00+00:00"
+        "reason": "headline video swapped in after the pack was built"
+      }
     },
     {
       "id": "reel_3",
@@ -416,7 +426,8 @@
     "carousel_99_cta": "carousel_99_cta.png",
     "reel_1": "story1_audiogram.mp4",
     "reel_2": "story2_audiogram.mp4",
-    "reel_3": "story3_audiogram.mp4"
+    "reel_3": "story3_audiogram.mp4",
+    "headline_video_1": "story1_headline_video.mp4"
   },
   "hosted": true,
   "drive_folder": "https://drive.google.com/drive/folders/10l5goDZ7h5FDd8rCg78eEzrr3A4KtnoF"
