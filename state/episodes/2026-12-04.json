@@ -192,16 +192,16 @@
     },
     "2": {
       "file": "story2_audiogram.mp4",
-      "start": 185.35,
+      "start": 210.69,
       "end": 236.01,
-      "seconds": 50.7,
+      "seconds": 25.3,
       "aligned": true
     },
     "3": {
       "file": "story3_audiogram.mp4",
       "start": 333.34,
-      "end": 364.0,
-      "seconds": 30.7,
+      "end": 363.98,
+      "seconds": 30.6,
       "aligned": true
     },
     "headline_1": {
