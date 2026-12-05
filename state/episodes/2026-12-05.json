@@ -1,0 +1,425 @@
+{
+  "day": "2026-12-05",
+  "title": "The Button Nobody Votes For",
+  "spotify_url": "https://open.spotify.com/episode/1wDnOqEdSyJ6JKVfcerlHp",
+  "plan_source": "gemini",
+  "factcheck_status": "ok",
+  "factcheck_problems": [],
+  "stories": [
+    {
+      "country": "France",
+      "flag": "🇫🇷",
+      "kicker": "FRANCE",
+      "headline": "France discovers a brand new way to pass a budget",
+      "dek": "Prime Minister Sébastien Lecornu has cleared procedural hurdles to bypass parliament and force through the 2027 budget without a vote.",
+      "stats": [
+        {
+          "value": "49.3",
+          "label": "constitutional article used"
+        },
+        {
+          "value": "194-119",
+          "label": "Senate vote adopting revenue text"
+        }
+      ],
+      "quote_sentences": [
+        8,
+        9
+      ],
+      "clip_sentences": [
+        6,
+        8
+      ],
+      "outlets": [
+        "Reuters",
+        "Il Politico Web",
+        "OneBullEx",
+        "TradingView"
+      ],
+      "hashtags": [
+        "#France",
+        "#FrenchPolitics",
+        "#Article493",
+        "#Lecornu"
+      ],
+      "blurb": "Prime Minister Sébastien Lecornu is preparing to pass the 2027 budget bills without holding a vote in the National Assembly. Under Article 49.3, deputies must either accept the fiscal plan or bring down the entire government via a motion of censure. It is the constitutional equivalent of daring parliament to pull the pin.",
+      "tiktok_line": "France prepares to pass its national budget by simply not voting on it.",
+      "youtube_title": "France Prepares to Pass Its Budget Without a Vote",
+      "id": 1,
+      "quote": "Article forty nine point three lets a prime minister declare that a bill is passed without a vote, and the only way parliament can stop it is to topple the government itself with a motion of censure. It is the constitutional equivalent of saying, if you do not like this, you will have to sack me.",
+      "clip_text": "The button is marked forty nine point three. For listeners who did not grow up memorising the French constitution, and frankly that is most of us, here is how it works. Article forty nine point three lets a prime minister declare that a bill is passed without a vote, and the only way parliament can stop it is to topple the government itself with a motion of censure.",
+      "press": {
+        "title": "France budget crisis: Lecornu readies 49.3, Le Pen’s party holds the key",
+        "outlet": "Il Politico Web",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUjA2RzcwMjZlMFlaVU1NZ29mMHhMOFpfSFl0LThNRHZkUWxNWkFFUTRlMFFHRkNsOWRNU3ZGOHVHSDlwemhHZ000TUNmaldIcVNHeXk4V0ZpS1NXaVNDbHNTNE8ta1kwNzhMVzhwNTExOEVNblVzRHVwWC02XzdmTGhkM09LdE4tQUdfRFN3?oc=5",
+        "date": "2026-12-03"
+      }
+    },
+    {
+      "country": "EU",
+      "flag": "🇪🇺",
+      "kicker": "EU",
+      "headline": "Forty nations meet in Paris to chase Russia's shadow tankers",
+      "dek": "France and Britain co-chaired talks to coordinate boarding actions and inspections targeting illicit Russian maritime oil shipments.",
+      "stats": [
+        {
+          "value": "40",
+          "label": "countries represented in Paris"
+        },
+        {
+          "value": "$162B",
+          "label": "Russian oil revenues Jan-Oct"
+        }
+      ],
+      "quote_sentences": [
+        62,
+        63
+      ],
+      "clip_sentences": [
+        59,
+        61
+      ],
+      "outlets": [
+        "GOV.UK",
+        "BBC",
+        "Euronews.com",
+        "TradeWinds News"
+      ],
+      "hashtags": [
+        "#Russia",
+        "#ShadowFleet",
+        "#Sanctions",
+        "#UkraineWar"
+      ],
+      "blurb": "Forty countries gathered in Paris to coordinate tougher maritime enforcement against the ageing tankers financing the Kremlin's war effort. Ukraine warned delegates that Moscow earned $162 billion from oil in just ten months. The diplomats agreed on a firm direction, leaving the minor detail of binding decisions for later.",
+      "tiktok_line": "Forty countries pledge to target Russia's shadow fleet of oil tankers.",
+      "youtube_title": "Forty Nations Move to Crack Down on Russia's Shadow Fleet",
+      "id": 2,
+      "quote": "Ukraine's foreign minister was in the room, and he told the gathering that Moscow earned one hundred and sixty two billion dollars from oil between January and October. That is the number the whole exercise is chasing, and it is a very large number to chase with a statement.",
+      "clip_text": "The honest reading is that the conference produced a direction, not a decision. No new list of sanctioned ships, no implementation date, no common legal mandate to stop vessels on the high seas. The next test is whether any of them adopt the new designation criteria, build the insurance reporting systems, or commit the ships and crews to do the boarding.",
+      "press": {
+        "title": "Russia's shadow fleet: France and Britain rally the EU and allies to step up pressure on Moscow",
+        "outlet": "Yahoo News UK",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOFoyd3R6R0taM0lpWi1ITzJfZDI5ZFBnaDhWV3NseU1WeGlIajBpaGVoRXhibG5YUXRxNHdGbkt3ZURyWm1POXFxSlhra2lNMG5VRDJlUHdtVHE3bVlUQTdnNV9KVmcteWtyNkRPM0lObnhLUXNRc0ZkQmVXNzBVYUV3?oc=5",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "country": "France",
+      "flag": "🇫🇷",
+      "kicker": "FRANCE",
+      "headline": "Lyon transit strike hits midwinter festival",
+      "dek": "Public transport workers in Lyon have walked out over pay, disrupting transit during the city's annual Festival of Lights.",
+      "stats": [],
+      "quote_sentences": [
+        67,
+        67
+      ],
+      "clip_sentences": [
+        64,
+        66
+      ],
+      "outlets": [
+        "SafeAbroad",
+        "deeparrival.com"
+      ],
+      "hashtags": [
+        "#Lyon",
+        "#FeteDesLumieres",
+        "#TransportStrike",
+        "#FranceStrike"
+      ],
+      "blurb": "Public transport employees in Lyon have launched a walkout over pay and conditions lasting through Tuesday, December 8. The strike directly coincides with the crowds visiting the city's signature Festival of Lights. The light displays remain intact, though spectators will be admiring them entirely on foot.",
+      "tiktok_line": "Lyon transit strikes right as the Festival of Lights gets underway.",
+      "youtube_title": "Lyon Transit Workers Strike During the Festival of Lights",
+      "id": 3,
+      "quote": "Lyon in December is beautiful, and this weekend it will be largely on foot.",
+      "clip_text": "And if you are travelling in France this weekend, a small warning. Public transport workers in Lyon are striking from today until Tuesday, December the eighth, over pay and working conditions, right in the middle of the Festival of Lights. The metro, tram and funicular workers walk out today, and the bus company will halt central Lyon services at four in the afternoon on Saturday and three in the afternoon on Sunday, for the festival crowds.",
+      "press": {
+        "title": "Public transport workers will strike in Lyon, France, between December 5-8; expect disruption during Festival of Lights travel.",
+        "outlet": "SafeAbroad",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQUZnSTNWUkphOHRoVXlqS0NDdTBKbnFaZVo5a3NNMWhydWp0MUpOa3Z1UVIwMl9aZ2M1bjJsLVF2R2VQMGhrQXVyWEhpNVBva2FyVVdjRkVTVDZRaWt4UTN5dHFPTFBHYWJoZHNTZEtUU0xDWDNWTHBjczJOcGNmLWRqOGMybkRIMEtFZk1qNk56UlZHZVVaZG9PMVNwYmpoUGJwZGJfVDd6ZlRwVUxNRG1zazFid2VVRGN0bXIxb2Z6YVZySTVlVTVIT0tacDhsenJ2YVdUQk9lakQ4RVNwekdNX0JlVmN1bERYN2dBSQ?oc=5",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "country": "Markets",
+      "flag": "📈",
+      "kicker": "MARKETS",
+      "headline": "The euro slides toward multi-month lows as political strain mounts",
+      "dek": "The European Central Bank set the euro reference rate at 1.08 dollars as political and budget uncertainty weighs across Europe.",
+      "stats": [
+        {
+          "value": "$1.08",
+          "label": "ECB reference rate"
+        }
+      ],
+      "quote_sentences": [
+        70,
+        71
+      ],
+      "clip_sentences": [
+        68,
+        70
+      ],
+      "outlets": [
+        "BigGo Finance"
+      ],
+      "hashtags": [
+        "#Euro",
+        "#ECB",
+        "#Forex",
+        "#EuropeanEconomy"
+      ],
+      "blurb": "The European Central Bank's reference rate put the single currency down to 1.08 dollars on Friday, marking a slide of over three percent in a month. Anticipated rate hikes have yet to steady investor nerves as political friction ripples through core economies. Foreign exchange traders, it seems, read parliamentary calendars too.",
+      "tiktok_line": "The euro slides to 1.08 dollars as European fiscal pressure builds.",
+      "youtube_title": "Euro Drops to 1.08 Dollars as Budget Strains Weigh on Markets",
+      "id": 4,
+      "quote": "The single currency has now fallen by more than three percent in a month. Traders still expect the central bank to raise its deposit rate to two point seven five percent on December the seventeenth, but a rate rise has not yet been enough to rescue the currency.",
+      "clip_text": "A word on the markets, because the euro is telling its own story about all of this. The European Central Bank's reference rate on Friday put one euro at one dollar and eight cents, down a quarter of a percent on the day, and close to its lowest since April of last year. The single currency has now fallen by more than three percent in a month.",
+      "press": null
+    }
+  ],
+  "clips": {
+    "1": {
+      "file": "story1_audiogram.mp4",
+      "start": 33.67,
+      "end": 56.87,
+      "seconds": 23.2,
+      "aligned": false
+    },
+    "2": {
+      "file": "story2_audiogram.mp4",
+      "start": 385.52,
+      "end": 406.36,
+      "seconds": 20.8,
+      "aligned": false
+    },
+    "3": {
+      "file": "story3_audiogram.mp4",
+      "start": 422.89,
+      "end": 448.78,
+      "seconds": 25.9,
+      "aligned": false
+    },
+    "headline_1": {
+      "file": "story1_headline_video.mp4",
+      "start": 44.11,
+      "end": 63.26,
+      "seconds": 19.2,
+      "aligned": false
+    }
+  },
+  "posts": [
+    {
+      "id": "reel_1",
+      "kind": "reel",
+      "story": 1,
+      "time": "09:00",
+      "assets": [
+        "story1_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇫🇷 France discovers a brand new way to pass a budget\n\nPrime Minister Sébastien Lecornu is preparing to pass the 2027 budget bills without holding a vote in the National Assembly. Under Article 49.3, deputies must either accept the fiscal plan or bring down the entire government via a motion of censure. It is the constitutional equivalent of daring parliament to pull the pin.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Reuters, Il Politico Web, OneBullEx, TradingView.\n\n#France #FrenchPolitics #Article493 #Lecornu #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇫🇷 France discovers a brand new way to pass a budget\n\nPrime Minister Sébastien Lecornu is preparing to pass the 2027 budget bills without holding a vote in the National Assembly. Under Article 49.3, deputies must either accept the fiscal plan or bring down the entire government via a motion of censure. It is the constitutional equivalent of daring parliament to pull the pin.\n\n🎧 Full episode: https://open.spotify.com/episode/1wDnOqEdSyJ6JKVfcerlHp\n\nAI-generated newscast about real news. Sources: Reuters, Il Politico Web, OneBullEx, TradingView.",
+        "tiktok": "France prepares to pass its national budget by simply not voting on it. Full episode: link in bio. AI-generated newscast about real news. Sources: Reuters, Il Politico Web, OneBullEx, TradingView. #France #FrenchPolitics #Article493 #Lecornu #EuroOnTheRocks",
+        "youtube_title": "France Prepares to Pass Its Budget Without a Vote #Shorts",
+        "youtube_description": "Prime Minister Sébastien Lecornu has cleared procedural hurdles to bypass parliament and force through the 2027 budget without a vote.\n\nFull episode: https://open.spotify.com/episode/1wDnOqEdSyJ6JKVfcerlHp\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Reuters, Il Politico Web, OneBullEx, TradingView.\n\n#Shorts #France #FrenchPolitics #Article493 #Lecornu"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-05T12:00:00+00:00"
+    },
+    {
+      "id": "carousel",
+      "kind": "carousel",
+      "story": null,
+      "time": "10:45",
+      "assets": [
+        "carousel_00_cover.png",
+        "carousel_01_france.png",
+        "carousel_02_eu.png",
+        "carousel_03_france.png",
+        "carousel_04_markets.png",
+        "carousel_99_cta.png"
+      ],
+      "caption": {
+        "instagram": "Budgets without votes, tankers without flags, and a currency under pressure. ⬅️ Swipe for today in Europe.\n\n1. 🇫🇷 France discovers a brand new way to pass a budget\n2. 🇪🇺 Forty nations meet in Paris to chase Russia's shadow tankers\n3. 🇫🇷 Lyon transit strike hits midwinter festival\n4. 📈 The euro slides toward multi-month lows as political strain mounts\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: BBC, BigGo Finance, Euronews.com, GOV.UK, Il Politico Web, OneBullEx, Reuters, SafeAbroad, TradeWinds News, TradingView, deeparrival.com.\n\n#France #FrenchPolitics #Russia #ShadowFleet #Lyon #FeteDesLumieres #Euro #ECB #EuroOnTheRocks #Europe",
+        "facebook": "The Button Nobody Votes For: France prepares to bypass parliament, while Russia's fleet faces scrutiny.\n\n🇫🇷 Prime Minister Sébastien Lecornu has cleared procedural hurdles to bypass parliament and force through the 2027 budget without a vote.\n🇪🇺 France and Britain co-chaired talks to coordinate boarding actions and inspections targeting illicit Russian maritime oil shipments.\n🇫🇷 Public transport workers in Lyon have walked out over pay, disrupting transit during the city's annual Festival of Lights.\n📈 The European Central Bank set the euro reference rate at 1.08 dollars as political and budget uncertainty weighs across Europe.\n\n🎧 Listen: https://open.spotify.com/episode/1wDnOqEdSyJ6JKVfcerlHp\n\nAI-generated newscast about real news. Sources: BBC, BigGo Finance, Euronews.com, GOV.UK, Il Politico Web, OneBullEx, Reuters, SafeAbroad, TradeWinds News, TradingView, deeparrival.com."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-05T13:45:00+00:00"
+    },
+    {
+      "id": "reel_2",
+      "kind": "reel",
+      "story": 2,
+      "time": "12:00",
+      "assets": [
+        "story2_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇪🇺 Forty nations meet in Paris to chase Russia's shadow tankers\n\nForty countries gathered in Paris to coordinate tougher maritime enforcement against the ageing tankers financing the Kremlin's war effort. Ukraine warned delegates that Moscow earned $162 billion from oil in just ten months. The diplomats agreed on a firm direction, leaving the minor detail of binding decisions for later.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: GOV.UK, BBC, Euronews.com, TradeWinds News.\n\n#Russia #ShadowFleet #Sanctions #UkraineWar #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇪🇺 Forty nations meet in Paris to chase Russia's shadow tankers\n\nForty countries gathered in Paris to coordinate tougher maritime enforcement against the ageing tankers financing the Kremlin's war effort. Ukraine warned delegates that Moscow earned $162 billion from oil in just ten months. The diplomats agreed on a firm direction, leaving the minor detail of binding decisions for later.\n\n🎧 Full episode: https://open.spotify.com/episode/1wDnOqEdSyJ6JKVfcerlHp\n\nAI-generated newscast about real news. Sources: GOV.UK, BBC, Euronews.com, TradeWinds News.",
+        "tiktok": "Forty countries pledge to target Russia's shadow fleet of oil tankers. Full episode: link in bio. AI-generated newscast about real news. Sources: GOV.UK, BBC, Euronews.com, TradeWinds News. #Russia #ShadowFleet #Sanctions #UkraineWar #EuroOnTheRocks",
+        "youtube_title": "Forty Nations Move to Crack Down on Russia's Shadow Fleet #Shorts",
+        "youtube_description": "France and Britain co-chaired talks to coordinate boarding actions and inspections targeting illicit Russian maritime oil shipments.\n\nFull episode: https://open.spotify.com/episode/1wDnOqEdSyJ6JKVfcerlHp\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: GOV.UK, BBC, Euronews.com, TradeWinds News.\n\n#Shorts #Russia #ShadowFleet #Sanctions #UkraineWar"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-05T15:00:00+00:00"
+    },
+    {
+      "id": "headline_1",
+      "kind": "video",
+      "story": 1,
+      "time": "14:15",
+      "assets": [
+        "story1_headline_video.mp4"
+      ],
+      "caption": {
+        "instagram": "🇫🇷 France prepares to pass its national budget by simply not voting on it.\n\nPrime Minister Sébastien Lecornu has cleared procedural hurdles to bypass parliament and force through the 2027 budget without a vote.\n\n🎧 Full episode on Spotify, link in bio.\n\nHeadline: Il Politico Web. AI-generated newscast about real news. Sources: Reuters, Il Politico Web, OneBullEx, TradingView.\n\n#France #FrenchPolitics #Article493 #Lecornu #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇫🇷 France prepares to pass its national budget by simply not voting on it.\n\n“France budget crisis: Lecornu readies 49.3, Le Pen’s party holds the key” (Il Politico Web): https://news.google.com/rss/articles/CBMijgFBVV95cUxQUjA2RzcwMjZlMFlaVU1NZ29mMHhMOFpfSFl0LThNRHZkUWxNWkFFUTRlMFFHRkNsOWRNU3ZGOHVHSDlwemhHZ000TUNmaldIcVNHeXk4V0ZpS1NXaVNDbHNTNE8ta1kwNzhMVzhwNTExOEVNblVzRHVwWC02XzdmTGhkM09LdE4tQUdfRFN3?oc=5\n\nPrime Minister Sébastien Lecornu has cleared procedural hurdles to bypass parliament and force through the 2027 budget without a vote.\n\n🎧 https://open.spotify.com/episode/1wDnOqEdSyJ6JKVfcerlHp\n\nAI-generated newscast about real news. Sources: Reuters, Il Politico Web, OneBullEx, TradingView.",
+        "tiktok": "France prepares to pass its national budget by simply not voting on it. Headline: Il Politico Web. Full episode: link in bio. AI-generated newscast about real news. Sources: Reuters, Il Politico Web, OneBullEx, TradingView. #France #FrenchPolitics #Article493 #Lecornu #EuroOnTheRocks",
+        "youtube_title": "France prepares to pass its national budget by simply not voting on it. #Shorts",
+        "youtube_description": "Prime Minister Sébastien Lecornu has cleared procedural hurdles to bypass parliament and force through the 2027 budget without a vote.\n\nHeadline shown: “France budget crisis: Lecornu readies 49.3, Le Pen’s party holds the key” (Il Politico Web) https://news.google.com/rss/articles/CBMijgFBVV95cUxQUjA2RzcwMjZlMFlaVU1NZ29mMHhMOFpfSFl0LThNRHZkUWxNWkFFUTRlMFFHRkNsOWRNU3ZGOHVHSDlwemhHZ000TUNmaldIcVNHeXk4V0ZpS1NXaVNDbHNTNE8ta1kwNzhMVzhwNTExOEVNblVzRHVwWC02XzdmTGhkM09LdE4tQUdfRFN3?oc=5\n\nFull episode: https://open.spotify.com/episode/1wDnOqEdSyJ6JKVfcerlHp\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Reuters, Il Politico Web, OneBullEx, TradingView.\n\n#Shorts #France #FrenchPolitics #Article493 #Lecornu"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-05T17:15:00+00:00"
+    },
+    {
+      "id": "reel_3",
+      "kind": "reel",
+      "story": 3,
+      "time": "17:30",
+      "assets": [
+        "story3_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇫🇷 Lyon transit strike hits midwinter festival\n\nPublic transport employees in Lyon have launched a walkout over pay and conditions lasting through Tuesday, December 8. The strike directly coincides with the crowds visiting the city's signature Festival of Lights. The light displays remain intact, though spectators will be admiring them entirely on foot.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: SafeAbroad, deeparrival.com.\n\n#Lyon #FeteDesLumieres #TransportStrike #FranceStrike #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇫🇷 Lyon transit strike hits midwinter festival\n\nPublic transport employees in Lyon have launched a walkout over pay and conditions lasting through Tuesday, December 8. The strike directly coincides with the crowds visiting the city's signature Festival of Lights. The light displays remain intact, though spectators will be admiring them entirely on foot.\n\n🎧 Full episode: https://open.spotify.com/episode/1wDnOqEdSyJ6JKVfcerlHp\n\nAI-generated newscast about real news. Sources: SafeAbroad, deeparrival.com.",
+        "tiktok": "Lyon transit strikes right as the Festival of Lights gets underway. Full episode: link in bio. AI-generated newscast about real news. Sources: SafeAbroad, deeparrival.com. #Lyon #FeteDesLumieres #TransportStrike #FranceStrike #EuroOnTheRocks",
+        "youtube_title": "Lyon Transit Workers Strike During the Festival of Lights #Shorts",
+        "youtube_description": "Public transport workers in Lyon have walked out over pay, disrupting transit during the city's annual Festival of Lights.\n\nFull episode: https://open.spotify.com/episode/1wDnOqEdSyJ6JKVfcerlHp\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: SafeAbroad, deeparrival.com.\n\n#Shorts #Lyon #FeteDesLumieres #TransportStrike #FranceStrike"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-05T20:30:00+00:00"
+    }
+  ],
+  "files": {
+    "carousel_00_cover": "carousel_00_cover.png",
+    "carousel_01": "carousel_01_france.png",
+    "card_1": "story1_card_vertical.png",
+    "quote_1": "story1_quote_square.png",
+    "headline_1": "story1_headline_square.png",
+    "carousel_02": "carousel_02_eu.png",
+    "card_2": "story2_card_vertical.png",
+    "quote_2": "story2_quote_square.png",
+    "headline_2": "story2_headline_square.png",
+    "carousel_03": "carousel_03_france.png",
+    "card_3": "story3_card_vertical.png",
+    "quote_3": "story3_quote_square.png",
+    "headline_3": "story3_headline_square.png",
+    "carousel_04": "carousel_04_markets.png",
+    "card_4": "story4_card_vertical.png",
+    "quote_4": "story4_quote_square.png",
+    "carousel_99_cta": "carousel_99_cta.png",
+    "reel_1": "story1_audiogram.mp4",
+    "reel_2": "story2_audiogram.mp4",
+    "reel_3": "story3_audiogram.mp4",
+    "headline_video_1": "story1_headline_video.mp4"
+  },
+  "hosted": true,
+  "drive_folder": "https://drive.google.com/drive/folders/1jOM3Kk8iLF_rX7URqWJWrV3rdB0uQaUo"
+}
