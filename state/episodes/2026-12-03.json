@@ -393,9 +393,12 @@
           "link": "https://www.facebook.com/1171205488943011"
         },
         "youtube": {
-          "status": "pending",
-          "attempts": 0,
-          "reason": "credentials not set yet"
+          "status": "done",
+          "attempts": 1,
+          "reason": "credentials not set yet",
+          "id": "62eHChZ4Hlw",
+          "at": "2026-12-05T16:50:53.853041+00:00",
+          "link": "https://youtube.com/shorts/62eHChZ4Hlw"
         },
         "tiktok": {
           "status": "disabled"
