@@ -13,10 +13,10 @@ Choose: "I want to have my API client audited (to make uploads public)".
 | Website | https://simonmiller71.github.io/euro-on-the-rocks-autopilot/ |
 | Privacy policy URL | https://simonmiller71.github.io/euro-on-the-rocks-autopilot/privacy.html |
 | Terms of service URL | https://simonmiller71.github.io/euro-on-the-rocks-autopilot/terms.html |
-| Google Cloud project number | (Cloud console › project dashboard › Project number) |
+| Google Cloud project number | 475883374097 |
 | API client type | Internal tool, server-side scheduled job (no end-user UI) |
 | Number of users | 1 (the channel owner) |
-| Channels it uploads to | Only the Euro on the Rocks channel (paste channel URL) |
+| Channels it uploads to | Only the Euro on the Rocks channel: https://www.youtube.com/@euro_on_the_rocks (channel ID UCOm_ghtzOtrRofaavF9eL7Q) |
 | API services used | YouTube Data API v3: `videos.insert` only |
 | Daily quota needed | Default is enough (4 uploads a day) |
 
