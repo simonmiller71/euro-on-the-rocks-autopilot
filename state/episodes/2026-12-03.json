@@ -314,9 +314,9 @@
           "link": "https://www.facebook.com/1143742825201104"
         },
         "youtube": {
-          "status": "pending",
+          "status": "skipped",
           "attempts": 0,
-          "reason": "credentials not set yet"
+          "reason": "too late"
         },
         "tiktok": {
           "status": "disabled"
