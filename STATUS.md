@@ -11,7 +11,7 @@ Pack: https://drive.google.com/drive/folders/1jOM3Kk8iLF_rX7URqWJWrV3rdB0uQaUo
 | 2026-12-05T12:00 | reel_1 | done ([view](https://www.instagram.com/reel/DgkPYRpSYsP/)) | done ([view](https://www.facebook.com/1681015133820314)) | done ([view](https://youtube.com/shorts/N9-pTZzUcVc)) | disabled |
 | 2026-12-05T13:45 | carousel | done ([view](https://www.instagram.com/p/Dgkax3Nmh30/)) | done ([view](https://www.facebook.com/1537853982738883_122108168031562549)) | - | - |
 | 2026-12-05T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/Dgkj6Ytzq-Y/)) | done ([view](https://www.facebook.com/2770132550070827)) | done ([view](https://youtube.com/shorts/iFGWXYU4Jic)) | disabled |
-| 2026-12-05T17:15 | headline_1 | pending | pending | pending | disabled |
+| 2026-12-05T17:15 | headline_1 | done ([view](https://www.instagram.com/reel/DgkzFp5Ja-s/)) | done ([view](https://www.facebook.com/1877196903296407)) | done ([view](https://youtube.com/shorts/6lWoGznXUjs)) | disabled |
 | 2026-12-05T20:30 | reel_3 | pending | pending | pending | disabled |
 
 ## 2026-12-04 · Sixteen Ports, No Tugs
