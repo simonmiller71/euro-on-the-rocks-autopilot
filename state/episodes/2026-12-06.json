@@ -1,0 +1,479 @@
+{
+  "day": "2026-12-06",
+  "title": "Name a Date, Moscow",
+  "spotify_url": "https://open.spotify.com/episode/6GH2VavRu4lxxcYEFV6Y8D",
+  "plan_source": "gemini",
+  "factcheck_status": "ok",
+  "factcheck_problems": [
+    {
+      "claim": "Russian missile and drone strikes in Zaporizhzhia killed four people and injured six others during the night of December 4-5, 2026.",
+      "quote": "In Zaporizhzhia, four people were killed, and two drones struck the central square beside the city Christmas tree, injuring six people",
+      "verdict": "wrong",
+      "correction": "Reports state that five people, not six, were injured in the drone strike near the Zaporizhzhia Christmas tree, with no report of four deaths.",
+      "story": "Ukraine strikes",
+      "outlets": [
+        "Новини про права людини"
+      ],
+      "evidence": [
+        {
+          "title": "Five injured, including 2 children, in Russian drone strike near Zaporizhzhia Christmas tree",
+          "outlet": "Новини про права людини",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM19jRDZnaTFobzF3aGVLM0JFNW5rNWJlQmlQOENWNnJ4cUp4QjIzNGdNVzVKWWlNUi1BdWYxbXFIRlNWQjV4ckNpblphRlRaZFF5ZXVmaFlhbDQ4VHk4YzJlSUs1a016T0dLMUtsT0ZoRElNLVVmTHhrMll3OGJyLVRpbXlEOFFrMVdxWjBuMmwzUDB5RnFfeDF3U0xpRDVUNnJGNXdyNFBBQnlYYTdnR3pGdlZnbWk2MDc2WDl3?oc=5",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "claim": "Pedro Sanchez resigned as leader of the Spanish Socialist Party, and a caretaker committee took over on Saturday, December 5, 2026.",
+      "quote": "On Saturday, December the fifth, a caretaker committee took over the Socialist Party after Pedro Sanchez resigned as its leader",
+      "verdict": "wrong",
+      "correction": "Pedro Sánchez resigned as Socialist Party leader on November 30, 2026, following the November 29 election defeat, not on Saturday, December 5.",
+      "story": "Spain politics",
+      "outlets": [
+        "Majorca Daily Bulletin",
+        "EL PAÍS English",
+        "Atalayar",
+        "Reuters",
+        "POLITICO.eu"
+      ],
+      "evidence": [
+        {
+          "title": "Spain's Pedro Sanchez resigns as Socialist Party leader after PP victory",
+          "outlet": "Majorca Daily Bulletin",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTnFJM09uUmJkQVpWYjdDc0hUQVJvcm1XYWlwdWFSWDVtRzBKVUlzRWRIbW1BMzFIOFBlU0VHYzJSV0tqVjluZWlTTGcyUU0tVWFWQVpHTk8tRW1TWE5uWTM4Y3NjWHp6bS1mQnozZ1dVYTdpRnUyWlkta3BfeUhBLUJJUlp5Q2ZIMEpPN1AyekE0dERKVmF0d0lnWFBZZHJTZ18wZ0xNeVVodXZlUWRPZy03dVVuMkpsZVNPZTNMeGRKVU5Nb1BjNENyQzluNmJl0gHQAUFVX3lxTFBaWGhqVGRnb0NvUjI1dE9WZnlwNEFiQ2J1UlNNaVktb2NqaHJMcmQ4TlFnZ3VRWE03YlZma01admEyUkFiaXJISEUyTXNodWYtalpweHd5MkFLRVJtSXNKeWU2Ml9EN3lhRmRfUzktLUZqSWJTSEhrNVRXWXQ1ZUpEcWI0ZVVOU0lNREQ3dlV3eTRCckgwaGcyQXBsOGVQMVFlR0ZUdE5Qa28xQkdzN0dTOTZUcXhFNTNJbjNmeXNfeWFLNFVVTjlvNFI5TExWSEg?oc=5",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "Spain’s Pedro Sánchez resigns as PSOE leader after election defeat",
+          "outlet": "EL PAÍS English",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeWlBbXRYNGpuVnQ1QnNNel9xdHJlN0FlSTROVU9GY012eEgycGd2eXRnODBGMUthX2ZMWV81Vk9kQmRYMFVDOVF5MXcteFJLM2hUOEhOQVBjTzFBZXJzQ1ZJMDEwbFFtTnVia1FrMHBtZUF4ME81ZEpZMmNYdVFHV3dteFRwNkZQa1l2bWRiVHFPQW5tclBLQVZ5a1ZSSzU5eGtTdTRvaVZaT3pHMDRJM0VKQWTSAcgBQVVfeXFMTnU5QjNaMG1pTi1BV2pUdzZkNXI4Q3A3RjBld2QtdDRHY0hZLUlXS0xTQlZtc0NVcEFHcW8yTkY2czJjTTNBYXVvQVFFU1RnQjFLQkJXTXVrZTRxV2dDVWk1YkpMYzFQbzhwYlFjRGs3cnNScXJ4UmszYlEzcHU4WFd1VzVxREFDSkQ2eEdYbElXXzltRGhTeXlOSlRPbElIcy03OEFGa0Y1aUFPNUF0QlJPWWQwTkhRZ2RNdWJ1eWFKLTdGaHh3VXk?oc=5",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "Pedro Sánchez resigns as general secretary of the PSOE following the defeat on 29 November, and an interim committee will lead the party",
+          "outlet": "Atalayar",
+          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPU1MxOWdYVkwxdDNaN0UxaVNiTWtZcHZEZGJ6Q1VoczJfWDBhSkliX1VWc1lnWUNWcHVQNXh4RkVPMDR0WXBOQUlXekVUNzh4Y29ObWdoZlZXeGhDVEZPYVVueWQ4OUNTWEYxUXNqdWVXUDF5SDIzX2pycnljaTk0djg2cHlMa1RYNVY2c0g0NHhLMlphQzZ0LS1oU1lVUjk2MmJsZEpsY0tIOVB3OW9aN255ZEFldmNLMi1TRmRNMkE2aDZpQkFnaGlMMFo1N0hTXzZ6WVFodTA4TTlxU2h3TUllaU9LOVpqTTExa005bUZvWlRkYmpiYlRRUHBCQ09VV1RVMTl3NC1xSXV3d3g0aFNrMllaQ280aXpObjhaZTE?oc=5",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "Spain's Sanchez quits as Socialist Party leader after election loss",
+          "outlet": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRUR5UG82TVFNeDBBejQ5b19FMnFVWFhkcF9jbnpjTC1teGxVMk9wX01LdUU2TVpjTkkzTGtuVHZfc19LcTRPZHRyTEo1cjNWQ0RHOVozYWM4LTUzNmk1Z3ZUanlJOU5reHNsa1dRYWJwWHB1MXc3X2RMQWZHV2oyT2xHbkRzWWx1NUhSaFBCUi1hc1Q3Y2tYMzB2SzVKbGlZMlJidjEzQmFXbnFHSWp4U2hkNDREaHVyVkdMSW9uSS1jZw?oc=5",
+          "date": "2026-11-30"
+        }
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "country": "France",
+      "flag": "🇫🇷",
+      "kicker": "FRANCE",
+      "headline": "Lyon turns its Festival of Lights into a walking tour",
+      "dek": "Lyon's Festival of Lights began amid public transport strikes that crippled the metro and bus networks.",
+      "stats": [
+        {
+          "value": "2M",
+          "label": "visitors expected"
+        }
+      ],
+      "quote_sentences": [
+        8,
+        8
+      ],
+      "clip_sentences": [
+        1,
+        3
+      ],
+      "outlets": [
+        "deeparrival.com",
+        "SafeAbroad",
+        "Rus Tourism News"
+      ],
+      "hashtags": [
+        "#Lyon",
+        "#FestivalOfLights",
+        "#FranceStrikes"
+      ],
+      "blurb": "Lyon has officially switched on its stunning Festival of Lights, drawing millions of visitors to the city. Unfortunately, they'll have to walk there, because the transport system decided to take the weekend off too.",
+      "tiktok_line": "Lyon turned its famous light festival into an endurance walking tour.",
+      "youtube_title": "Lyon's Festival of Lights starts with a transport strike",
+      "id": 1,
+      "quote": "The lights are on, the trains are off, and Lyon has managed to turn its own party into a walking tour.",
+      "clip_text": "It is Sunday, December the sixth, and Lyon has switched on its Festival of Lights, which is the most beautiful week of the year in one of the most beautiful cities in France, and the city has celebrated the occasion by making it almost impossible to get there. The lights went on on Saturday evening, and the transport system went off with them. Metro line B did not run at all on Saturday.",
+      "press": {
+        "title": "Public transport workers will strike in Lyon, France, between December 5-8; expect disruption during Festival of Lights travel.",
+        "outlet": "SafeAbroad",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQUZnSTNWUkphOHRoVXlqS0NDdTBKbnFaZVo5a3NNMWhydWp0MUpOa3Z1UVIwMl9aZ2M1bjJsLVF2R2VQMGhrQXVyWEhpNVBva2FyVVdjRkVTVDZRaWt4UTN5dHFPTFBHYWJoZHNTZEtUU0xDWDNWTHBjczJOcGNmLWRqOGMybkRIMEtFZk1qNk56UlZHZVVaZG9PMVNwYmpoUGJwZGJfVDd6ZlRwVUxNRG1zazFid2VVRGN0bXIxb2Z6YVZySTVlVTVIT0tacDhsenJ2YVdUQk9lakQ4RVNwekdNX0JlVmN1bERYN2dBSQ?oc=5",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "country": "Ukraine",
+      "flag": "🇺🇦",
+      "kicker": "UKRAINE",
+      "headline": "Peace talks proposed while missiles keep coming",
+      "dek": "Western allies called on Moscow to agree a date for peace talks as overnight strikes hit Ukraine.",
+      "stats": [],
+      "quote_sentences": [
+        24,
+        24
+      ],
+      "clip_sentences": [
+        10,
+        11
+      ],
+      "outlets": [
+        "GOV.UK",
+        "Українська правда"
+      ],
+      "hashtags": [
+        "#Ukraine",
+        "#Russia",
+        "#PeaceTalks"
+      ],
+      "blurb": "Western allies have issued a joint call for peace negotiations with Russia, asking Moscow to name a date. Moscow replied in its usual style by launching another wave of overnight missile and drone strikes.",
+      "tiktok_line": "The West asked for a date. Moscow replied with missiles.",
+      "youtube_title": "Western allies call for peace talks while strikes hit Ukraine",
+      "id": 2,
+      "quote": "The chequebook opens, the statements are published, the date for talks is requested, and the missiles keep coming.",
+      "clip_text": "The real story of the weekend is further east, where the war in Ukraine produced a statement, a date that nobody has named, and a night of missiles. On Friday, December the fourth, America, the European Union, NATO, Ukraine, and five European countries, Britain, France, Germany, Italy, and Poland, issued a joint statement after a virtual meeting with the American envoys Steve Witkoff and Jared Kushner.",
+      "press": {
+        "title": "US, Ukraine, EU and NATO declare readiness for peace talks with Russia",
+        "outlet": "Українська правда",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ncE1kTGdsWlBTd1hpYW1hWXdIaHR2Y2VqR2NydVFaZ1ByT01aZi1FVWJvRE5OcWRmSEdoY0REZjR0YlAtMC16dWp5aGowS2tjQ0YyekhDNUg1YXpaRkRVOGFzNjnSAXBBVV95cUxNQlJzX1M5VzFDeW1ISHhmUEx4NVFWVHdSaTZZQ3RzY2JBTVJXcUJ3MldQZ2pVVlFQVnhwRTBiTnQzWFRYT1lUQnB6NG9NZThBY0c1NWpUblc4SWY0NDlQaHZTSU9QM2k0SE9IVUF1a0tQ?oc=5",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "country": "Spain",
+      "flag": "🇪🇸",
+      "kicker": "SPAIN",
+      "headline": "PP and Vox begin formal talks on a new government",
+      "dek": "The Popular Party and Vox have started formal negotiations following the socialist leadership change.",
+      "stats": [
+        {
+          "value": "186",
+          "label": "combined seats"
+        }
+      ],
+      "quote_sentences": [
+        36,
+        36
+      ],
+      "clip_sentences": [
+        36,
+        38
+      ],
+      "outlets": [
+        "Majorca Daily Bulletin",
+        "EL PAÍS English",
+        "Atalayar",
+        "Reuters"
+      ],
+      "hashtags": [
+        "#Spain",
+        "#SpanishPolitics",
+        "#Vox"
+      ],
+      "blurb": "Spain's political landscape continues to shift as the Popular Party and Vox open formal talks to form a government. Together, they hold a comfortable majority in Congress.",
+      "tiktok_line": "Spain is quietly heading toward a government backed by the right.",
+      "youtube_title": "Spain's Popular Party and Vox start formal government talks",
+      "id": 3,
+      "quote": "The Popular Party and Vox have now begun formal talks on forming a government, with a small negotiating team working in strict secrecy, programme first and cabinet posts later.",
+      "clip_text": "The Popular Party and Vox have now begun formal talks on forming a government, with a small negotiating team working in strict secrecy, programme first and cabinet posts later. The arithmetic is comfortable. The Popular Party and its Navarre partner hold one hundred thirty four seats, Vox holds fifty two, and between them they hold one hundred eighty six of the three hundred fifty seats in Congress, ten clear of a majority.",
+      "press": {
+        "title": "Spain's Sanchez quits as Socialist Party leader after election loss",
+        "outlet": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRUR5UG82TVFNeDBBejQ5b19FMnFVWFhkcF9jbnpjTC1teGxVMk9wX01LdUU2TVpjTkkzTGtuVHZfc19LcTRPZHRyTEo1cjNWQ0RHOVozYWM4LTUzNmk1Z3ZUanlJOU5reHNsa1dRYWJwWHB1MXc3X2RMQWZHV2oyT2xHbkRzWWx1NUhSaFBCUi1hc1Q3Y2tYMzB2SzVKbGlZMlJidjEzQmFXbnFHSWp4U2hkNDREaHVyVkdMSW9uSS1jZw?oc=5",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "country": "Markets",
+      "flag": "📈",
+      "kicker": "MARKETS",
+      "headline": "Eurozone inflation slows down as ECB weighs rate rise",
+      "dek": "Euro area inflation slowed to 3.7 percent in November as the central bank prepares for its next meeting.",
+      "stats": [
+        {
+          "value": "3.7%",
+          "label": "November inflation"
+        }
+      ],
+      "quote_sentences": [
+        59,
+        59
+      ],
+      "clip_sentences": [
+        52,
+        54
+      ],
+      "outlets": [
+        "China Daily Global Edition",
+        "Euronews.com",
+        "CEO Magazyn"
+      ],
+      "hashtags": [
+        "#ECB",
+        "#Eurozone",
+        "#Inflation"
+      ],
+      "blurb": "Eurozone inflation eased slightly to 3.7 percent in November, but energy prices remain stubbornly high. Frankfurt is now preparing to raise interest rates while economic pressures mount.",
+      "tiktok_line": "Frankfurt calls raising rates into a recession pure prudence.",
+      "youtube_title": "Eurozone inflation slows as ECB prepares for rate hike",
+      "id": 4,
+      "quote": "Frankfurt, in other words, is raising rates into a recession in France, a strike wave across the continent, and a war on its eastern border, and calling it prudence.",
+      "clip_text": "A word on the markets, because the euro is telling the same story in numbers. The single currency sits near one dollar and eight cents, close to its lowest since April of last year, and down more than three percent in a month. Inflation in the euro area slowed to three point seven percent in November, down from four percent, with energy prices still eighteen point one percent higher than a year earlier.",
+      "press": {
+        "title": "Eurozone inflation cools to 3.7 percent",
+        "outlet": "China Daily Global Edition",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaElLU3g2TVUyM29adDRMZUVWT091b0JUbF9xd25tSE5ZX0l3eG1PQlp1OS1IQXlmZTJXM01XZXU3VlJUSWpnQURqTVJaNUFxdm14S1J1bENmZ1c5a1JrT0Z5Nmd4TkNXcGdCVFVGdEFNcktWYUVjT0lBXzE2VnFJNVl3?oc=5",
+        "date": "2026-12-02"
+      }
+    }
+  ],
+  "clips": {
+    "1": {
+      "file": "story1_audiogram.mp4",
+      "start": 3.62,
+      "end": 33.26,
+      "seconds": 29.6,
+      "aligned": false
+    },
+    "2": {
+      "file": "story2_audiogram.mp4",
+      "start": 85.62,
+      "end": 112.45,
+      "seconds": 26.8,
+      "aligned": false
+    },
+    "3": {
+      "file": "story3_audiogram.mp4",
+      "start": 302.28,
+      "end": 331.53,
+      "seconds": 29.2,
+      "aligned": false
+    },
+    "headline_4": {
+      "file": "story4_headline_video.mp4",
+      "start": 515.73,
+      "end": 527.69,
+      "seconds": 12.0,
+      "aligned": false
+    }
+  },
+  "posts": [
+    {
+      "id": "reel_1",
+      "kind": "reel",
+      "story": 1,
+      "time": "09:00",
+      "assets": [
+        "story1_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇫🇷 Lyon turns its Festival of Lights into a walking tour\n\nLyon has officially switched on its stunning Festival of Lights, drawing millions of visitors to the city. Unfortunately, they'll have to walk there, because the transport system decided to take the weekend off too.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: deeparrival.com, SafeAbroad, Rus Tourism News.\n\n#Lyon #FestivalOfLights #FranceStrikes #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇫🇷 Lyon turns its Festival of Lights into a walking tour\n\nLyon has officially switched on its stunning Festival of Lights, drawing millions of visitors to the city. Unfortunately, they'll have to walk there, because the transport system decided to take the weekend off too.\n\n🎧 Full episode: https://open.spotify.com/episode/6GH2VavRu4lxxcYEFV6Y8D\n\nAI-generated newscast about real news. Sources: deeparrival.com, SafeAbroad, Rus Tourism News.",
+        "tiktok": "Lyon turned its famous light festival into an endurance walking tour. Full episode: link in bio. AI-generated newscast about real news. Sources: deeparrival.com, SafeAbroad, Rus Tourism News. #Lyon #FestivalOfLights #FranceStrikes #EuroOnTheRocks #Europe",
+        "youtube_title": "Lyon's Festival of Lights starts with a transport strike #Shorts",
+        "youtube_description": "Lyon's Festival of Lights began amid public transport strikes that crippled the metro and bus networks.\n\nFull episode: https://open.spotify.com/episode/6GH2VavRu4lxxcYEFV6Y8D\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: deeparrival.com, SafeAbroad, Rus Tourism News.\n\n#Shorts #Lyon #FestivalOfLights #FranceStrikes #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-06T12:00:00+00:00"
+    },
+    {
+      "id": "carousel",
+      "kind": "carousel",
+      "story": null,
+      "time": "10:45",
+      "assets": [
+        "carousel_00_cover.png",
+        "carousel_01_france.png",
+        "carousel_02_ukraine.png",
+        "carousel_03_spain.png",
+        "carousel_04_markets.png",
+        "carousel_99_cta.png"
+      ],
+      "caption": {
+        "instagram": "Swipe through the top European stories of the day in under a minute. ⬅️ Swipe for today in Europe.\n\n1. 🇫🇷 Lyon turns its Festival of Lights into a walking tour\n2. 🇺🇦 Peace talks proposed while missiles keep coming\n3. 🇪🇸 PP and Vox begin formal talks on a new government\n4. 📈 Eurozone inflation slows down as ECB weighs rate rise\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Atalayar, CEO Magazyn, China Daily Global Edition, EL PAÍS English, Euronews.com, GOV.UK, Majorca Daily Bulletin, Reuters, Rus Tourism News, SafeAbroad, deeparrival.com, Українська правда.\n\n#Lyon #FestivalOfLights #Ukraine #Russia #Spain #SpanishPolitics #ECB #Eurozone #EuroOnTheRocks #Europe",
+        "facebook": "Name a Date, Moscow: Lyon strikes, Madrid deals, Moscow ghosts.\n\n🇫🇷 Lyon's Festival of Lights began amid public transport strikes that crippled the metro and bus networks.\n🇺🇦 Western allies called on Moscow to agree a date for peace talks as overnight strikes hit Ukraine.\n🇪🇸 The Popular Party and Vox have started formal negotiations following the socialist leadership change.\n📈 Euro area inflation slowed to 3.7 percent in November as the central bank prepares for its next meeting.\n\n🎧 Listen: https://open.spotify.com/episode/6GH2VavRu4lxxcYEFV6Y8D\n\nAI-generated newscast about real news. Sources: Atalayar, CEO Magazyn, China Daily Global Edition, EL PAÍS English, Euronews.com, GOV.UK, Majorca Daily Bulletin, Reuters, Rus Tourism News, SafeAbroad, deeparrival.com, Українська правда."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-06T13:45:00+00:00"
+    },
+    {
+      "id": "reel_2",
+      "kind": "reel",
+      "story": 2,
+      "time": "12:00",
+      "assets": [
+        "story2_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇺🇦 Peace talks proposed while missiles keep coming\n\nWestern allies have issued a joint call for peace negotiations with Russia, asking Moscow to name a date. Moscow replied in its usual style by launching another wave of overnight missile and drone strikes.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: GOV.UK, Українська правда.\n\n#Ukraine #Russia #PeaceTalks #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇺🇦 Peace talks proposed while missiles keep coming\n\nWestern allies have issued a joint call for peace negotiations with Russia, asking Moscow to name a date. Moscow replied in its usual style by launching another wave of overnight missile and drone strikes.\n\n🎧 Full episode: https://open.spotify.com/episode/6GH2VavRu4lxxcYEFV6Y8D\n\nAI-generated newscast about real news. Sources: GOV.UK, Українська правда.",
+        "tiktok": "The West asked for a date. Moscow replied with missiles. Full episode: link in bio. AI-generated newscast about real news. Sources: GOV.UK, Українська правда. #Ukraine #Russia #PeaceTalks #EuroOnTheRocks #Europe",
+        "youtube_title": "Western allies call for peace talks while strikes hit Ukraine #Shorts",
+        "youtube_description": "Western allies called on Moscow to agree a date for peace talks as overnight strikes hit Ukraine.\n\nFull episode: https://open.spotify.com/episode/6GH2VavRu4lxxcYEFV6Y8D\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: GOV.UK, Українська правда.\n\n#Shorts #Ukraine #Russia #PeaceTalks #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-06T15:00:00+00:00"
+    },
+    {
+      "id": "headline_4",
+      "kind": "video",
+      "story": 4,
+      "time": "14:15",
+      "assets": [
+        "story4_headline_video.mp4"
+      ],
+      "caption": {
+        "instagram": "📈 Frankfurt calls raising rates into a recession pure prudence.\n\nEuro area inflation slowed to 3.7 percent in November as the central bank prepares for its next meeting.\n\n🎧 Full episode on Spotify, link in bio.\n\nHeadline: China Daily Global Edition. AI-generated newscast about real news. Sources: China Daily Global Edition, Euronews.com, CEO Magazyn.\n\n#ECB #Eurozone #Inflation #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "📈 Frankfurt calls raising rates into a recession pure prudence.\n\n“Eurozone inflation cools to 3.7 percent” (China Daily Global Edition): https://news.google.com/rss/articles/CBMiggFBVV95cUxQaElLU3g2TVUyM29adDRMZUVWT091b0JUbF9xd25tSE5ZX0l3eG1PQlp1OS1IQXlmZTJXM01XZXU3VlJUSWpnQURqTVJaNUFxdm14S1J1bENmZ1c5a1JrT0Z5Nmd4TkNXcGdCVFVGdEFNcktWYUVjT0lBXzE2VnFJNVl3?oc=5\n\nEuro area inflation slowed to 3.7 percent in November as the central bank prepares for its next meeting.\n\n🎧 https://open.spotify.com/episode/6GH2VavRu4lxxcYEFV6Y8D\n\nAI-generated newscast about real news. Sources: China Daily Global Edition, Euronews.com, CEO Magazyn.",
+        "tiktok": "Frankfurt calls raising rates into a recession pure prudence. Headline: China Daily Global Edition. Full episode: link in bio. AI-generated newscast about real news. Sources: China Daily Global Edition, Euronews.com, CEO Magazyn. #ECB #Eurozone #Inflation #EuroOnTheRocks #Europe",
+        "youtube_title": "Frankfurt calls raising rates into a recession pure prudence. #Shorts",
+        "youtube_description": "Euro area inflation slowed to 3.7 percent in November as the central bank prepares for its next meeting.\n\nHeadline shown: “Eurozone inflation cools to 3.7 percent” (China Daily Global Edition) https://news.google.com/rss/articles/CBMiggFBVV95cUxQaElLU3g2TVUyM29adDRMZUVWT091b0JUbF9xd25tSE5ZX0l3eG1PQlp1OS1IQXlmZTJXM01XZXU3VlJUSWpnQURqTVJaNUFxdm14S1J1bENmZ1c5a1JrT0Z5Nmd4TkNXcGdCVFVGdEFNcktWYUVjT0lBXzE2VnFJNVl3?oc=5\n\nFull episode: https://open.spotify.com/episode/6GH2VavRu4lxxcYEFV6Y8D\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: China Daily Global Edition, Euronews.com, CEO Magazyn.\n\n#Shorts #ECB #Eurozone #Inflation #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-06T17:15:00+00:00"
+    },
+    {
+      "id": "reel_3",
+      "kind": "reel",
+      "story": 3,
+      "time": "17:30",
+      "assets": [
+        "story3_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇪🇸 PP and Vox begin formal talks on a new government\n\nSpain's political landscape continues to shift as the Popular Party and Vox open formal talks to form a government. Together, they hold a comfortable majority in Congress.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Majorca Daily Bulletin, EL PAÍS English, Atalayar, Reuters.\n\n#Spain #SpanishPolitics #Vox #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇪🇸 PP and Vox begin formal talks on a new government\n\nSpain's political landscape continues to shift as the Popular Party and Vox open formal talks to form a government. Together, they hold a comfortable majority in Congress.\n\n🎧 Full episode: https://open.spotify.com/episode/6GH2VavRu4lxxcYEFV6Y8D\n\nAI-generated newscast about real news. Sources: Majorca Daily Bulletin, EL PAÍS English, Atalayar, Reuters.",
+        "tiktok": "Spain is quietly heading toward a government backed by the right. Full episode: link in bio. AI-generated newscast about real news. Sources: Majorca Daily Bulletin, EL PAÍS English, Atalayar, Reuters. #Spain #SpanishPolitics #Vox #EuroOnTheRocks #Europe",
+        "youtube_title": "Spain's Popular Party and Vox start formal government talks #Shorts",
+        "youtube_description": "The Popular Party and Vox have started formal negotiations following the socialist leadership change.\n\nFull episode: https://open.spotify.com/episode/6GH2VavRu4lxxcYEFV6Y8D\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Majorca Daily Bulletin, EL PAÍS English, Atalayar, Reuters.\n\n#Shorts #Spain #SpanishPolitics #Vox #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-06T20:30:00+00:00"
+    }
+  ],
+  "files": {
+    "carousel_00_cover": "carousel_00_cover.png",
+    "carousel_01": "carousel_01_france.png",
+    "card_1": "story1_card_vertical.png",
+    "quote_1": "story1_quote_square.png",
+    "headline_1": "story1_headline_square.png",
+    "carousel_02": "carousel_02_ukraine.png",
+    "card_2": "story2_card_vertical.png",
+    "quote_2": "story2_quote_square.png",
+    "headline_2": "story2_headline_square.png",
+    "carousel_03": "carousel_03_spain.png",
+    "card_3": "story3_card_vertical.png",
+    "quote_3": "story3_quote_square.png",
+    "headline_3": "story3_headline_square.png",
+    "carousel_04": "carousel_04_markets.png",
+    "card_4": "story4_card_vertical.png",
+    "quote_4": "story4_quote_square.png",
+    "headline_4": "story4_headline_square.png",
+    "carousel_99_cta": "carousel_99_cta.png",
+    "reel_1": "story1_audiogram.mp4",
+    "reel_2": "story2_audiogram.mp4",
+    "reel_3": "story3_audiogram.mp4",
+    "headline_video_4": "story4_headline_video.mp4"
+  },
+  "hosted": true,
+  "drive_folder": "https://drive.google.com/drive/folders/1gCQaqabhUmKNhnpeOV5BTabZxtlfceYV"
+}
