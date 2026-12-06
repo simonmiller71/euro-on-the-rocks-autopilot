@@ -12,7 +12,7 @@ Pack: https://drive.google.com/drive/folders/1gCQaqabhUmKNhnpeOV5BTabZxtlfceYV
 | 2026-12-06T13:45 | carousel | done ([view](https://www.instagram.com/p/DgnAfnBjAhj/)) | done ([view](https://www.facebook.com/1537853982738883_122109194643562549)) | - | - |
 | 2026-12-06T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/DgnJp65K0uX/)) | done ([view](https://www.facebook.com/1181805260979447)) | done ([view](https://youtube.com/shorts/XwY9p8x45bg)) | disabled |
 | 2026-12-06T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/DgnZprjuSlG/)) | done ([view](https://www.facebook.com/1844858853396223)) | done ([view](https://youtube.com/shorts/mga3DnLu5H4)) | disabled |
-| 2026-12-06T20:30 | reel_3 | pending | pending | pending | disabled |
+| 2026-12-06T20:30 | reel_3 | done ([view](https://www.instagram.com/reel/DgnuTGnBKn7/)) | done ([view](https://www.facebook.com/1647314427081756)) | done ([view](https://youtube.com/shorts/07C3Iq5Delg)) | disabled |
 
 ## 2026-12-05 · The Button Nobody Votes For
 
