@@ -1,17 +1,22 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Privacy Policy</title>
-<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;background:#0C1626;color:#F4EFE6}a{color:#E8A33D}</style></head>
-<body><h1>Privacy policy</h1><p>Last updated: 1 December 2026</p>
-<p>Euro on the Rocks Autopilot ("the app") is operated by the owner of the Euro on the Rocks podcast for the show's own social media accounts only.</p>
-<h2>What the app accesses</h2>
+<title>Privacy Policy</title><link rel="stylesheet" href="_style.css"></head>
+<body><h1>Privacy policy</h1><p class="muted">Euro on the Rocks Autopilot · Last updated: 6 December 2026</p>
+<p>Euro on the Rocks Autopilot ("the app") is operated by the Euro on the Rocks podcast for the show's own social media accounts only. It has no other users.</p>
+<h2>YouTube API Services</h2>
+<p>The app uses YouTube API Services to upload the show's own short videos to the show's own YouTube channel. By using the app you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. YouTube and Google handle data under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> (https://policies.google.com/privacy).</p>
+<ul><li><b>Scope used:</b> <code>https://www.googleapis.com/auth/youtube.upload</code> only.</li>
+<li><b>What it accesses:</b> it uploads videos (title, description, privacy setting) to the authorising channel. It does not read, collect or store any YouTube data: no viewer data, comments, analytics or channel information.</li>
+<li><b>What it stores:</b> one OAuth refresh token for the show's channel, kept encrypted as a GitHub Actions secret, plus the ID of each video it uploads, kept in the app's log so posts are not duplicated.</li>
+<li><b>Sharing:</b> no data obtained through YouTube API Services is shared with, sold to or disclosed to any third party.</li></ul>
+<h2>Other services</h2>
 <ul><li>Google Drive: reads the show's episode transcripts and audio from one folder, and writes the generated social media files to another folder in the same account.</li>
-<li>YouTube, TikTok, Instagram and Facebook: uploads the show's own videos and images to the show's own accounts, and reads the basic account information needed to do so.</li></ul>
-<h2>What the app does not do</h2>
-<ul><li>It does not collect, store or process personal data of other users or viewers.</li>
-<li>It does not sell or share any data with third parties.</li>
-<li>It does not read private messages, comments or analytics.</li></ul>
-<h2>Storage and security</h2>
-<p>Access tokens are stored encrypted as GitHub Actions secrets and are used only by the app's scheduled job. Generated media is stored in the show's Google Drive and in the app's public code repository for a few days so that platforms can fetch it.</p>
-<h2>Removing access</h2>
-<p>The owner can revoke the app's access at any time in their Google, TikTok or Meta account settings.</p>
-<h2>Contact</h2><p>Message <a href="https://www.instagram.com/euro_on_the_rocks/">@euro_on_the_rocks</a> on Instagram.</p></body></html>
+<li>Instagram and Facebook: uploads the show's own videos and images to the show's own accounts.</li></ul>
+<h2>Cookies and tracking</h2>
+<p>The app has no user interface for the public, sets no cookies and uses no tracking or analytics.</p>
+<h2>Data deletion and revoking access</h2>
+<ul><li>Access can be revoked at any time on the Google security settings page: <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>. After revocation the app can no longer upload.</li>
+<li>To delete stored data, the owner deletes the <code>YOUTUBE_REFRESH_TOKEN</code> secret from the repository settings; this removes the only stored credential immediately. The upload log can be deleted from the repository at any time.</li>
+<li>Any stored YouTube-related data is deleted or refreshed within 30 days, as required by the YouTube API Services Developer Policies.</li>
+<li>Requests about data or deletion: message <a href="https://www.instagram.com/euro_on_the_rocks/">@euro_on_the_rocks</a> and we will act within 7 days.</li></ul>
+<h2>Changes</h2><p>Changes to this policy are published on this page with a new date.</p>
+<nav><a href="index.html">Home</a> · <a href="terms.html">Terms of service</a></nav></body></html>
