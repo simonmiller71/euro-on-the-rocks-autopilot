@@ -1,0 +1,427 @@
+{
+  "day": "2026-12-07",
+  "title": "The Carbon Rebellion",
+  "spotify_url": "https://open.spotify.com/episode/0PlnH3omLhUnKXHiWXPIPm",
+  "plan_source": "gemini",
+  "factcheck_status": "ok",
+  "factcheck_problems": [],
+  "stories": [
+    {
+      "country": "France",
+      "flag": "🇫🇷",
+      "kicker": "FRANCE",
+      "headline": "France holds its sixth weekend of protests as the budget crisis deepens",
+      "dek": "France held its sixth weekend of protests with 106,000 demonstrators, while the government pushes the budget through without a vote.",
+      "stats": [
+        {
+          "value": "106,000",
+          "label": "Protesters"
+        },
+        {
+          "value": "24,000",
+          "label": "In Paris"
+        }
+      ],
+      "quote_sentences": [
+        22,
+        23
+      ],
+      "clip_sentences": [
+        19,
+        22
+      ],
+      "outlets": [
+        "AFP.com"
+      ],
+      "hashtags": [
+        "#France",
+        "#FrenchProtests",
+        "#Paris",
+        "#EuroOnTheRocks"
+      ],
+      "blurb": "France saw its sixth weekend of protests with over one hundred thousand people marching across the country. Meanwhile, the budget is heading for passage by decree because the Assembly rejected the revenue side entirely. A country governing by paperwork forgets that paperwork doesn't march.",
+      "tiktok_line": "France passes its budget without a vote. Paperwork doesn't march, but people do.",
+      "youtube_title": "France Passes Budget Without a Vote as Protests Continue",
+      "id": 1,
+      "quote": "It is not a victory. It is a movement catching its breath.",
+      "clip_text": "Which brings us neatly to France, where the streets held their sixth weekend of protests on Saturday. The official count was one hundred and six thousand people across the country, twenty four thousand of them in Paris. That is the lowest turnout since the movement began, down from five hundred and seventy five thousand at the peak in early November, and the government will call it a victory. It is not a victory.",
+      "press": {
+        "title": "France braces for protests against cost of living crisis",
+        "outlet": "Euronews.com",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZmI0blppX2NTR29Wa1NGZW1wbVpHclB2VnZkbnVPXzBYeDhvMWcxNjZrNmw1WVJ5UmdDaFgzUVpndUxpbzIwZTdta0JFZkhneXFMZXlLR2pVN2VfVFM0YlpZMEI5Y1ZRaG9oVFZhd3MwU2dVYkFEblRQTXpjY3dhNHZCU05XV2hURjI5NDhZLXlGclNVWHV0X0d3cTJjMjF4bEhVOFpGLWtxQVoxenVmZnBXel8wMlBUWHlR?oc=5",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "country": "Romania",
+      "flag": "🇷🇴",
+      "kicker": "ROMANIA",
+      "headline": "Bucharest court orders house arrest for former presidential candidate Calin Georgescu",
+      "dek": "A Bucharest court ordered house arrest for former presidential candidate Calin Georgescu amidst multiple criminal charges.",
+      "stats": [
+        {
+          "value": "5",
+          "label": "Criminal cases"
+        },
+        {
+          "value": "2",
+          "label": "Years in court"
+        }
+      ],
+      "quote_sentences": [
+        37,
+        37
+      ],
+      "clip_sentences": [
+        35,
+        36
+      ],
+      "outlets": [
+        "Informat.ro"
+      ],
+      "hashtags": [
+        "#Romania",
+        "#Bucharest",
+        "#CalinGeorgescu",
+        "#EuroOnTheRocks"
+      ],
+      "blurb": "Romania has spent two years arguing in court about a man who wanted to run the country. With a Bucharest court now ordering house arrest, the courts have become the most active branch of Romanian politics.",
+      "tiktok_line": "Romania's courts have become the most active branch of politics.",
+      "youtube_title": "Romanian Court Orders House Arrest for Calin Georgescu",
+      "id": 2,
+      "quote": "Romania has now spent two years arguing in court about a man who wanted to run the country, and the courts have become the most active branch of Romanian politics, which is not a compliment to anyone.",
+      "clip_text": "Over in Romania, a Bucharest court has ordered house arrest for Calin Georgescu, the former presidential candidate who faces five separate criminal cases, including charges of constitutional subversion and an attempted coup. The ruling is not final, prosecutors can appeal, and a binding decision is expected from the Court of Appeal on Friday.",
+      "press": null
+    },
+    {
+      "country": "Belgium",
+      "flag": "🇧🇪",
+      "kicker": "BELGIUM",
+      "headline": "Belgium gives air traffic controllers a legal window to strike through January",
+      "dek": "Belgium has given its air traffic controllers a legal window to strike from December ninth through January ninth.",
+      "stats": [
+        {
+          "value": "404",
+          "label": "Flights cancelled previously"
+        }
+      ],
+      "quote_sentences": [
+        40,
+        40
+      ],
+      "clip_sentences": [
+        38,
+        39
+      ],
+      "outlets": [
+        "Travel Tourister"
+      ],
+      "hashtags": [
+        "#Belgium",
+        "#Brussels",
+        "#Strike",
+        "#EuroOnTheRocks"
+      ],
+      "blurb": "Never one to be left out of a transport crisis, Belgium has opened a month-long legal strike window for air traffic controllers. Travellers now have a full month of suspense to look forward to.",
+      "tiktok_line": "Belgian air traffic controllers get a month-long legal strike window.",
+      "youtube_title": "Belgium Opens Legal Window for Air Traffic Controller Strikes",
+      "id": 3,
+      "quote": "Belgian travellers now have a month of suspense to look forward to, which is generous, in its way.",
+      "clip_text": "Belgium, never one to be left out of a transport crisis, has given its air traffic controllers a legal window to strike from Wednesday, the ninth of December, through to the ninth of January. No date has been announced, the unions say they would rather act before the twentieth of December and spare Christmas, and the last walkout, on the twenty third of November, cancelled four hundred and four flights at Brussels Airport with almost no warning.",
+      "press": {
+        "title": "Belgium Flight Strike Warning: Skeyes Talks Begin Ahead of December 9",
+        "outlet": "Travel Tourister",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU1NoTGxMZUxvRXk4ZUs0Z2NLY0xuZ0FrTy1ZMzZnZHMxUUlrQnhGNXQtMUxPc3kwYTB3ZjBFeWJaSFlMVEk2akVUWkgyUGsyZkRFeWhsY0NmVHZ5dmJEYWVpYjRFQ3c0aFdRdXVUUEF4YzJtU2FPTkRHQWZVMTVwMGc1OWI4QjlySDFYdkFzbw?oc=5",
+        "date": "2026-12-05"
+      }
+    },
+    {
+      "country": "Italy",
+      "flag": "🇮🇹",
+      "kicker": "ITALY",
+      "headline": "Italy stages national general strike over government budget cuts",
+      "dek": "Grassroots unions in Italy staged a national general strike disrupting railways, motorways and air transport.",
+      "stats": [
+        {
+          "value": "11",
+          "label": "Countries with major protests"
+        }
+      ],
+      "quote_sentences": [
+        44,
+        44
+      ],
+      "clip_sentences": [
+        41,
+        43
+      ],
+      "outlets": [
+        "Anadolu Ajansı",
+        "The Independent",
+        "Wanted in Rome",
+        "Avi-Go"
+      ],
+      "hashtags": [
+        "#Italy",
+        "#Rome",
+        "#Milan",
+        "#GeneralStrike",
+        "#EuroOnTheRocks"
+      ],
+      "blurb": "Italy held its own contribution to the strike season with grassroots unions disrupting transport networks. Across eleven European countries, the shared grievance remains the same in every language.",
+      "tiktok_line": "Italy's general strike disrupts railways, motorways, and airports.",
+      "youtube_title": "Italy Paralyzed by National General Strike Over Budget Cuts",
+      "id": 4,
+      "quote": "Ordinary life has become unaffordable, and the people who run the continent keep explaining why that is someone else's fault.",
+      "clip_text": "Italy held its own contribution to the season on Friday, when grassroots unions staged a national general strike that disrupted railways, motorways and air transport in protest at the government's budget cuts. Rome, Milan and the ports all felt it. Eleven countries have now seen major protests since September, and the shared grievance is the same in every language.",
+      "press": {
+        "title": "Major rail and flight disruption in Italy as transport workers strike",
+        "outlet": "The Independent",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcHBva3dvZzg0N2F3Z0ItNTlTdEM2eWZweUgwa1h1eFFXQUZEam9GOVlRR1pWNkhiV2d2a3Y4cUYxRmRqNVlKT3VJLTI2NW05VnM3amU0a2R0ZEQtR3hOb2tscWZwOHRQdTFHcFIzdHE1SDAyWUdVX1hMdGE2OHFoNkhEeGJrT3ZXRldYRXlDY0tIRUpKaVJacENB?oc=5",
+        "date": "2026-12-04"
+      }
+    }
+  ],
+  "clips": {
+    "1": {
+      "file": "story1_audiogram.mp4",
+      "start": 151.69,
+      "end": 176.33,
+      "seconds": 24.6,
+      "aligned": true
+    },
+    "2": {
+      "file": "story2_audiogram.mp4",
+      "start": 264.78,
+      "end": 287.94,
+      "seconds": 23.2,
+      "aligned": true
+    },
+    "3": {
+      "file": "story3_audiogram.mp4",
+      "start": 300.94,
+      "end": 327.96,
+      "seconds": 27.0,
+      "aligned": true
+    },
+    "headline_4": {
+      "file": "story4_headline_video.mp4",
+      "start": 357.29,
+      "end": 365.19,
+      "seconds": 7.9,
+      "aligned": true
+    }
+  },
+  "posts": [
+    {
+      "id": "reel_1",
+      "kind": "reel",
+      "story": 1,
+      "time": "09:00",
+      "assets": [
+        "story1_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇫🇷 France holds its sixth weekend of protests as the budget crisis deepens\n\nFrance saw its sixth weekend of protests with over one hundred thousand people marching across the country. Meanwhile, the budget is heading for passage by decree because the Assembly rejected the revenue side entirely. A country governing by paperwork forgets that paperwork doesn't march.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: AFP.com.\n\n#France #FrenchProtests #Paris #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇫🇷 France holds its sixth weekend of protests as the budget crisis deepens\n\nFrance saw its sixth weekend of protests with over one hundred thousand people marching across the country. Meanwhile, the budget is heading for passage by decree because the Assembly rejected the revenue side entirely. A country governing by paperwork forgets that paperwork doesn't march.\n\n🎧 Full episode: https://open.spotify.com/episode/0PlnH3omLhUnKXHiWXPIPm\n\nAI-generated newscast about real news. Sources: AFP.com.",
+        "tiktok": "France passes its budget without a vote. Paperwork doesn't march, but people do. Full episode: link in bio. AI-generated newscast about real news. Sources: AFP.com. #France #FrenchProtests #Paris #EuroOnTheRocks #Europe",
+        "youtube_title": "France Passes Budget Without a Vote as Protests Continue #Shorts",
+        "youtube_description": "France held its sixth weekend of protests with 106,000 demonstrators, while the government pushes the budget through without a vote.\n\nFull episode: https://open.spotify.com/episode/0PlnH3omLhUnKXHiWXPIPm\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: AFP.com.\n\n#Shorts #France #FrenchProtests #Paris #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-07T12:00:00+00:00"
+    },
+    {
+      "id": "carousel",
+      "kind": "carousel",
+      "story": null,
+      "time": "10:45",
+      "assets": [
+        "carousel_00_cover.png",
+        "carousel_01_france.png",
+        "carousel_02_romania.png",
+        "carousel_03_belgium.png",
+        "carousel_04_italy.png",
+        "carousel_99_cta.png"
+      ],
+      "caption": {
+        "instagram": "Four stories from a continent where everyone is arguing about who pays. ⬅️ Swipe for today in Europe.\n\n1. 🇫🇷 France holds its sixth weekend of protests as the budget crisis deepens\n2. 🇷🇴 Bucharest court orders house arrest for former presidential candidate Calin Georgescu\n3. 🇧🇪 Belgium gives air traffic controllers a legal window to strike through January\n4. 🇮🇹 Italy stages national general strike over government budget cuts\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: AFP.com, Anadolu Ajansı, Avi-Go, Informat.ro, The Independent, Travel Tourister, Wanted in Rome.\n\n#France #FrenchProtests #Romania #Bucharest #Belgium #Brussels #Italy #Rome #EuroOnTheRocks #Europe",
+        "facebook": "The Carbon Rebellion: Brussels debates carbon. France protests. Romania arrests.\n\n🇫🇷 France held its sixth weekend of protests with 106,000 demonstrators, while the government pushes the budget through without a vote.\n🇷🇴 A Bucharest court ordered house arrest for former presidential candidate Calin Georgescu amidst multiple criminal charges.\n🇧🇪 Belgium has given its air traffic controllers a legal window to strike from December ninth through January ninth.\n🇮🇹 Grassroots unions in Italy staged a national general strike disrupting railways, motorways and air transport.\n\n🎧 Listen: https://open.spotify.com/episode/0PlnH3omLhUnKXHiWXPIPm\n\nAI-generated newscast about real news. Sources: AFP.com, Anadolu Ajansı, Avi-Go, Informat.ro, The Independent, Travel Tourister, Wanted in Rome."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-07T13:45:00+00:00"
+    },
+    {
+      "id": "reel_2",
+      "kind": "reel",
+      "story": 2,
+      "time": "12:00",
+      "assets": [
+        "story2_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇷🇴 Bucharest court orders house arrest for former presidential candidate Calin Georgescu\n\nRomania has spent two years arguing in court about a man who wanted to run the country. With a Bucharest court now ordering house arrest, the courts have become the most active branch of Romanian politics.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Informat.ro.\n\n#Romania #Bucharest #CalinGeorgescu #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇷🇴 Bucharest court orders house arrest for former presidential candidate Calin Georgescu\n\nRomania has spent two years arguing in court about a man who wanted to run the country. With a Bucharest court now ordering house arrest, the courts have become the most active branch of Romanian politics.\n\n🎧 Full episode: https://open.spotify.com/episode/0PlnH3omLhUnKXHiWXPIPm\n\nAI-generated newscast about real news. Sources: Informat.ro.",
+        "tiktok": "Romania's courts have become the most active branch of politics. Full episode: link in bio. AI-generated newscast about real news. Sources: Informat.ro. #Romania #Bucharest #CalinGeorgescu #EuroOnTheRocks #Europe",
+        "youtube_title": "Romanian Court Orders House Arrest for Calin Georgescu #Shorts",
+        "youtube_description": "A Bucharest court ordered house arrest for former presidential candidate Calin Georgescu amidst multiple criminal charges.\n\nFull episode: https://open.spotify.com/episode/0PlnH3omLhUnKXHiWXPIPm\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Informat.ro.\n\n#Shorts #Romania #Bucharest #CalinGeorgescu #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-07T15:00:00+00:00"
+    },
+    {
+      "id": "headline_4",
+      "kind": "video",
+      "story": 4,
+      "time": "14:15",
+      "assets": [
+        "story4_headline_video.mp4"
+      ],
+      "caption": {
+        "instagram": "🇮🇹 Italy's general strike disrupts railways, motorways, and airports.\n\nGrassroots unions in Italy staged a national general strike disrupting railways, motorways and air transport.\n\n🎧 Full episode on Spotify, link in bio.\n\nHeadline: The Independent. AI-generated newscast about real news. Sources: Anadolu Ajansı, The Independent, Wanted in Rome, Avi-Go.\n\n#Italy #Rome #Milan #GeneralStrike #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇮🇹 Italy's general strike disrupts railways, motorways, and airports.\n\n“Major rail and flight disruption in Italy as transport workers strike” (The Independent): https://news.google.com/rss/articles/CBMimgFBVV95cUxOcHBva3dvZzg0N2F3Z0ItNTlTdEM2eWZweUgwa1h1eFFXQUZEam9GOVlRR1pWNkhiV2d2a3Y4cUYxRmRqNVlKT3VJLTI2NW05VnM3amU0a2R0ZEQtR3hOb2tscWZwOHRQdTFHcFIzdHE1SDAyWUdVX1hMdGE2OHFoNkhEeGJrT3ZXRldYRXlDY0tIRUpKaVJacENB?oc=5\n\nGrassroots unions in Italy staged a national general strike disrupting railways, motorways and air transport.\n\n🎧 https://open.spotify.com/episode/0PlnH3omLhUnKXHiWXPIPm\n\nAI-generated newscast about real news. Sources: Anadolu Ajansı, The Independent, Wanted in Rome, Avi-Go.",
+        "tiktok": "Italy's general strike disrupts railways, motorways, and airports. Headline: The Independent. Full episode: link in bio. AI-generated newscast about real news. Sources: Anadolu Ajansı, The Independent, Wanted in Rome, Avi-Go. #Italy #Rome #Milan #GeneralStrike #EuroOnTheRocks",
+        "youtube_title": "Italy's general strike disrupts railways, motorways, and airports. #Shorts",
+        "youtube_description": "Grassroots unions in Italy staged a national general strike disrupting railways, motorways and air transport.\n\nHeadline shown: “Major rail and flight disruption in Italy as transport workers strike” (The Independent) https://news.google.com/rss/articles/CBMimgFBVV95cUxOcHBva3dvZzg0N2F3Z0ItNTlTdEM2eWZweUgwa1h1eFFXQUZEam9GOVlRR1pWNkhiV2d2a3Y4cUYxRmRqNVlKT3VJLTI2NW05VnM3amU0a2R0ZEQtR3hOb2tscWZwOHRQdTFHcFIzdHE1SDAyWUdVX1hMdGE2OHFoNkhEeGJrT3ZXRldYRXlDY0tIRUpKaVJacENB?oc=5\n\nFull episode: https://open.spotify.com/episode/0PlnH3omLhUnKXHiWXPIPm\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Anadolu Ajansı, The Independent, Wanted in Rome, Avi-Go.\n\n#Shorts #Italy #Rome #Milan #GeneralStrike"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-07T17:15:00+00:00"
+    },
+    {
+      "id": "reel_3",
+      "kind": "reel",
+      "story": 3,
+      "time": "17:30",
+      "assets": [
+        "story3_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇧🇪 Belgium gives air traffic controllers a legal window to strike through January\n\nNever one to be left out of a transport crisis, Belgium has opened a month-long legal strike window for air traffic controllers. Travellers now have a full month of suspense to look forward to.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Travel Tourister.\n\n#Belgium #Brussels #Strike #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇧🇪 Belgium gives air traffic controllers a legal window to strike through January\n\nNever one to be left out of a transport crisis, Belgium has opened a month-long legal strike window for air traffic controllers. Travellers now have a full month of suspense to look forward to.\n\n🎧 Full episode: https://open.spotify.com/episode/0PlnH3omLhUnKXHiWXPIPm\n\nAI-generated newscast about real news. Sources: Travel Tourister.",
+        "tiktok": "Belgian air traffic controllers get a month-long legal strike window. Full episode: link in bio. AI-generated newscast about real news. Sources: Travel Tourister. #Belgium #Brussels #Strike #EuroOnTheRocks #Europe",
+        "youtube_title": "Belgium Opens Legal Window for Air Traffic Controller Strikes #Shorts",
+        "youtube_description": "Belgium has given its air traffic controllers a legal window to strike from December ninth through January ninth.\n\nFull episode: https://open.spotify.com/episode/0PlnH3omLhUnKXHiWXPIPm\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Travel Tourister.\n\n#Shorts #Belgium #Brussels #Strike #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-07T20:30:00+00:00"
+    }
+  ],
+  "files": {
+    "carousel_00_cover": "carousel_00_cover.png",
+    "carousel_01": "carousel_01_france.png",
+    "card_1": "story1_card_vertical.png",
+    "quote_1": "story1_quote_square.png",
+    "headline_1": "story1_headline_square.png",
+    "carousel_02": "carousel_02_romania.png",
+    "card_2": "story2_card_vertical.png",
+    "quote_2": "story2_quote_square.png",
+    "carousel_03": "carousel_03_belgium.png",
+    "card_3": "story3_card_vertical.png",
+    "quote_3": "story3_quote_square.png",
+    "headline_3": "story3_headline_square.png",
+    "carousel_04": "carousel_04_italy.png",
+    "card_4": "story4_card_vertical.png",
+    "quote_4": "story4_quote_square.png",
+    "headline_4": "story4_headline_square.png",
+    "carousel_99_cta": "carousel_99_cta.png",
+    "reel_1": "story1_audiogram.mp4",
+    "reel_2": "story2_audiogram.mp4",
+    "reel_3": "story3_audiogram.mp4",
+    "headline_video_4": "story4_headline_video.mp4"
+  },
+  "hosted": true,
+  "drive_folder": "https://drive.google.com/drive/folders/1OO2ZP4gaQ7tDACgaaPtSD1531qXaNZ47"
+}

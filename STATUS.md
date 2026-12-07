@@ -2,6 +2,18 @@
 
 Updated automatically after every run.
 
+## 2026-12-07 · The Carbon Rebellion
+
+Pack: https://drive.google.com/drive/folders/1OO2ZP4gaQ7tDACgaaPtSD1531qXaNZ47
+
+| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
+|---|---|---|---|---|---|
+| 2026-12-07T12:00 | reel_1 | pending | pending | pending | disabled |
+| 2026-12-07T13:45 | carousel | pending | pending | - | - |
+| 2026-12-07T15:00 | reel_2 | pending | pending | pending | disabled |
+| 2026-12-07T17:15 | headline_4 | pending | pending | pending | disabled |
+| 2026-12-07T20:30 | reel_3 | pending | pending | pending | disabled |
+
 ## 2026-12-06 · Name a Date, Moscow
 
 Pack: https://drive.google.com/drive/folders/1gCQaqabhUmKNhnpeOV5BTabZxtlfceYV
@@ -72,14 +84,3 @@ Pack: https://drive.google.com/drive/folders/1L3iKcTZWQ9CxFjBf3aDSFdLbdBg8EKZg
 | 2026-12-01T19:58 | reel_1 | done ([view](https://www.instagram.com/reel/DgasOAFAdQa/)) | done ([view](https://www.facebook.com/2230896814509841)) | skipped (too late) | disabled |
 | 2026-12-01T20:58 | quote_2 | done ([view](https://www.instagram.com/p/Dga5xc7DQ4x/)) | done ([view](https://www.facebook.com/122104505103562549)) | - | - |
 | 2026-12-01T21:58 | reel_2 | done ([view](https://www.instagram.com/reel/DgbAlVfqnn_/)) | done ([view](https://www.facebook.com/1179452031691681)) | skipped (too late) | disabled |
-
-## 2026-11-30 · Sad Night in Madrid
-
-Pack: https://drive.google.com/drive/folders/1yhuw9xZpJALdDJKeMlaUIWmX4bNS6i8G
-
-| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
-|---|---|---|---|---|---|
-| 2026-12-01T06:30 | carousel | done ([view](https://www.instagram.com/p/DgZH3inDU2o/)) | done ([view](https://www.facebook.com/1537853982738883_122103938709562549)) | - | - |
-| 2026-12-01T11:30 | reel_1 | skipped (test episode, not posted) | skipped (test episode, not posted) | skipped (test episode, not posted) | disabled |
-| 2026-12-01T16:00 | quote_2 | skipped (test episode, not posted) | skipped (test episode, not posted) | - | - |
-| 2026-12-01T18:30 | reel_2 | skipped (test episode, not posted) | skipped (test episode, not posted) | skipped (test episode, not posted) | disabled |
