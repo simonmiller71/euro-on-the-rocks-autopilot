@@ -11,7 +11,7 @@ Pack: https://drive.google.com/drive/folders/1OO2ZP4gaQ7tDACgaaPtSD1531qXaNZ47
 | 2026-12-07T12:00 | reel_1 | done ([view](https://www.instagram.com/reel/DgpaaFtM_Gh/)) | done ([view](https://www.facebook.com/2585507825265174)) | done ([view](https://youtube.com/shorts/MrscuwClD_E)) | disabled |
 | 2026-12-07T13:45 | carousel | done ([view](https://www.instagram.com/p/Dgpl2RxnDui/)) | done ([view](https://www.facebook.com/1537853982738883_122109943521562549)) | - | - |
 | 2026-12-07T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/Dgpv0eKMD7y/)) | done ([view](https://www.facebook.com/1143787985119919)) | done ([view](https://youtube.com/shorts/wTCqiAIpquU)) | disabled |
-| 2026-12-07T17:15 | headline_4 | pending | pending | pending | disabled |
+| 2026-12-07T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/Dgp8v3ihaR8/)) | done ([view](https://www.facebook.com/1473563468177755)) | done ([view](https://youtube.com/shorts/xZbkvbTUc40)) | disabled |
 | 2026-12-07T20:30 | reel_3 | pending | pending | pending | disabled |
 
 ## 2026-12-06 · Name a Date, Moscow
