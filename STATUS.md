@@ -12,7 +12,7 @@ Pack: https://drive.google.com/drive/folders/1M5rKRUpygZjjQ-aZW183Goc8i5YULJ_w
 | 2026-12-08T13:45 | carousel | done ([view](https://www.instagram.com/p/DgsKsbuDOzP/)) | done ([view](https://www.facebook.com/1537853982738883_122110563549562549)) | - | - |
 | 2026-12-08T15:00 | reel_2 | done: reel upload: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError" | done ([view](https://www.facebook.com/1644378790758841)) | done ([view](https://youtube.com/shorts/NeBWRyWPmRo)) | disabled |
 | 2026-12-08T17:15 | headline_1 | done ([view](https://www.instagram.com/reel/DgshauBvPph/)) | done ([view](https://www.facebook.com/1864201591586877)) | done ([view](https://youtube.com/shorts/V9lI46E8_Kg)) | disabled |
-| 2026-12-08T20:30 | reel_3 | error: reel upload: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError" | done ([view](https://www.facebook.com/1185692567326007)) | done ([view](https://youtube.com/shorts/dAaQhWeMHdY)) | disabled |
+| 2026-12-08T20:30 | reel_3 | done: reel upload: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError" | done ([view](https://www.facebook.com/1185692567326007)) | done ([view](https://youtube.com/shorts/dAaQhWeMHdY)) | disabled |
 
 ## 2026-12-07 · The Carbon Rebellion
 
