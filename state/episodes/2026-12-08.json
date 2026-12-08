@@ -1,0 +1,432 @@
+{
+  "day": "2026-12-08",
+  "title": "The Lifeline Le Pen Threw",
+  "spotify_url": "https://open.spotify.com/episode/6CeP3UurKKz9XIIb1J6Km6",
+  "plan_source": "gemini",
+  "factcheck_status": "ok",
+  "factcheck_problems": [],
+  "stories": [
+    {
+      "country": "France",
+      "flag": "🇫🇷",
+      "kicker": "FRANCE",
+      "headline": "Far-right saves the French government it actually wants to replace",
+      "dek": "Marine Le Pen's National Rally will vote against the 2027 budget but will not bring down Prime Minister Sebastien Lecornu.",
+      "stats": [
+        {
+          "value": "2B€",
+          "label": "student package"
+        },
+        {
+          "value": "458-0",
+          "label": "November defeat"
+        }
+      ],
+      "quote_sentences": [
+        5,
+        6
+      ],
+      "clip_sentences": [
+        1,
+        3
+      ],
+      "outlets": [
+        "Bloomberg.com",
+        "Reuters",
+        "Internazionale",
+        "매일경제"
+      ],
+      "hashtags": [
+        "#France",
+        "#LePen",
+        "#Paris",
+        "#FrenchPolitics"
+      ],
+      "blurb": "Marine Le Pen has done the unthinkable in French politics by saving the government she wants to replace. Her reasoning is brilliantly pragmatic: a bad budget can be rewritten later, but having no budget at all leaves France exposed to the markets.",
+      "tiktok_line": "The far right just saved the French government to inherit it later.",
+      "youtube_title": "The Lifeline Marine Le Pen Threw French PM Lecornu",
+      "id": 1,
+      "quote": "Her reasoning was wonderfully blunt. A bad budget, she said, can be rewritten once her party is in power.",
+      "clip_text": "I am Justin, and if you want to understand Europe this week, start in Paris, where the far right has just done the strangest thing in French politics. It has saved the government it wants to replace. On Monday, Marine Le Pen announced that her National Rally will vote against the twenty twenty seven budget, and will not bring the government down over it.",
+      "press": {
+        "title": "National Rally Signals It Won’t Block French Budget If Revisable",
+        "outlet": "Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1FyWnlXTkJoRng1ZmcxVlFfQjI1d3AtczBVYVpCanRTRUdOS0dIZHdhSVBIMnh2elhyUVdCU1ZCbzhOVEdmQmI2TGQzdHQtT0VpQmpFT3NEUGNHcDh5OXlaQW9ycEFuQV9fSTlYOVpMNXVnWTNRalp1Y0d2LXd0Njd6RHlocTBMVmR4SGJ5dWRrRkdrU0J3NjBoVGNPWmVLa090aUJ2b05wd1V2c0E1S2gxZ1Jvdw?oc=5",
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "country": "EU",
+      "flag": "🇪🇺",
+      "kicker": "EU",
+      "headline": "Brussels quietly debates scanning private messages behind closed doors",
+      "dek": "The seventh trilogue on Chat Control takes place today as the Irish presidency pushes for a final deal.",
+      "stats": [
+        {
+          "value": "7th",
+          "label": "trilogue meeting"
+        },
+        {
+          "value": "24",
+          "label": "months max scan"
+        }
+      ],
+      "quote_sentences": [
+        45,
+        46
+      ],
+      "clip_sentences": [
+        27,
+        29
+      ],
+      "outlets": [
+        "Tech Times",
+        "Wisevoter"
+      ],
+      "hashtags": [
+        "#ChatControl",
+        "#Brussels",
+        "#Privacy",
+        "#EU"
+      ],
+      "blurb": "While everyone looks at Paris, Brussels is holding its seventh trilogue on the controversial Chat Control regulation. The Irish presidency wants a deal today to let administrative authorities order the mass scanning of private messages.",
+      "tiktok_line": "How Europe is quietly talking itself into reading your private chats.",
+      "youtube_title": "Brussels Quietly Pushes Chat Control Behind Closed Doors",
+      "id": 2,
+      "quote": "If you have ever wondered how a continent talks itself into watching its own citizens, this is what it looks like. Quietly, in a trilogue, on a Tuesday afternoon, while everyone is looking at Paris.",
+      "clip_text": "Meanwhile in Brussels, a negotiation that has been running for four years may reach its end today, behind closed doors, with nobody watching. The seventh trilogue on the Chat Control regulation takes place this afternoon, and the Irish presidency, which chairs the Council until the end of the year, wants it to be the last. The law is supposed to fight child sexual abuse online, and nobody disputes that aim.",
+      "press": {
+        "title": "Chat Control: Irish Presidency Pushed Message Scanning Before Encryption as Mandate Stays Secret",
+        "outlet": "Tech Times",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUWlLWmptYngwRjRwczhLMi1PWFZTQTdQdTZsZ0FXSnhmUXJnMFhYcmlfOFRKd3RMbjdraDg4RkI1RFMxNjRaSDlURU5pdndiWmRGb1VadlhNUU9ZdzBKZVlSS2FpTFRzSWpsNkg5TTRrdUtiWGFuVVdlSnJid2J5WGVrd2pVbm5KQm1CZ2RhVW5Heks3eU55eG1obUhwY2paRDRMVzJDbDEzNVBGemMwUlNhYS1ha0otZVhEdTJud3E3RHhxWTFpa1QwVFdqaVF5MXVGLXdCcnh0eWhaWXQxeg?oc=5",
+        "date": "2026-12-07"
+      }
+    },
+    {
+      "country": "Ukraine",
+      "flag": "🇺🇦",
+      "kicker": "UKRAINE",
+      "headline": "Trilateral peace talks end without a breakthrough in Abu Dhabi",
+      "dek": "Moscow and Kyiv agree to a prisoner swap of over a thousand people while diplomatic talks stall.",
+      "stats": [
+        {
+          "value": "1,000+",
+          "label": "prisoners to swap"
+        }
+      ],
+      "quote_sentences": [
+        52,
+        52
+      ],
+      "clip_sentences": [
+        50,
+        53
+      ],
+      "outlets": [
+        "The Kyiv Independent",
+        "Українська правда",
+        "www.unian.info",
+        "RBC-Ukraine"
+      ],
+      "hashtags": [
+        "#Ukraine",
+        "#Russia",
+        "#PeaceTalks",
+        "#AbuDhabi"
+      ],
+      "blurb": "Trilateral peace talks in Abu Dhabi have ended without a breakthrough, leaving the diplomatic track largely frozen. The only moving part is a massive prisoner exchange involving over a thousand individuals before December 14th.",
+      "tiktok_line": "Peace talks in Abu Dhabi end in a stalemate and a prisoner swap.",
+      "youtube_title": "Ukraine Peace Talks End Without Breakthrough In Abu Dhabi",
+      "id": 3,
+      "quote": "It is the only part of this war that actually moves.",
+      "clip_text": "The one concrete result is a prisoner swap. Ukraine's Kyrylo Budanov said more than a thousand prisoners will be exchanged, most likely before December the fourteenth, in several stages. It is the only part of this war that actually moves. Everything else is frozen, and Ukraine's new commander in chief, Mykhailo Drapatyi, used his first press conference on Sunday to say that freezing the war on today's lines would leave Ukraine in a weak position.",
+      "press": {
+        "title": "Ukraine hopes to hold prisoner exchange involving over 1,000 people by end of week, Budanov says",
+        "outlet": "The Kyiv Independent",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc19LbDh3R010a1BaX0xXcWZLel9Hem1lS1NOQVR1RUtwTkxyNjBaTUR6SmN1eUpncDExaXprUFFBUlhoX2VzMGNzS3h3SlhmajFrTngxY1Y5aVkwS0NteFBDLXEtRGR3UGZwa1dCZVRRRFk0SjNvand5N0RsWVhDMk9id2FCZTZ0TlhtczVoY0MxUHZqVlFnWWpSTlN6ZXpMWUJJYVROZm9jTmtwOEd3cWI1S3JwN0I2SWY1Q3NiWVlwdw?oc=5",
+        "date": "2026-12-07"
+      }
+    },
+    {
+      "country": "Markets",
+      "flag": "📈",
+      "kicker": "MARKETS",
+      "headline": "The euro slides toward a twenty-month low ahead of central bank decisions",
+      "dek": "The single currency touched one dollar and eight cents on Friday, closing its seventh straight week of losses.",
+      "stats": [
+        {
+          "value": "$1.08",
+          "label": "euro low"
+        },
+        {
+          "value": "7",
+          "label": "weeks of losses"
+        }
+      ],
+      "quote_sentences": [
+        65,
+        66
+      ],
+      "clip_sentences": [
+        65,
+        67
+      ],
+      "outlets": [],
+      "hashtags": [
+        "#Euro",
+        "#ECB",
+        "#FederalReserve",
+        "#CurrencyMarkets"
+      ],
+      "blurb": "The euro is having the sort of week that gives central bankers grey hair, touching one dollar and eight cents on Friday. With the Federal Reserve and ECB decisions looming, the single currency just wrapped up its seventh consecutive week of losses.",
+      "tiktok_line": "The euro hits a twenty-month low as central banks prepare to meet.",
+      "youtube_title": "The Euro Slides Toward A Multi-Month Low",
+      "id": 4,
+      "quote": "Finally, the markets, where the euro is having the sort of week that makes central bankers reach for the phone. The single currency touched one dollar and eight cents on Friday, its lowest in about twenty months, and closed its seventh straight week of losses.",
+      "clip_text": "Finally, the markets, where the euro is having the sort of week that makes central bankers reach for the phone. The single currency touched one dollar and eight cents on Friday, its lowest in about twenty months, and closed its seventh straight week of losses. The dollar index hit a twenty one month high.",
+      "press": null
+    }
+  ],
+  "clips": {
+    "1": {
+      "file": "story1_audiogram.mp4",
+      "start": 4.77,
+      "end": 25.45,
+      "seconds": 20.7,
+      "aligned": false
+    },
+    "2": {
+      "file": "story2_audiogram.mp4",
+      "start": 179.22,
+      "end": 201.8,
+      "seconds": 22.6,
+      "aligned": false
+    },
+    "3": {
+      "file": "story3_audiogram.mp4",
+      "start": 322.15,
+      "end": 347.28,
+      "seconds": 25.1,
+      "aligned": false
+    },
+    "headline_1": {
+      "file": "story1_headline_video.mp4",
+      "start": 37.24,
+      "end": 43.59,
+      "seconds": 6.3,
+      "aligned": false
+    }
+  },
+  "posts": [
+    {
+      "id": "reel_1",
+      "kind": "reel",
+      "story": 1,
+      "time": "09:00",
+      "assets": [
+        "story1_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇫🇷 Far-right saves the French government it actually wants to replace\n\nMarine Le Pen has done the unthinkable in French politics by saving the government she wants to replace. Her reasoning is brilliantly pragmatic: a bad budget can be rewritten later, but having no budget at all leaves France exposed to the markets.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Bloomberg.com, Reuters, Internazionale, 매일경제.\n\n#France #LePen #Paris #FrenchPolitics #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇫🇷 Far-right saves the French government it actually wants to replace\n\nMarine Le Pen has done the unthinkable in French politics by saving the government she wants to replace. Her reasoning is brilliantly pragmatic: a bad budget can be rewritten later, but having no budget at all leaves France exposed to the markets.\n\n🎧 Full episode: https://open.spotify.com/episode/6CeP3UurKKz9XIIb1J6Km6\n\nAI-generated newscast about real news. Sources: Bloomberg.com, Reuters, Internazionale, 매일경제.",
+        "tiktok": "The far right just saved the French government to inherit it later. Full episode: link in bio. AI-generated newscast about real news. Sources: Bloomberg.com, Reuters, Internazionale, 매일경제. #France #LePen #Paris #FrenchPolitics #EuroOnTheRocks",
+        "youtube_title": "The Lifeline Marine Le Pen Threw French PM Lecornu #Shorts",
+        "youtube_description": "Marine Le Pen's National Rally will vote against the 2027 budget but will not bring down Prime Minister Sebastien Lecornu.\n\nFull episode: https://open.spotify.com/episode/6CeP3UurKKz9XIIb1J6Km6\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Bloomberg.com, Reuters, Internazionale, 매일경제.\n\n#Shorts #France #LePen #Paris #FrenchPolitics"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-08T12:00:00+00:00"
+    },
+    {
+      "id": "carousel",
+      "kind": "carousel",
+      "story": null,
+      "time": "10:45",
+      "assets": [
+        "carousel_00_cover.png",
+        "carousel_01_france.png",
+        "carousel_02_eu.png",
+        "carousel_03_ukraine.png",
+        "carousel_04_markets.png",
+        "carousel_99_cta.png"
+      ],
+      "caption": {
+        "instagram": "Four stories defining Europe today, from Paris to Brussels and Abu Dhabi. ⬅️ Swipe for today in Europe.\n\n1. 🇫🇷 Far-right saves the French government it actually wants to replace\n2. 🇪🇺 Brussels quietly debates scanning private messages behind closed doors\n3. 🇺🇦 Trilateral peace talks end without a breakthrough in Abu Dhabi\n4. 📈 The euro slides toward a twenty-month low ahead of central bank decisions\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Bloomberg.com, Internazionale, RBC-Ukraine, Reuters, Tech Times, The Kyiv Independent, Wisevoter, www.unian.info, Українська правда, 매일경제.\n\n#France #LePen #ChatControl #Brussels #Ukraine #Russia #Euro #ECB #EuroOnTheRocks #Europe",
+        "facebook": "The Lifeline Le Pen Threw: France saved by Le Pen. Brussels scans your chats.\n\n🇫🇷 Marine Le Pen's National Rally will vote against the 2027 budget but will not bring down Prime Minister Sebastien Lecornu.\n🇪🇺 The seventh trilogue on Chat Control takes place today as the Irish presidency pushes for a final deal.\n🇺🇦 Moscow and Kyiv agree to a prisoner swap of over a thousand people while diplomatic talks stall.\n📈 The single currency touched one dollar and eight cents on Friday, closing its seventh straight week of losses.\n\n🎧 Listen: https://open.spotify.com/episode/6CeP3UurKKz9XIIb1J6Km6\n\nAI-generated newscast about real news. Sources: Bloomberg.com, Internazionale, RBC-Ukraine, Reuters, Tech Times, The Kyiv Independent, Wisevoter, www.unian.info, Українська правда, 매일경제."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-08T13:45:00+00:00"
+    },
+    {
+      "id": "reel_2",
+      "kind": "reel",
+      "story": 2,
+      "time": "12:00",
+      "assets": [
+        "story2_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇪🇺 Brussels quietly debates scanning private messages behind closed doors\n\nWhile everyone looks at Paris, Brussels is holding its seventh trilogue on the controversial Chat Control regulation. The Irish presidency wants a deal today to let administrative authorities order the mass scanning of private messages.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Tech Times, Wisevoter.\n\n#ChatControl #Brussels #Privacy #EU #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇪🇺 Brussels quietly debates scanning private messages behind closed doors\n\nWhile everyone looks at Paris, Brussels is holding its seventh trilogue on the controversial Chat Control regulation. The Irish presidency wants a deal today to let administrative authorities order the mass scanning of private messages.\n\n🎧 Full episode: https://open.spotify.com/episode/6CeP3UurKKz9XIIb1J6Km6\n\nAI-generated newscast about real news. Sources: Tech Times, Wisevoter.",
+        "tiktok": "How Europe is quietly talking itself into reading your private chats. Full episode: link in bio. AI-generated newscast about real news. Sources: Tech Times, Wisevoter. #ChatControl #Brussels #Privacy #EU #EuroOnTheRocks",
+        "youtube_title": "Brussels Quietly Pushes Chat Control Behind Closed Doors #Shorts",
+        "youtube_description": "The seventh trilogue on Chat Control takes place today as the Irish presidency pushes for a final deal.\n\nFull episode: https://open.spotify.com/episode/6CeP3UurKKz9XIIb1J6Km6\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Tech Times, Wisevoter.\n\n#Shorts #ChatControl #Brussels #Privacy #EU"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-08T15:00:00+00:00"
+    },
+    {
+      "id": "headline_1",
+      "kind": "video",
+      "story": 1,
+      "time": "14:15",
+      "assets": [
+        "story1_headline_video.mp4"
+      ],
+      "caption": {
+        "instagram": "🇫🇷 The far right just saved the French government to inherit it later.\n\nMarine Le Pen's National Rally will vote against the 2027 budget but will not bring down Prime Minister Sebastien Lecornu.\n\n🎧 Full episode on Spotify, link in bio.\n\nHeadline: Bloomberg.com. AI-generated newscast about real news. Sources: Bloomberg.com, Reuters, Internazionale, 매일경제.\n\n#France #LePen #Paris #FrenchPolitics #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇫🇷 The far right just saved the French government to inherit it later.\n\n“National Rally Signals It Won’t Block French Budget If Revisable” (Bloomberg.com): https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1FyWnlXTkJoRng1ZmcxVlFfQjI1d3AtczBVYVpCanRTRUdOS0dIZHdhSVBIMnh2elhyUVdCU1ZCbzhOVEdmQmI2TGQzdHQtT0VpQmpFT3NEUGNHcDh5OXlaQW9ycEFuQV9fSTlYOVpMNXVnWTNRalp1Y0d2LXd0Njd6RHlocTBMVmR4SGJ5dWRrRkdrU0J3NjBoVGNPWmVLa090aUJ2b05wd1V2c0E1S2gxZ1Jvdw?oc=5\n\nMarine Le Pen's National Rally will vote against the 2027 budget but will not bring down Prime Minister Sebastien Lecornu.\n\n🎧 https://open.spotify.com/episode/6CeP3UurKKz9XIIb1J6Km6\n\nAI-generated newscast about real news. Sources: Bloomberg.com, Reuters, Internazionale, 매일경제.",
+        "tiktok": "The far right just saved the French government to inherit it later. Headline: Bloomberg.com. Full episode: link in bio. AI-generated newscast about real news. Sources: Bloomberg.com, Reuters, Internazionale, 매일경제. #France #LePen #Paris #FrenchPolitics #EuroOnTheRocks",
+        "youtube_title": "The far right just saved the French government to inherit it later. #Shorts",
+        "youtube_description": "Marine Le Pen's National Rally will vote against the 2027 budget but will not bring down Prime Minister Sebastien Lecornu.\n\nHeadline shown: “National Rally Signals It Won’t Block French Budget If Revisable” (Bloomberg.com) https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1FyWnlXTkJoRng1ZmcxVlFfQjI1d3AtczBVYVpCanRTRUdOS0dIZHdhSVBIMnh2elhyUVdCU1ZCbzhOVEdmQmI2TGQzdHQtT0VpQmpFT3NEUGNHcDh5OXlaQW9ycEFuQV9fSTlYOVpMNXVnWTNRalp1Y0d2LXd0Njd6RHlocTBMVmR4SGJ5dWRrRkdrU0J3NjBoVGNPWmVLa090aUJ2b05wd1V2c0E1S2gxZ1Jvdw?oc=5\n\nFull episode: https://open.spotify.com/episode/6CeP3UurKKz9XIIb1J6Km6\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Bloomberg.com, Reuters, Internazionale, 매일경제.\n\n#Shorts #France #LePen #Paris #FrenchPolitics"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-08T17:15:00+00:00"
+    },
+    {
+      "id": "reel_3",
+      "kind": "reel",
+      "story": 3,
+      "time": "17:30",
+      "assets": [
+        "story3_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇺🇦 Trilateral peace talks end without a breakthrough in Abu Dhabi\n\nTrilateral peace talks in Abu Dhabi have ended without a breakthrough, leaving the diplomatic track largely frozen. The only moving part is a massive prisoner exchange involving over a thousand individuals before December 14th.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: The Kyiv Independent, Українська правда, www.unian.info, RBC-Ukraine.\n\n#Ukraine #Russia #PeaceTalks #AbuDhabi #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇺🇦 Trilateral peace talks end without a breakthrough in Abu Dhabi\n\nTrilateral peace talks in Abu Dhabi have ended without a breakthrough, leaving the diplomatic track largely frozen. The only moving part is a massive prisoner exchange involving over a thousand individuals before December 14th.\n\n🎧 Full episode: https://open.spotify.com/episode/6CeP3UurKKz9XIIb1J6Km6\n\nAI-generated newscast about real news. Sources: The Kyiv Independent, Українська правда, www.unian.info, RBC-Ukraine.",
+        "tiktok": "Peace talks in Abu Dhabi end in a stalemate and a prisoner swap. Full episode: link in bio. AI-generated newscast about real news. Sources: The Kyiv Independent, Українська правда, www.unian.info, RBC-Ukraine. #Ukraine #Russia #PeaceTalks #AbuDhabi #EuroOnTheRocks",
+        "youtube_title": "Ukraine Peace Talks End Without Breakthrough In Abu Dhabi #Shorts",
+        "youtube_description": "Moscow and Kyiv agree to a prisoner swap of over a thousand people while diplomatic talks stall.\n\nFull episode: https://open.spotify.com/episode/6CeP3UurKKz9XIIb1J6Km6\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: The Kyiv Independent, Українська правда, www.unian.info, RBC-Ukraine.\n\n#Shorts #Ukraine #Russia #PeaceTalks #AbuDhabi"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-08T20:30:00+00:00"
+    }
+  ],
+  "files": {
+    "carousel_00_cover": "carousel_00_cover.png",
+    "carousel_01": "carousel_01_france.png",
+    "card_1": "story1_card_vertical.png",
+    "quote_1": "story1_quote_square.png",
+    "headline_1": "story1_headline_square.png",
+    "carousel_02": "carousel_02_eu.png",
+    "card_2": "story2_card_vertical.png",
+    "quote_2": "story2_quote_square.png",
+    "headline_2": "story2_headline_square.png",
+    "carousel_03": "carousel_03_ukraine.png",
+    "card_3": "story3_card_vertical.png",
+    "quote_3": "story3_quote_square.png",
+    "headline_3": "story3_headline_square.png",
+    "carousel_04": "carousel_04_markets.png",
+    "card_4": "story4_card_vertical.png",
+    "quote_4": "story4_quote_square.png",
+    "carousel_99_cta": "carousel_99_cta.png",
+    "reel_1": "story1_audiogram.mp4",
+    "reel_2": "story2_audiogram.mp4",
+    "reel_3": "story3_audiogram.mp4",
+    "headline_video_1": "story1_headline_video.mp4"
+  },
+  "hosted": true,
+  "drive_folder": "https://drive.google.com/drive/folders/1M5rKRUpygZjjQ-aZW183Goc8i5YULJ_w"
+}
