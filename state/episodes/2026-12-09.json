@@ -1,0 +1,453 @@
+{
+  "day": "2026-12-09",
+  "title": "Water Cannons in Tirana",
+  "spotify_url": "https://open.spotify.com/episode/0K0pHFHeZoCsOJJV40VP1Q",
+  "plan_source": "gemini",
+  "factcheck_status": "ok",
+  "factcheck_problems": [],
+  "stories": [
+    {
+      "country": "France",
+      "flag": "🇫🇷",
+      "kicker": "FRANCE",
+      "headline": "A budget pushed through without a vote, kept alive by Le Pen",
+      "dek": "Prime Minister Sébastien Lecornu used Article 49.3 to pass the social security bill, triggering two left-wing no-confidence motions.",
+      "stats": [
+        {
+          "value": "118",
+          "label": "France Unbowed signatures"
+        },
+        {
+          "value": "60",
+          "label": "Socialist signatures"
+        },
+        {
+          "value": "1.8%",
+          "label": "inflation rise for pensions"
+        }
+      ],
+      "quote_sentences": [
+        27,
+        27
+      ],
+      "clip_sentences": [
+        22,
+        23
+      ],
+      "outlets": [
+        "The Local France",
+        "Al Jazeera",
+        "chinadailyhk",
+        "AOL.co.uk"
+      ],
+      "hashtags": [
+        "#France",
+        "#Lecornu",
+        "#Article493",
+        "#FrenchPolitics"
+      ],
+      "blurb": "Prime Minister Sébastien Lecornu bypassed parliament using Article 49.3 to ram through the 2027 social security bill, surviving solely because Marine Le Pen refuses to topple him. To ease the pain, pensions will rise fully with inflation by about 1.8 percent in January. It is one way to run a republic, provided you define running as barely standing.",
+      "tiktok_line": "France passes a budget nobody voted for, kept alive by Marine Le Pen.",
+      "youtube_title": "France Pushes Budget by Decree as Lecornu Survives",
+      "id": 1,
+      "quote": "So Lecornu survives, and France gets a budget nobody voted for, which is one way of running a democracy.",
+      "clip_text": "Speaking of France, yesterday was the day the budget finally stopped being a debate and became a constitutional weapon. Prime Minister Sebastien Lecornu invoked article forty nine point three to force the first part of the twenty twenty seven social security bill through the National Assembly without a vote.",
+      "press": {
+        "title": "French PM forces social security bill through parliament without vote",
+        "outlet": "AOL.co.uk",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUHl3X2xoeUNSRlBoYzJlcjloUGMyaGFLT1U2bWtsQVVhdXBGNWZZOUJvQVVIa2NTazRGSHh3RHNpa1IwdWdjYzlFRXNVR3BJWnRnSmstNFQ4UzFOSHRvSjN2Z2xuZG5KMk5udUktczViS0hJb3I4elJVbXlDZlFCbTI2bHM?oc=5",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "country": "Albania",
+      "flag": "🇦🇱",
+      "kicker": "ALBANIA",
+      "headline": "Water cannons in Tirana meet the European Union's accession timetable",
+      "dek": "Protesters clashed with riot police in Tirana on December 8, leaving seven injured and twenty arrested amid ongoing anti-corruption demonstrations.",
+      "stats": [
+        {
+          "value": "6",
+          "label": "protesters injured"
+        },
+        {
+          "value": "1",
+          "label": "police officer injured"
+        },
+        {
+          "value": "20",
+          "label": "demonstrators arrested"
+        }
+      ],
+      "quote_sentences": [
+        13,
+        13
+      ],
+      "clip_sentences": [
+        8,
+        11
+      ],
+      "outlets": [
+        "The Manila Times",
+        "UA.NEWS"
+      ],
+      "hashtags": [
+        "#Albania",
+        "#Tirana",
+        "#EdiRama",
+        "#EUEnlargement"
+      ],
+      "blurb": "Demonstrations in Tirana escalated into street battles on December 8, with riot police firing water cannon and tear gas while twenty protesters were arrested. The crowds demand the resignation of Prime Minister Edi Rama, while Brussels responds that it is following the situation closely. Tirana wants dignity, but the Commission already printed the timetable.",
+      "tiktok_line": "Tirana erupts in tear gas while Brussels checks its accession calendar.",
+      "youtube_title": "Water Cannons and Clashes in Tirana Over Government Corruption",
+      "id": 2,
+      "quote": "Tirana wants dignity, Brussels wants a timetable.",
+      "clip_text": "Now, here is the part that should interest everyone who follows the enlargement story. The European Commission said on Monday that it is following the situation closely, which is Brussels for we have no idea what to do. Albania is supposed to join the European Union in twenty twenty nine, and the Commission wants dialogue between the demonstrators and the government they are trying to throw out. Dialogue is a lovely word.",
+      "press": {
+        "title": "WATCH: 7 hurt as Albanian police, anti-govt protesters clash",
+        "outlet": "The Manila Times",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd3NXMHllRHNfQ2JpUWpKck5UalB2WTkyYTVQSWFDYmRwNzEwTTVTWkVGUTlLZVNHcHUzNWZpM3B1X0ZYS0hYZzgyT2RFbzg5MkFnc0lkc0JqZE13WXdFbGE4dTF6YnBuNFJwZG90Z2NPaUJwc1VlaXVUTDRtN1NaRkhMd3F6cm5oWVJPVnhnVktraHNDUndfclU1dmNpeUZxcldMdU92RUpOMUxuY1lXM0dR0gG3AUFVX3lxTE9IRTRKZWk4b0Rhc1A1d2NjU2J0aHluUjNwano3cFduVENhUjJfLVAzMWMyTXBhVzQ5QnN0aUM2V3B6bjVJV1N3WUZlR3p3N3NubFFNVE1sU2tXWm1vcVB4UExzZDdWRjNMT0JsUjRjZ3V2b2RrOWI0Nk9YTnRkS1lULTQxbHFXX1N2R0pGMUJPWjBxME5tbkJKVzNlcUVlUWtrQUppTTdDYWwwX05zVVlBWUNPSm9IMA?oc=5",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "country": "European Union",
+      "flag": "🇪🇺",
+      "kicker": "EU",
+      "headline": "Civic freedoms shrink across the bloc as monitor downgrades key nations",
+      "dek": "The Civicus Monitor found that only ten EU member states retain an open civic freedoms rating, while five are now obstructed.",
+      "stats": [
+        {
+          "value": "10",
+          "label": "EU states rated open"
+        },
+        {
+          "value": "12",
+          "label": "states rated narrowed"
+        },
+        {
+          "value": "5",
+          "label": "states rated obstructed"
+        }
+      ],
+      "quote_sentences": [
+        21,
+        21
+      ],
+      "clip_sentences": [
+        14,
+        15
+      ],
+      "outlets": [
+        "Civicus Monitor",
+        "Portugal Resident",
+        "Taipei Times",
+        "vijesti.me"
+      ],
+      "hashtags": [
+        "#CivicFreedoms",
+        "#Civicus",
+        "#EuropeanUnion",
+        "#CivilRights"
+      ],
+      "blurb": "A new Civicus Monitor report reveals that more than half of EU residents live in countries where the right to protest and organise is significantly restricted. Only ten member states remain rated as open, with France, Germany, and Italy relegated to the obstructed category. The union that lectures candidates on democratic standards is running short of them at home.",
+      "tiktok_line": "More than half the EU lives under restricted civic freedoms.",
+      "youtube_title": "EU Civic Freedoms Plunge as Major Member States Downgraded",
+      "id": 3,
+      "quote": "So the club that tells Albania to behave is itself drifting into the obstructed column.",
+      "clip_text": "And before anyone in Brussels feels too comfortable lecturing Tirana, a new report landed this week that should have made a few ambassadors choke on their coffee. The Civicus Monitor, which tracks civic freedoms in nearly two hundred countries, says more than half of the people living in the European Union now live in countries where the right to protest, to speak freely, and to organise is significantly restricted.",
+      "press": null
+    },
+    {
+      "country": "Serbia",
+      "flag": "🇷🇸",
+      "kicker": "SERBIA",
+      "headline": "The EPP suspends Vucic's party only after it loses power",
+      "dek": "The European People's Party voted unanimously to suspend Serbia's SNS for one year following its October election defeat.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "year suspension duration"
+        },
+        {
+          "value": "14",
+          "label": "years in power ended"
+        }
+      ],
+      "quote_sentences": [
+        50,
+        50
+      ],
+      "clip_sentences": [
+        43,
+        45
+      ],
+      "outlets": [
+        "Euronews.com",
+        "The New Union Post",
+        "European Western Balkans",
+        "Table.Briefings"
+      ],
+      "hashtags": [
+        "#Serbia",
+        "#EPP",
+        "#SNS",
+        "#Belgrade"
+      ],
+      "blurb": "The European People's Party voted unanimously on Tuesday to suspend Aleksandar Vucic's Serbian Progressive Party for twelve months. The decision follows the SNS losing the October 25 parliamentary election to a student-backed coalition after fourteen years in control. It turns out Brussels finds your authoritarian habits unacceptable right after voters do.",
+      "tiktok_line": "The EPP suspended Serbia's ruling party—right after it lost the election.",
+      "youtube_title": "Centre-Right EPP Suspends Serbia's SNS After Election Defeat",
+      "id": 4,
+      "quote": "A party that spent a decade being courted by Brussels is now being told to report monthly like a pupil on probation, and the lesson for every other leader watching is that the family expels you only after you have already lost the election.",
+      "clip_text": "Meanwhile, in Brussels, the centre right has finally done something it spent more than a year avoiding. On Tuesday the European People's Party voted unanimously to suspend the Serbian Progressive Party, the party of former president Aleksandar Vucic, from its ranks for a year. The SNS has been an associate member since twenty sixteen, and it lost the parliamentary election on the twenty fifth of October to a student backed list, ending fourteen years in power.",
+      "press": {
+        "title": "Serbia: Post-Vucic presidential election campaign lacks the spark and buzz of the recent general election",
+        "outlet": "DW.com",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb1RJQ2VORjdRbm04NUtCSEVrcXY2MVU3aTRrYlE1YjgzandUcXg4WGFrRVllOGVFdDBvRXpTWEVlaXNwS2I4WC1tRXFlaXJEVjVHZFpJc1NYLTNBRVJVdTJWajRYOV8tTlB0SEpqaUhNZjVDaTRpaUw5YzN4VXVPX3RPZVptSHgycUkwSVdtdTZySllFTFVN0gGXAUFVX3lxTE1oWnQtdWV6WlMwX0d2NFJTZWFQemJwQTJVSG5ycU9vLWQzTEF5UjlSYmdrcFVpNnh1eEFUQTU4OFJZSERYLTh0S0RXdDhvMlFqY3FfaG85c25mQlA4LWVlVWVYNXpxd0dweEtsWVhoMzE4Q1V5UkNQZ2FxUTlreFhjejJYU2ZRY0g5NDVHbWRtLUFsZlhBRUk?oc=5",
+        "date": "2026-12-08"
+      }
+    }
+  ],
+  "clips": {
+    "1": {
+      "file": "story1_audiogram.mp4",
+      "start": 192.47,
+      "end": 211.23,
+      "seconds": 18.8,
+      "aligned": true
+    },
+    "2": {
+      "file": "story2_audiogram.mp4",
+      "start": 79.35,
+      "end": 104.27,
+      "seconds": 24.9,
+      "aligned": true
+    },
+    "3": {
+      "file": "story3_audiogram.mp4",
+      "start": 119.73,
+      "end": 145.95,
+      "seconds": 26.2,
+      "aligned": true
+    },
+    "headline_4": {
+      "file": "story4_headline_video.mp4",
+      "start": 444.29,
+      "end": 459.51,
+      "seconds": 15.2,
+      "aligned": true
+    }
+  },
+  "posts": [
+    {
+      "id": "reel_1",
+      "kind": "reel",
+      "story": 1,
+      "time": "09:00",
+      "assets": [
+        "story1_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇫🇷 A budget pushed through without a vote, kept alive by Le Pen\n\nPrime Minister Sébastien Lecornu bypassed parliament using Article 49.3 to ram through the 2027 social security bill, surviving solely because Marine Le Pen refuses to topple him. To ease the pain, pensions will rise fully with inflation by about 1.8 percent in January. It is one way to run a republic, provided you define running as barely standing.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: The Local France, Al Jazeera, chinadailyhk, AOL.co.uk.\n\n#France #Lecornu #Article493 #FrenchPolitics #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇫🇷 A budget pushed through without a vote, kept alive by Le Pen\n\nPrime Minister Sébastien Lecornu bypassed parliament using Article 49.3 to ram through the 2027 social security bill, surviving solely because Marine Le Pen refuses to topple him. To ease the pain, pensions will rise fully with inflation by about 1.8 percent in January. It is one way to run a republic, provided you define running as barely standing.\n\n🎧 Full episode: https://open.spotify.com/episode/0K0pHFHeZoCsOJJV40VP1Q\n\nAI-generated newscast about real news. Sources: The Local France, Al Jazeera, chinadailyhk, AOL.co.uk.",
+        "tiktok": "France passes a budget nobody voted for, kept alive by Marine Le Pen. Full episode: link in bio. AI-generated newscast about real news. Sources: The Local France, Al Jazeera, chinadailyhk, AOL.co.uk. #France #Lecornu #Article493 #FrenchPolitics #EuroOnTheRocks",
+        "youtube_title": "France Pushes Budget by Decree as Lecornu Survives #Shorts",
+        "youtube_description": "Prime Minister Sébastien Lecornu used Article 49.3 to pass the social security bill, triggering two left-wing no-confidence motions.\n\nFull episode: https://open.spotify.com/episode/0K0pHFHeZoCsOJJV40VP1Q\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: The Local France, Al Jazeera, chinadailyhk, AOL.co.uk.\n\n#Shorts #France #Lecornu #Article493 #FrenchPolitics"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-09T12:00:00+00:00"
+    },
+    {
+      "id": "carousel",
+      "kind": "carousel",
+      "story": null,
+      "time": "10:45",
+      "assets": [
+        "carousel_00_cover.png",
+        "carousel_01_france.png",
+        "carousel_02_albania.png",
+        "carousel_03_eu.png",
+        "carousel_04_serbia.png",
+        "carousel_99_cta.png"
+      ],
+      "caption": {
+        "instagram": "Tear gas in Tirana, decrees in Paris, and Brussels grading its own freedoms. ⬅️ Swipe for today in Europe.\n\n1. 🇫🇷 A budget pushed through without a vote, kept alive by Le Pen\n2. 🇦🇱 Water cannons in Tirana meet the European Union's accession timetable\n3. 🇪🇺 Civic freedoms shrink across the bloc as monitor downgrades key nations\n4. 🇷🇸 The EPP suspends Vucic's party only after it loses power\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: AOL.co.uk, Al Jazeera, Civicus Monitor, Euronews.com, European Western Balkans, Portugal Resident, Table.Briefings, Taipei Times, The Local France, The Manila Times, The New Union Post, UA.NEWS, chinadailyhk, vijesti.me.\n\n#France #Lecornu #Albania #Tirana #CivicFreedoms #Civicus #Serbia #EPP #EuroOnTheRocks #Europe",
+        "facebook": "Water Cannons in Tirana: Albanian streets burn. France decrees. Brussels restricts. Belgrade sidelined.\n\n🇫🇷 Prime Minister Sébastien Lecornu used Article 49.3 to pass the social security bill, triggering two left-wing no-confidence motions.\n🇦🇱 Protesters clashed with riot police in Tirana on December 8, leaving seven injured and twenty arrested amid ongoing anti-corruption demonstrations.\n🇪🇺 The Civicus Monitor found that only ten EU member states retain an open civic freedoms rating, while five are now obstructed.\n🇷🇸 The European People's Party voted unanimously to suspend Serbia's SNS for one year following its October election defeat.\n\n🎧 Listen: https://open.spotify.com/episode/0K0pHFHeZoCsOJJV40VP1Q\n\nAI-generated newscast about real news. Sources: AOL.co.uk, Al Jazeera, Civicus Monitor, Euronews.com, European Western Balkans, Portugal Resident, Table.Briefings, Taipei Times, The Local France, The Manila Times, The New Union Post, UA.NEWS, chinadailyhk, vijesti.me."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-09T13:45:00+00:00"
+    },
+    {
+      "id": "reel_2",
+      "kind": "reel",
+      "story": 2,
+      "time": "12:00",
+      "assets": [
+        "story2_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇦🇱 Water cannons in Tirana meet the European Union's accession timetable\n\nDemonstrations in Tirana escalated into street battles on December 8, with riot police firing water cannon and tear gas while twenty protesters were arrested. The crowds demand the resignation of Prime Minister Edi Rama, while Brussels responds that it is following the situation closely. Tirana wants dignity, but the Commission already printed the timetable.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: The Manila Times, UA.NEWS.\n\n#Albania #Tirana #EdiRama #EUEnlargement #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇦🇱 Water cannons in Tirana meet the European Union's accession timetable\n\nDemonstrations in Tirana escalated into street battles on December 8, with riot police firing water cannon and tear gas while twenty protesters were arrested. The crowds demand the resignation of Prime Minister Edi Rama, while Brussels responds that it is following the situation closely. Tirana wants dignity, but the Commission already printed the timetable.\n\n🎧 Full episode: https://open.spotify.com/episode/0K0pHFHeZoCsOJJV40VP1Q\n\nAI-generated newscast about real news. Sources: The Manila Times, UA.NEWS.",
+        "tiktok": "Tirana erupts in tear gas while Brussels checks its accession calendar. Full episode: link in bio. AI-generated newscast about real news. Sources: The Manila Times, UA.NEWS. #Albania #Tirana #EdiRama #EUEnlargement #EuroOnTheRocks",
+        "youtube_title": "Water Cannons and Clashes in Tirana Over Government Corruption #Shorts",
+        "youtube_description": "Protesters clashed with riot police in Tirana on December 8, leaving seven injured and twenty arrested amid ongoing anti-corruption demonstrations.\n\nFull episode: https://open.spotify.com/episode/0K0pHFHeZoCsOJJV40VP1Q\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: The Manila Times, UA.NEWS.\n\n#Shorts #Albania #Tirana #EdiRama #EUEnlargement"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-09T15:00:00+00:00"
+    },
+    {
+      "id": "headline_4",
+      "kind": "video",
+      "story": 4,
+      "time": "14:15",
+      "assets": [
+        "story4_headline_video.mp4"
+      ],
+      "caption": {
+        "instagram": "🇷🇸 The EPP suspended Serbia's ruling party—right after it lost the election.\n\nThe European People's Party voted unanimously to suspend Serbia's SNS for one year following its October election defeat.\n\n🎧 Full episode on Spotify, link in bio.\n\nHeadline: DW.com. AI-generated newscast about real news. Sources: Euronews.com, The New Union Post, European Western Balkans, Table.Briefings.\n\n#Serbia #EPP #SNS #Belgrade #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇷🇸 The EPP suspended Serbia's ruling party—right after it lost the election.\n\n“Serbia: Post-Vucic presidential election campaign lacks the spark and buzz of the recent general election” (DW.com): https://news.google.com/rss/articles/CBMilwFBVV95cUxQb1RJQ2VORjdRbm04NUtCSEVrcXY2MVU3aTRrYlE1YjgzandUcXg4WGFrRVllOGVFdDBvRXpTWEVlaXNwS2I4WC1tRXFlaXJEVjVHZFpJc1NYLTNBRVJVdTJWajRYOV8tTlB0SEpqaUhNZjVDaTRpaUw5YzN4VXVPX3RPZVptSHgycUkwSVdtdTZySllFTFVN0gGXAUFVX3lxTE1oWnQtdWV6WlMwX0d2NFJTZWFQemJwQTJVSG5ycU9vLWQzTEF5UjlSYmdrcFVpNnh1eEFUQTU4OFJZSERYLTh0S0RXdDhvMlFqY3FfaG85c25mQlA4LWVlVWVYNXpxd0dweEtsWVhoMzE4Q1V5UkNQZ2FxUTlreFhjejJYU2ZRY0g5NDVHbWRtLUFsZlhBRUk?oc=5\n\nThe European People's Party voted unanimously to suspend Serbia's SNS for one year following its October election defeat.\n\n🎧 https://open.spotify.com/episode/0K0pHFHeZoCsOJJV40VP1Q\n\nAI-generated newscast about real news. Sources: Euronews.com, The New Union Post, European Western Balkans, Table.Briefings.",
+        "tiktok": "The EPP suspended Serbia's ruling party—right after it lost the election. Headline: DW.com. Full episode: link in bio. AI-generated newscast about real news. Sources: Euronews.com, The New Union Post, European Western Balkans, Table.Briefings. #Serbia #EPP #SNS #Belgrade #EuroOnTheRocks",
+        "youtube_title": "The EPP suspended Serbia's ruling party—right after it lost the election. #Shorts",
+        "youtube_description": "The European People's Party voted unanimously to suspend Serbia's SNS for one year following its October election defeat.\n\nHeadline shown: “Serbia: Post-Vucic presidential election campaign lacks the spark and buzz of the recent general election” (DW.com) https://news.google.com/rss/articles/CBMilwFBVV95cUxQb1RJQ2VORjdRbm04NUtCSEVrcXY2MVU3aTRrYlE1YjgzandUcXg4WGFrRVllOGVFdDBvRXpTWEVlaXNwS2I4WC1tRXFlaXJEVjVHZFpJc1NYLTNBRVJVdTJWajRYOV8tTlB0SEpqaUhNZjVDaTRpaUw5YzN4VXVPX3RPZVptSHgycUkwSVdtdTZySllFTFVN0gGXAUFVX3lxTE1oWnQtdWV6WlMwX0d2NFJTZWFQemJwQTJVSG5ycU9vLWQzTEF5UjlSYmdrcFVpNnh1eEFUQTU4OFJZSERYLTh0S0RXdDhvMlFqY3FfaG85c25mQlA4LWVlVWVYNXpxd0dweEtsWVhoMzE4Q1V5UkNQZ2FxUTlreFhjejJYU2ZRY0g5NDVHbWRtLUFsZlhBRUk?oc=5\n\nFull episode: https://open.spotify.com/episode/0K0pHFHeZoCsOJJV40VP1Q\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Euronews.com, The New Union Post, European Western Balkans, Table.Briefings.\n\n#Shorts #Serbia #EPP #SNS #Belgrade"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-09T17:15:00+00:00"
+    },
+    {
+      "id": "reel_3",
+      "kind": "reel",
+      "story": 3,
+      "time": "17:30",
+      "assets": [
+        "story3_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇪🇺 Civic freedoms shrink across the bloc as monitor downgrades key nations\n\nA new Civicus Monitor report reveals that more than half of EU residents live in countries where the right to protest and organise is significantly restricted. Only ten member states remain rated as open, with France, Germany, and Italy relegated to the obstructed category. The union that lectures candidates on democratic standards is running short of them at home.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Civicus Monitor, Portugal Resident, Taipei Times, vijesti.me.\n\n#CivicFreedoms #Civicus #EuropeanUnion #CivilRights #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇪🇺 Civic freedoms shrink across the bloc as monitor downgrades key nations\n\nA new Civicus Monitor report reveals that more than half of EU residents live in countries where the right to protest and organise is significantly restricted. Only ten member states remain rated as open, with France, Germany, and Italy relegated to the obstructed category. The union that lectures candidates on democratic standards is running short of them at home.\n\n🎧 Full episode: https://open.spotify.com/episode/0K0pHFHeZoCsOJJV40VP1Q\n\nAI-generated newscast about real news. Sources: Civicus Monitor, Portugal Resident, Taipei Times, vijesti.me.",
+        "tiktok": "More than half the EU lives under restricted civic freedoms. Full episode: link in bio. AI-generated newscast about real news. Sources: Civicus Monitor, Portugal Resident, Taipei Times, vijesti.me. #CivicFreedoms #Civicus #EuropeanUnion #CivilRights #EuroOnTheRocks",
+        "youtube_title": "EU Civic Freedoms Plunge as Major Member States Downgraded #Shorts",
+        "youtube_description": "The Civicus Monitor found that only ten EU member states retain an open civic freedoms rating, while five are now obstructed.\n\nFull episode: https://open.spotify.com/episode/0K0pHFHeZoCsOJJV40VP1Q\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Civicus Monitor, Portugal Resident, Taipei Times, vijesti.me.\n\n#Shorts #CivicFreedoms #Civicus #EuropeanUnion #CivilRights"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-09T20:30:00+00:00"
+    }
+  ],
+  "files": {
+    "carousel_00_cover": "carousel_00_cover.png",
+    "carousel_01": "carousel_01_france.png",
+    "card_1": "story1_card_vertical.png",
+    "quote_1": "story1_quote_square.png",
+    "headline_1": "story1_headline_square.png",
+    "carousel_02": "carousel_02_albania.png",
+    "card_2": "story2_card_vertical.png",
+    "quote_2": "story2_quote_square.png",
+    "headline_2": "story2_headline_square.png",
+    "carousel_03": "carousel_03_eu.png",
+    "card_3": "story3_card_vertical.png",
+    "quote_3": "story3_quote_square.png",
+    "carousel_04": "carousel_04_serbia.png",
+    "card_4": "story4_card_vertical.png",
+    "quote_4": "story4_quote_square.png",
+    "headline_4": "story4_headline_square.png",
+    "carousel_99_cta": "carousel_99_cta.png",
+    "reel_1": "story1_audiogram.mp4",
+    "reel_2": "story2_audiogram.mp4",
+    "reel_3": "story3_audiogram.mp4",
+    "headline_video_4": "story4_headline_video.mp4"
+  },
+  "hosted": true,
+  "drive_folder": "https://drive.google.com/drive/folders/1OnGXIq85lEVdy7nC-LmgciuNwp-T_vXh"
+}
