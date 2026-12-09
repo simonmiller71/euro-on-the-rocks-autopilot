@@ -305,12 +305,18 @@
       },
       "platforms": {
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 1,
+          "id": "17920316484514356",
+          "at": "2026-12-09T14:00:51.894505+00:00",
+          "link": "https://www.instagram.com/p/DguvtnAl9Ie/"
         },
         "facebook": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 1,
+          "id": "1537853982738883_122111058639562549",
+          "at": "2026-12-09T14:00:51.894505+00:00",
+          "link": "https://www.facebook.com/1537853982738883_122111058639562549"
         }
       },
       "review": {
