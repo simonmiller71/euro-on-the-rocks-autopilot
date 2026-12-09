@@ -12,7 +12,7 @@ Pack: https://drive.google.com/drive/folders/1OnGXIq85lEVdy7nC-LmgciuNwp-T_vXh
 | 2026-12-09T13:45 | carousel | done ([view](https://www.instagram.com/p/DguvtnAl9Ie/)) | done ([view](https://www.facebook.com/1537853982738883_122111058639562549)) | - | - |
 | 2026-12-09T15:00 | reel_2 | done: reel upload: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError" | done ([view](https://www.facebook.com/1157083103395578)) | done ([view](https://youtube.com/shorts/8VcOQGni7uI)) | disabled |
 | 2026-12-09T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/DgvGskEKZPJ/)) | done ([view](https://www.facebook.com/1026199277205681)) | done ([view](https://youtube.com/shorts/QJpqZdSRERM)) | disabled |
-| 2026-12-09T20:30 | reel_3 | pending | pending | pending | disabled |
+| 2026-12-09T20:30 | reel_3 | done ([view](https://www.instagram.com/reel/DgvdgChOUio/)) | done ([view](https://www.facebook.com/1060830583709881)) | done ([view](https://youtube.com/shorts/OWRL_9hqbTM)) | disabled |
 
 ## 2026-12-08 · The Lifeline Le Pen Threw
 
