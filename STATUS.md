@@ -12,7 +12,7 @@ Pack: https://drive.google.com/drive/folders/1wrgAcSmADW93TqDuykX0lIZDhPM-oB5U
 | 2026-12-10T13:45 | carousel | done ([view](https://www.instagram.com/p/DgxUvYPDi-q/)) | done ([view](https://www.facebook.com/1537853982738883_122111469903562549)) | - | - |
 | 2026-12-10T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/Dgxb7_eRnke/)) | done ([view](https://www.facebook.com/1156635476978482)) | done ([view](https://youtube.com/shorts/QbvOnXEBKjI)) | disabled |
 | 2026-12-10T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/DgxsEkVsZlO/)) | done ([view](https://www.facebook.com/1613039500577913)) | done ([view](https://youtube.com/shorts/kHUhbWTYg-s)) | disabled |
-| 2026-12-10T20:30 | reel_3 | pending | pending | pending | disabled |
+| 2026-12-10T20:30 | reel_3 | done ([view](https://www.instagram.com/reel/DgyChtxiANn/)) | done ([view](https://www.facebook.com/1524476106229556)) | done ([view](https://youtube.com/shorts/2AE1pEzzIVQ)) | disabled |
 
 ## 2026-12-09 · Water Cannons in Tirana
 
