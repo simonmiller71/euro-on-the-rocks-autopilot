@@ -2,6 +2,18 @@
 
 Updated automatically after every run.
 
+## 2026-12-10 · The Rebate Rebellion
+
+Pack: https://drive.google.com/drive/folders/1wrgAcSmADW93TqDuykX0lIZDhPM-oB5U
+
+| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
+|---|---|---|---|---|---|
+| 2026-12-10T12:00 | reel_1 | pending | pending | pending | disabled |
+| 2026-12-10T13:45 | carousel | pending | pending | - | - |
+| 2026-12-10T15:00 | reel_2 | pending | pending | pending | disabled |
+| 2026-12-10T17:15 | headline_4 | pending | pending | pending | disabled |
+| 2026-12-10T20:30 | reel_3 | pending | pending | pending | disabled |
+
 ## 2026-12-09 · Water Cannons in Tirana
 
 Pack: https://drive.google.com/drive/folders/1OnGXIq85lEVdy7nC-LmgciuNwp-T_vXh
@@ -73,15 +85,3 @@ Pack: https://drive.google.com/drive/folders/10l5goDZ7h5FDd8rCg78eEzrr3A4KtnoF
 | 2026-12-04T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/Dgh_rxVBqmO/)) | done ([view](https://www.facebook.com/1082630614798264)) | done ([view](https://youtube.com/shorts/uZcka_uoig4)) | disabled |
 | 2026-12-04T17:15 | headline_1 | done ([view](https://www.instagram.com/reel/DgiPtsyxcIL/)) | done ([view](https://www.facebook.com/1627322762066237)) | skipped (too late) | disabled |
 | 2026-12-04T20:30 | reel_3 | done ([view](https://www.instagram.com/reel/DgikXjdhg4v/)) | done ([view](https://www.facebook.com/4786989011588058)) | done ([view](https://youtube.com/shorts/zRTgk0IvtUQ)) | disabled |
-
-## 2026-12-03 · The Wiretappers of Warsaw
-
-Pack: https://drive.google.com/drive/folders/1Y-tRpZLXV-_QPG58OaTVpPG0GLrn28DI
-
-| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
-|---|---|---|---|---|---|
-| 2026-12-03T17:59 | carousel | error: media files missing | error: media files missing | - | - |
-| 2026-12-03T18:59 | headline_3 | done ([view](https://www.instagram.com/p/Dgf2g1jj-Ta/)) | done ([view](https://www.facebook.com/122106354387562549)) | - | - |
-| 2026-12-03T15:59 | reel_1 | done ([view](https://www.instagram.com/reel/Dgfhl3lB-GF/)) | done ([view](https://www.facebook.com/1143742825201104)) | skipped (too late) | disabled |
-| 2026-12-03T19:59 | quote_2 | done ([view](https://www.instagram.com/p/Dgf8Bqjmwrl/)) | done ([view](https://www.facebook.com/122106389565562549)) | - | - |
-| 2026-12-03T16:59 | reel_2 | done ([view](https://www.instagram.com/reel/Dgfoy7-zjlb/)) | done ([view](https://www.facebook.com/1171205488943011)) | done ([view](https://youtube.com/shorts/62eHChZ4Hlw)) | disabled |

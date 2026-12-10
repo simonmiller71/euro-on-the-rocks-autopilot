@@ -1,0 +1,440 @@
+{
+  "day": "2026-12-10",
+  "title": "The Rebate Rebellion",
+  "spotify_url": "https://open.spotify.com/episode/3LaICXWia8CwxohaT0IfWa",
+  "plan_source": "gemini",
+  "factcheck_status": "ok",
+  "factcheck_problems": [],
+  "stories": [
+    {
+      "country": "France",
+      "flag": "🇫🇷",
+      "kicker": "FRANCE",
+      "headline": "French government survives censure votes as Le Pen skips the brawl.",
+      "dek": "Prime Minister Sebastien Lecornu survived two censure motions after the National Rally declined to join the left.",
+      "stats": [
+        {
+          "value": "49.3",
+          "label": "Article used"
+        },
+        {
+          "value": "193",
+          "label": "Left votes"
+        },
+        {
+          "value": "288",
+          "label": "Needed majority"
+        }
+      ],
+      "quote_sentences": [
+        28,
+        28
+      ],
+      "clip_sentences": [
+        24,
+        25
+      ],
+      "outlets": [
+        "Le Monde.fr",
+        "chinadailyhk",
+        "Reuters",
+        "Le Temps"
+      ],
+      "hashtags": [
+        "#France",
+        "#FrenchPolitics",
+        "#NationalAssembly"
+      ],
+      "blurb": "Governing without a majority means paying the price in public every week. Prime Minister Sebastien Lecornu pushed the social security budget through via Article 49.3, triggering two censure motions. But Marine Le Pen's National Rally sat this one out, leaving the left short of the absolute majority.",
+      "tiktok_line": "France is governed by a PM who can't pass a law and can't be sacked either.",
+      "youtube_title": "French Government Survives Censure Votes After Le Pen Sits Out",
+      "id": 1,
+      "quote": "The arithmetic, however, is where the comedy lives.",
+      "clip_text": "Meanwhile in Paris, the French government is discovering that the price of governing without a majority is paid weekly, in public. On Tuesday, Prime Minister Sebastien Lecornu invoked Article forty nine point three of the constitution to push the first part of the twenty twenty seven social security budget through the National Assembly without a vote.",
+      "press": null
+    },
+    {
+      "country": "Belgium",
+      "flag": "🇧🇪",
+      "kicker": "BELGIUM",
+      "headline": "Belgian air traffic controllers open a month-long Christmas strike window.",
+      "dek": "A strike window runs until January ninth, with unions threatening walkouts before the twentieth to spare the holidays.",
+      "stats": [
+        {
+          "value": "404",
+          "label": "Cancelled flights last time"
+        },
+        {
+          "value": "50k+",
+          "label": "Stranded passengers"
+        }
+      ],
+      "quote_sentences": [
+        48,
+        48
+      ],
+      "clip_sentences": [
+        44,
+        45
+      ],
+      "outlets": [
+        "Travelling for Business",
+        "Travel Tourister"
+      ],
+      "hashtags": [
+        "#Belgium",
+        "#Brussels",
+        "#ChristmasTravel",
+        "#Strike"
+      ],
+      "blurb": "If you are flying anywhere in Europe this Christmas, leave early and bring a book. The Belgian air traffic controllers opened their strike window on December ninth, threatening a repeat of last month's travel chaos.",
+      "tiktok_line": "Keep your rebates close and your boarding passes closer this Christmas.",
+      "youtube_title": "Belgian Air Traffic Controllers Open Month-Long Strike Window",
+      "id": 2,
+      "quote": "One quiet day does not mean a quiet month.",
+      "clip_text": "The Belgian air traffic controllers' strike window opened on Wednesday, the ninth of December, and runs until the ninth of January. Two unions filed the notice in late November, no specific strike day has been set, and the unions say they would rather act before the twentieth of December so the Christmas holidays are spared.",
+      "press": {
+        "title": "Belgian air traffic strike threat opens tomorrow",
+        "outlet": "Travelling for Business",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN2g1cU1oWXdFLWNoU2w1bUNKYlZZQm1nVG9NMVpLNVpsT3pidGtYQXkzY2FCZklsWHpSLVU0aC1jNDFpU2tvUlJzNWxOcTE5S0R0a2dZSHZBT0RUTXlSMzllVG5uUkJjWXdxamFMX1FMZzUzbVNtMmg2bG85RnFFcA?oc=5",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "country": "EU",
+      "flag": "🇪🇺",
+      "kicker": "EU BUDGET",
+      "headline": "Twenty-seven governments argue over money that does not yet exist.",
+      "dek": "Antonio Costa unveils his new budget compromise proposal on Friday, facing immediate pushback from net contributors.",
+      "stats": [
+        {
+          "value": "27",
+          "label": "Governments"
+        },
+        {
+          "value": "225B",
+          "label": "Proposed cuts"
+        }
+      ],
+      "quote_sentences": [
+        17,
+        17
+      ],
+      "clip_sentences": [
+        1,
+        3
+      ],
+      "outlets": [
+        "EUobserver",
+        "Tax Foundation",
+        "Agence Europe",
+        "Eurasia Review"
+      ],
+      "hashtags": [
+        "#EU",
+        "#Brussels",
+        "#EUBudget",
+        "#AntonioCosta"
+      ],
+      "blurb": "Brussels is having one of its favourite weeks, arguing about the long-term budget for 2028 to 2034. Council President Antonio Costa is trying to satisfy everyone, which usually means satisfying no one and annoying them all equally.",
+      "tiktok_line": "Twenty-seven governments arguing about money that does not yet exist.",
+      "youtube_title": "EU Prepares For New Budget Clash As Antonio Costa Unveils Box",
+      "id": 3,
+      "quote": "Costa, to his credit, is trying to satisfy everyone, which in Brussels usually means satisfying no one and annoying them all equally.",
+      "clip_text": "It is Thursday, the tenth of December, and Brussels is having one of its favourite weeks, the week when twenty seven governments argue about money that does not yet exist. The money is the long term budget for twenty twenty eight to twenty thirty four, and the man holding the pen is Antonio Costa, president of the European Council. Tomorrow, Friday the eleventh, he unveils his new compromise proposal, the so called negotiating box.",
+      "press": {
+        "title": "Costa Floats Dropping ETS Tax From New EU Budget",
+        "outlet": "Eurasia Review",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQam1MUlZMQzhBeGlEcVdOeXVjamZ6U1pfN0tqSDZBWGlPMWs5UWotdkJtVTZnbFdIdUg5dWxUVFY1SzJvbzZ3bl9ydU9zZWcwbnljT21ydHlnanEtUGM4akUweWVaQ1BPUDE0RjhMWkRyOHRCSHFyUjFoWms4a0pDdUNCVENzc0VTMHZLMWRWUUs4Zw?oc=5",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "country": "Ukraine",
+      "flag": "🇺🇦",
+      "kicker": "DIPLOMACY",
+      "headline": "Ukraine, US and European partners align positions on technical planning.",
+      "dek": "Military and technical teams met in Brussels from December ninth to eleventh to discuss future peace talks and security guarantees.",
+      "stats": [
+        {
+          "value": "1000+",
+          "label": "Prisoner exchange"
+        }
+      ],
+      "quote_sentences": [
+        39,
+        39
+      ],
+      "clip_sentences": [
+        34,
+        35
+      ],
+      "outlets": [
+        "POLITICO.eu",
+        "Anadolu Ajansı",
+        "Radio Free Europe/Radio Liberty",
+        "Al Jazeera"
+      ],
+      "hashtags": [
+        "#Ukraine",
+        "#Brussels",
+        "#Diplomacy",
+        "#PeaceTalks"
+      ],
+      "blurb": "Europe is planning the guarantees for a peace it was not invited to negotiate. As technical teams meet in Brussels, American envoys fly to Moscow and Dublin while the concrete results remain sparse.",
+      "tiktok_line": "Planning the guarantees for a peace Europe wasn't invited to negotiate.",
+      "youtube_title": "Ukraine, US and European Partners Hold Technical Planning Talks in Brussels",
+      "id": 4,
+      "quote": "Europe is planning the guarantees for a peace it was not invited to negotiate.",
+      "clip_text": "Over in the war, the diplomacy has moved on to a new and revealing stage. On Wednesday, Ukraine, the United States and the European partners aligned their positions on future peace talks, security guarantees and the recovery plan, and moved to technical planning in Brussels, where military and technical teams meet from the ninth to the eleventh of December.",
+      "press": {
+        "title": "Ukraine, US, European partners discuss security guarantees, postwar recovery plan",
+        "outlet": "Anadolu Ajansı",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYkVDamVBeFlsbHpiVXBHVk53V3B3bFdTZDk5RHFkcjh2cndsTjBFNG9OWGJtY3RiZHJyYXZKVFREWk8ycFRVcTlEUlVvMUtMdm9vWUd3NWdDdzdlS1ZVc2tuWU5ZUENxdG9JUlRRc0podHY3c0EzNVFyS25aaDdDVC1MTFpVM3lzX0ZXd0RfTUdieGZoX0w2RHduVmpob2R2X3FacjdVTW5WRmxiVy1YY2VjRjVPVm9WamFGRXRTdXJFVnFqQjdZWmNR?oc=5",
+        "date": "2026-12-09"
+      }
+    }
+  ],
+  "clips": {
+    "1": {
+      "file": "story1_audiogram.mp4",
+      "start": 218.71,
+      "end": 239.53,
+      "seconds": 20.8,
+      "aligned": true
+    },
+    "2": {
+      "file": "story2_audiogram.mp4",
+      "start": 396.44,
+      "end": 414.86,
+      "seconds": 18.4,
+      "aligned": true
+    },
+    "3": {
+      "file": "story3_audiogram.mp4",
+      "start": 19.03,
+      "end": 46.19,
+      "seconds": 27.2,
+      "aligned": true
+    },
+    "headline_4": {
+      "file": "story4_headline_video.mp4",
+      "start": 356.8,
+      "end": 362.12,
+      "seconds": 5.3,
+      "aligned": true
+    }
+  },
+  "posts": [
+    {
+      "id": "reel_1",
+      "kind": "reel",
+      "story": 1,
+      "time": "09:00",
+      "assets": [
+        "story1_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇫🇷 French government survives censure votes as Le Pen skips the brawl.\n\nGoverning without a majority means paying the price in public every week. Prime Minister Sebastien Lecornu pushed the social security budget through via Article 49.3, triggering two censure motions. But Marine Le Pen's National Rally sat this one out, leaving the left short of the absolute majority.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Le Monde.fr, chinadailyhk, Reuters, Le Temps.\n\n#France #FrenchPolitics #NationalAssembly #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇫🇷 French government survives censure votes as Le Pen skips the brawl.\n\nGoverning without a majority means paying the price in public every week. Prime Minister Sebastien Lecornu pushed the social security budget through via Article 49.3, triggering two censure motions. But Marine Le Pen's National Rally sat this one out, leaving the left short of the absolute majority.\n\n🎧 Full episode: https://open.spotify.com/episode/3LaICXWia8CwxohaT0IfWa\n\nAI-generated newscast about real news. Sources: Le Monde.fr, chinadailyhk, Reuters, Le Temps.",
+        "tiktok": "France is governed by a PM who can't pass a law and can't be sacked either. Full episode: link in bio. AI-generated newscast about real news. Sources: Le Monde.fr, chinadailyhk, Reuters, Le Temps. #France #FrenchPolitics #NationalAssembly #EuroOnTheRocks #Europe",
+        "youtube_title": "French Government Survives Censure Votes After Le Pen Sits Out #Shorts",
+        "youtube_description": "Prime Minister Sebastien Lecornu survived two censure motions after the National Rally declined to join the left.\n\nFull episode: https://open.spotify.com/episode/3LaICXWia8CwxohaT0IfWa\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Le Monde.fr, chinadailyhk, Reuters, Le Temps.\n\n#Shorts #France #FrenchPolitics #NationalAssembly #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-10T12:00:00+00:00"
+    },
+    {
+      "id": "carousel",
+      "kind": "carousel",
+      "story": null,
+      "time": "10:45",
+      "assets": [
+        "carousel_00_cover.png",
+        "carousel_01_france.png",
+        "carousel_02_belgium.png",
+        "carousel_03_eu-budget.png",
+        "carousel_04_diplomacy.png",
+        "carousel_99_cta.png"
+      ],
+      "caption": {
+        "instagram": "The biggest European stories of the day, served neat and on the rocks. ⬅️ Swipe for today in Europe.\n\n1. 🇫🇷 French government survives censure votes as Le Pen skips the brawl.\n2. 🇧🇪 Belgian air traffic controllers open a month-long Christmas strike window.\n3. 🇪🇺 Twenty-seven governments argue over money that does not yet exist.\n4. 🇺🇦 Ukraine, US and European partners align positions on technical planning.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Agence Europe, Al Jazeera, Anadolu Ajansı, EUobserver, Eurasia Review, Le Monde.fr, Le Temps, POLITICO.eu, Radio Free Europe/Radio Liberty, Reuters, Tax Foundation, Travel Tourister, Travelling for Business, chinadailyhk.\n\n#France #FrenchPolitics #Belgium #Brussels #EU #Ukraine #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "The Rebate Rebellion: Brussels budget rows, French censures, and Christmas airport strikes.\n\n🇫🇷 Prime Minister Sebastien Lecornu survived two censure motions after the National Rally declined to join the left.\n🇧🇪 A strike window runs until January ninth, with unions threatening walkouts before the twentieth to spare the holidays.\n🇪🇺 Antonio Costa unveils his new budget compromise proposal on Friday, facing immediate pushback from net contributors.\n🇺🇦 Military and technical teams met in Brussels from December ninth to eleventh to discuss future peace talks and security guarantees.\n\n🎧 Listen: https://open.spotify.com/episode/3LaICXWia8CwxohaT0IfWa\n\nAI-generated newscast about real news. Sources: Agence Europe, Al Jazeera, Anadolu Ajansı, EUobserver, Eurasia Review, Le Monde.fr, Le Temps, POLITICO.eu, Radio Free Europe/Radio Liberty, Reuters, Tax Foundation, Travel Tourister, Travelling for Business, chinadailyhk."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-10T13:45:00+00:00"
+    },
+    {
+      "id": "reel_2",
+      "kind": "reel",
+      "story": 2,
+      "time": "12:00",
+      "assets": [
+        "story2_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇧🇪 Belgian air traffic controllers open a month-long Christmas strike window.\n\nIf you are flying anywhere in Europe this Christmas, leave early and bring a book. The Belgian air traffic controllers opened their strike window on December ninth, threatening a repeat of last month's travel chaos.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Travelling for Business, Travel Tourister.\n\n#Belgium #Brussels #ChristmasTravel #Strike #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇧🇪 Belgian air traffic controllers open a month-long Christmas strike window.\n\nIf you are flying anywhere in Europe this Christmas, leave early and bring a book. The Belgian air traffic controllers opened their strike window on December ninth, threatening a repeat of last month's travel chaos.\n\n🎧 Full episode: https://open.spotify.com/episode/3LaICXWia8CwxohaT0IfWa\n\nAI-generated newscast about real news. Sources: Travelling for Business, Travel Tourister.",
+        "tiktok": "Keep your rebates close and your boarding passes closer this Christmas. Full episode: link in bio. AI-generated newscast about real news. Sources: Travelling for Business, Travel Tourister. #Belgium #Brussels #ChristmasTravel #Strike #EuroOnTheRocks",
+        "youtube_title": "Belgian Air Traffic Controllers Open Month-Long Strike Window #Shorts",
+        "youtube_description": "A strike window runs until January ninth, with unions threatening walkouts before the twentieth to spare the holidays.\n\nFull episode: https://open.spotify.com/episode/3LaICXWia8CwxohaT0IfWa\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Travelling for Business, Travel Tourister.\n\n#Shorts #Belgium #Brussels #ChristmasTravel #Strike"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-10T15:00:00+00:00"
+    },
+    {
+      "id": "headline_4",
+      "kind": "video",
+      "story": 4,
+      "time": "14:15",
+      "assets": [
+        "story4_headline_video.mp4"
+      ],
+      "caption": {
+        "instagram": "🇺🇦 Planning the guarantees for a peace Europe wasn't invited to negotiate.\n\nMilitary and technical teams met in Brussels from December ninth to eleventh to discuss future peace talks and security guarantees.\n\n🎧 Full episode on Spotify, link in bio.\n\nHeadline: Anadolu Ajansı. AI-generated newscast about real news. Sources: POLITICO.eu, Anadolu Ajansı, Radio Free Europe/Radio Liberty, Al Jazeera.\n\n#Ukraine #Brussels #Diplomacy #PeaceTalks #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇺🇦 Planning the guarantees for a peace Europe wasn't invited to negotiate.\n\n“Ukraine, US, European partners discuss security guarantees, postwar recovery plan” (Anadolu Ajansı): https://news.google.com/rss/articles/CBMiygFBVV95cUxQYkVDamVBeFlsbHpiVXBHVk53V3B3bFdTZDk5RHFkcjh2cndsTjBFNG9OWGJtY3RiZHJyYXZKVFREWk8ycFRVcTlEUlVvMUtMdm9vWUd3NWdDdzdlS1ZVc2tuWU5ZUENxdG9JUlRRc0podHY3c0EzNVFyS25aaDdDVC1MTFpVM3lzX0ZXd0RfTUdieGZoX0w2RHduVmpob2R2X3FacjdVTW5WRmxiVy1YY2VjRjVPVm9WamFGRXRTdXJFVnFqQjdZWmNR?oc=5\n\nMilitary and technical teams met in Brussels from December ninth to eleventh to discuss future peace talks and security guarantees.\n\n🎧 https://open.spotify.com/episode/3LaICXWia8CwxohaT0IfWa\n\nAI-generated newscast about real news. Sources: POLITICO.eu, Anadolu Ajansı, Radio Free Europe/Radio Liberty, Al Jazeera.",
+        "tiktok": "Planning the guarantees for a peace Europe wasn't invited to negotiate. Headline: Anadolu Ajansı. Full episode: link in bio. AI-generated newscast about real news. Sources: POLITICO.eu, Anadolu Ajansı, Radio Free Europe/Radio Liberty, Al Jazeera. #Ukraine #Brussels #Diplomacy #PeaceTalks #EuroOnTheRocks",
+        "youtube_title": "Planning the guarantees for a peace Europe wasn't invited to negotiate. #Shorts",
+        "youtube_description": "Military and technical teams met in Brussels from December ninth to eleventh to discuss future peace talks and security guarantees.\n\nHeadline shown: “Ukraine, US, European partners discuss security guarantees, postwar recovery plan” (Anadolu Ajansı) https://news.google.com/rss/articles/CBMiygFBVV95cUxQYkVDamVBeFlsbHpiVXBHVk53V3B3bFdTZDk5RHFkcjh2cndsTjBFNG9OWGJtY3RiZHJyYXZKVFREWk8ycFRVcTlEUlVvMUtMdm9vWUd3NWdDdzdlS1ZVc2tuWU5ZUENxdG9JUlRRc0podHY3c0EzNVFyS25aaDdDVC1MTFpVM3lzX0ZXd0RfTUdieGZoX0w2RHduVmpob2R2X3FacjdVTW5WRmxiVy1YY2VjRjVPVm9WamFGRXRTdXJFVnFqQjdZWmNR?oc=5\n\nFull episode: https://open.spotify.com/episode/3LaICXWia8CwxohaT0IfWa\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: POLITICO.eu, Anadolu Ajansı, Radio Free Europe/Radio Liberty, Al Jazeera.\n\n#Shorts #Ukraine #Brussels #Diplomacy #PeaceTalks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-10T17:15:00+00:00"
+    },
+    {
+      "id": "reel_3",
+      "kind": "reel",
+      "story": 3,
+      "time": "17:30",
+      "assets": [
+        "story3_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇪🇺 Twenty-seven governments argue over money that does not yet exist.\n\nBrussels is having one of its favourite weeks, arguing about the long-term budget for 2028 to 2034. Council President Antonio Costa is trying to satisfy everyone, which usually means satisfying no one and annoying them all equally.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: EUobserver, Tax Foundation, Agence Europe, Eurasia Review.\n\n#EU #Brussels #EUBudget #AntonioCosta #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇪🇺 Twenty-seven governments argue over money that does not yet exist.\n\nBrussels is having one of its favourite weeks, arguing about the long-term budget for 2028 to 2034. Council President Antonio Costa is trying to satisfy everyone, which usually means satisfying no one and annoying them all equally.\n\n🎧 Full episode: https://open.spotify.com/episode/3LaICXWia8CwxohaT0IfWa\n\nAI-generated newscast about real news. Sources: EUobserver, Tax Foundation, Agence Europe, Eurasia Review.",
+        "tiktok": "Twenty-seven governments arguing about money that does not yet exist. Full episode: link in bio. AI-generated newscast about real news. Sources: EUobserver, Tax Foundation, Agence Europe, Eurasia Review. #EU #Brussels #EUBudget #AntonioCosta #EuroOnTheRocks",
+        "youtube_title": "EU Prepares For New Budget Clash As Antonio Costa Unveils Box #Shorts",
+        "youtube_description": "Antonio Costa unveils his new budget compromise proposal on Friday, facing immediate pushback from net contributors.\n\nFull episode: https://open.spotify.com/episode/3LaICXWia8CwxohaT0IfWa\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: EUobserver, Tax Foundation, Agence Europe, Eurasia Review.\n\n#Shorts #EU #Brussels #EUBudget #AntonioCosta"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-10T20:30:00+00:00"
+    }
+  ],
+  "files": {
+    "carousel_00_cover": "carousel_00_cover.png",
+    "carousel_01": "carousel_01_france.png",
+    "card_1": "story1_card_vertical.png",
+    "quote_1": "story1_quote_square.png",
+    "carousel_02": "carousel_02_belgium.png",
+    "card_2": "story2_card_vertical.png",
+    "quote_2": "story2_quote_square.png",
+    "headline_2": "story2_headline_square.png",
+    "carousel_03": "carousel_03_eu-budget.png",
+    "card_3": "story3_card_vertical.png",
+    "quote_3": "story3_quote_square.png",
+    "headline_3": "story3_headline_square.png",
+    "carousel_04": "carousel_04_diplomacy.png",
+    "card_4": "story4_card_vertical.png",
+    "quote_4": "story4_quote_square.png",
+    "headline_4": "story4_headline_square.png",
+    "carousel_99_cta": "carousel_99_cta.png",
+    "reel_1": "story1_audiogram.mp4",
+    "reel_2": "story2_audiogram.mp4",
+    "reel_3": "story3_audiogram.mp4",
+    "headline_video_4": "story4_headline_video.mp4"
+  },
+  "hosted": true,
+  "drive_folder": "https://drive.google.com/drive/folders/1wrgAcSmADW93TqDuykX0lIZDhPM-oB5U"
+}
