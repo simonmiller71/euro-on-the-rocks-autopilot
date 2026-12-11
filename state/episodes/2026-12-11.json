@@ -1,0 +1,397 @@
+{
+  "day": "2026-12-11",
+  "title": "The Summit That Never Was",
+  "spotify_url": "https://open.spotify.com/episode/760MxmHOOlDFv6AcuGI8eg",
+  "plan_source": "gemini",
+  "factcheck_status": "ok",
+  "factcheck_problems": [],
+  "stories": [
+    {
+      "country": "Germany",
+      "flag": "🇩🇪",
+      "kicker": "GERMANY",
+      "headline": "The AfD Breaks the Firewall in Saxony-Anhalt",
+      "dek": "Ulrich Siegmund was elected minister-president with help from opposing lawmakers, shattering Germany's post-war political taboo.",
+      "stats": [],
+      "quote_sentences": [
+        32,
+        33
+      ],
+      "clip_sentences": [
+        20,
+        21
+      ],
+      "outlets": [],
+      "hashtags": [
+        "#Germany",
+        "#SaxonyAnhalt",
+        "#AfD",
+        "#GermanPolitics"
+      ],
+      "blurb": "In Magdeburg, thirty-six-year-old Ulrich Siegmund became the first far-right politician to lead a German state since World War II. Secret defections from mainstream parties breached a firewall that Berlin swore would never fall. It turns out political cordons sanitaires are only as strong as the ballot is secret.",
+      "tiktok_line": "Germany's far-right firewall just collapsed in a secret ballot.",
+      "youtube_title": "Germany's Far-Right Firewall Shatters in Saxony-Anhalt",
+      "id": 1,
+      "quote": "That wall held in Berlin. It did not hold in Magdeburg.",
+      "clip_text": "In Magdeburg, the parliament of Saxony-Anhalt elected Ulrich Siegmund of the Alternative for Germany as minister president, the first far right politician to lead a German state since the Second World War. He is thirty six, he won forty four votes in an eighty three seat chamber, two more than the majority of forty two, and he did it with the help of at least five lawmakers from parties that had sworn never to vote for his party.",
+      "press": {
+        "title": "AfD Candidate Ulrich Siegmund wins Election in Germany",
+        "outlet": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcnV4UElIZnZUQmVJOUpJQ0ZjWkExbHJ6S1lZRFV3ZmZJV1NlR1NlYnFMS3V2VjNMNmR2UFNpd0FBVDNfcmZjX3M3TTNSVkdTZzM0OXRONmpvY1FZaGNXdzVPeU1URm9FZVhFTkQzSEllVVVxLWFfUmZ6eFo0TmRMUTR2aVh5LXNFUTZXSmR3N1VaanAzS2dJWk93bWJlaGxTQmoxcw?oc=5",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "country": "France",
+      "flag": "🇫🇷",
+      "kicker": "FRANCE",
+      "headline": "Lecornu Faces Censure Votes After Ramming Through Budget",
+      "dek": "Sébastien Lecornu faces two no-confidence motions in Paris this morning after bypassing parliament to pass social security reforms.",
+      "stats": [],
+      "quote_sentences": [
+        47,
+        47
+      ],
+      "clip_sentences": [
+        36,
+        36
+      ],
+      "outlets": [],
+      "hashtags": [
+        "#France",
+        "#Lecornu",
+        "#AssembleeNationale",
+        "#FrenchPolitics"
+      ],
+      "blurb": "Prime Minister Sébastien Lecornu faces two no-confidence motions this morning after invoking Article 49.3. He is expected to survive thanks to the National Rally's abstention, but Marine Le Pen's price tag in pension concessions keeps climbing. Governing France is currently a daily extortion racket.",
+      "tiktok_line": "France's prime minister survives censure, but the price keeps climbing.",
+      "youtube_title": "French Government Faces Censure Vote Over Bypassed Budget",
+      "id": 2,
+      "quote": "He will not vote to censure the government, he said, because a bad budget is better than no budget at all.",
+      "clip_text": "Two motions of no confidence are debated from nine o clock, with the vote expected before noon, filed by the Socialists and France Unbowed after Lecornu forced the social security bill through on Tuesday using article forty nine point three, which lets a government pass a law without a vote.",
+      "press": {
+        "title": "France rams social security bill through parliament as Le Pen's RN signals backing",
+        "outlet": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWkl5a3dsRHFrWVRkMU51NG1mZjB1YXc4Q01tNXp6WnBsQjRUNjhqTHRlOFltWl9yV241TnNJWkJOUC1IcXBuSGRkSnFETnhYWWdqOWdWNmZlcENKRVJQRTlvcURvTlZLdUY3TmpjSUl0ekNpOUdkaTFXZzFmY19QNTJmY0dZVXI2Z0FxZlpkRkRLcGtrWGpzUXRCV3RBTlZzUDEyZ1F0bmpIZklUWEE?oc=5",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "country": "European Union",
+      "flag": "🇪🇺",
+      "kicker": "EU",
+      "headline": "Brussels Cancels Trillion-Euro Summit Because Spain Has No Government",
+      "dek": "EU leaders postponed their long-term budget and Ukraine loan talks to January after Madrid admitted it has no mandate to sign.",
+      "stats": [],
+      "quote_sentences": [
+        9,
+        9
+      ],
+      "clip_sentences": [
+        6,
+        8
+      ],
+      "outlets": [],
+      "hashtags": [
+        "#EU",
+        "#Brussels",
+        "#EUSummit",
+        "#EuropeanUnion"
+      ],
+      "blurb": "European Council President António Costa called off next week's crucial summit after Spain's caretaker prime minister conceded he cannot commit to a seven-year budget. The delay postpones critical Ukraine funding into an unpredictable election year across Europe. Sometimes the smoothest diplomacy in Brussels is simply not showing up.",
+      "tiktok_line": "Brussels pulled off its best summit in years by cancelling it.",
+      "youtube_title": "EU Summit Scrapped Over Spanish Government Gridlock",
+      "id": 3,
+      "quote": "France, we are told, was on board with the delay, which is a polite way of saying Paris was consulted before it was told.",
+      "clip_text": "Pedro Sanchez, the caretaker prime minister of Spain, wrote to Costa to say that his outgoing government could not negotiate or commit to a seven year budget. Spain lost its election last month, the new government is still being formed in Madrid, and Sanchez says he has no mandate to sign. Costa spoke to Alberto Nunez Feijoo, the man who won that election, consulted the other leaders, and then moved the meeting.",
+      "press": {
+        "title": "EU delays budget showdown to January after Spain says it cannot agree deal this month",
+        "outlet": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOTl3QWtsQU9lS0taU0lJRTZ2VS1MZUpDTEJtWktVSlg4NVBHWVAxRVFSY3owV2ttMFBidkE1YWtzTW5ZQVM2S1BFb0xFc0JsOTlmcnUyY2JFQVBidU5EallVTmFUN2hNWmYxb04tV3d1eFJQU2VxN0U1NEgyckVIU0R2SVFZTWszSnRJbVBsX0plN2REM3BQMVp1d1dpMlR5SExyVzVOZV93OTZkZmJ5ZTloalhlQQ?oc=5",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "country": "Ukraine",
+      "flag": "🇺🇦",
+      "kicker": "UKRAINE",
+      "headline": "Kyiv Paralyzed by Ballistic Barrage as Ukrainian Drones Hit Baltic Port",
+      "dek": "Russian missiles struck Kyiv's infrastructure and closed a major bridge, while Ukrainian long-range drones set an oil port ablaze near St. Petersburg.",
+      "stats": [],
+      "quote_sentences": [
+        58,
+        58
+      ],
+      "clip_sentences": [
+        48,
+        50
+      ],
+      "outlets": [
+        "The New Voice of Ukraine",
+        "The Kyiv Independent",
+        "شفق نيوز"
+      ],
+      "hashtags": [
+        "#Ukraine",
+        "#Russia",
+        "#Kyiv",
+        "#UstLuga"
+      ],
+      "blurb": "Sixteen ballistic missiles hit Kyiv and Dnipro in under an hour, shutting down the capital's Southern Bridge and triggering emergency blackouts. Ukraine retaliated by sending drones all the way to the Baltic, leaving Russia's Ust-Luga oil terminal in flames. Peace envoys are touring capitals, but the reality on the ground remains relentlessly destructive.",
+      "tiktok_line": "Kyiv's bridges close under missile fire while Baltic oil burns.",
+      "youtube_title": "Missiles Batter Kyiv as Drones Strike Baltic Russian Port",
+      "id": 4,
+      "quote": "The envoys are still travelling, Witkoff and Kushner to Moscow and then to Dublin, and the technical teams are still meeting in Brussels, but the missiles keep falling.",
+      "clip_text": "While Europe argued about money it does not have, Russia reminded Kyiv what the war still costs. On Thursday evening, sixteen ballistic missiles fell on Kyiv and Dnipro in under an hour. In the capital, the Southern Bridge across the Dnipro was hit and closed in both directions, water supplies failed on the left bank, the metro stopped running between Slavutych and Chervonyi Khutir, and the power company ordered emergency blackouts in the Desnianskyi district.",
+      "press": {
+        "title": "Shafaq News..Ukrainian drones hit Russian Baltic port as Russia strikes Kyiv",
+        "outlet": "شفق نيوز",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaU9MNTFvSFdXdUhZWndsbVBCZEkyVmsyTEppSk9wUEVNalU5UVhIRENjMUViU3prUkZBang5RjBMN05hVEh4S2o3X09KcWhFdEkxTC1UV29yR3QwdENId2c4bll4ZGtHWmtGaE90bElyMlNxZndHaENPLU9RT1ZJWjhNdjVLZEJfamJOS1BzeEttQ1lvYmc?oc=5",
+        "date": "2026-12-11"
+      }
+    }
+  ],
+  "clips": {
+    "1": {
+      "file": "story1_audiogram.mp4",
+      "start": 173.33,
+      "end": 202.25,
+      "seconds": 28.9,
+      "aligned": true
+    },
+    "2": {
+      "file": "story2_audiogram.mp4",
+      "start": 286.2,
+      "end": 304.72,
+      "seconds": 18.5,
+      "aligned": true
+    },
+    "3": {
+      "file": "story3_audiogram.mp4",
+      "start": 57.0,
+      "end": 84.72,
+      "seconds": 27.7,
+      "aligned": true
+    },
+    "headline_4": {
+      "file": "story4_headline_video.mp4",
+      "start": 459.33,
+      "end": 469.67,
+      "seconds": 10.3,
+      "aligned": true
+    }
+  },
+  "posts": [
+    {
+      "id": "reel_1",
+      "kind": "reel",
+      "story": 1,
+      "time": "09:00",
+      "assets": [
+        "story1_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇩🇪 The AfD Breaks the Firewall in Saxony-Anhalt\n\nIn Magdeburg, thirty-six-year-old Ulrich Siegmund became the first far-right politician to lead a German state since World War II. Secret defections from mainstream parties breached a firewall that Berlin swore would never fall. It turns out political cordons sanitaires are only as strong as the ballot is secret.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news.\n\n#Germany #SaxonyAnhalt #AfD #GermanPolitics #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇩🇪 The AfD Breaks the Firewall in Saxony-Anhalt\n\nIn Magdeburg, thirty-six-year-old Ulrich Siegmund became the first far-right politician to lead a German state since World War II. Secret defections from mainstream parties breached a firewall that Berlin swore would never fall. It turns out political cordons sanitaires are only as strong as the ballot is secret.\n\n🎧 Full episode: https://open.spotify.com/episode/760MxmHOOlDFv6AcuGI8eg\n\nAI-generated newscast about real news.",
+        "tiktok": "Germany's far-right firewall just collapsed in a secret ballot. Full episode: link in bio. AI-generated newscast about real news. #Germany #SaxonyAnhalt #AfD #GermanPolitics #EuroOnTheRocks",
+        "youtube_title": "Germany's Far-Right Firewall Shatters in Saxony-Anhalt #Shorts",
+        "youtube_description": "Ulrich Siegmund was elected minister-president with help from opposing lawmakers, shattering Germany's post-war political taboo.\n\nFull episode: https://open.spotify.com/episode/760MxmHOOlDFv6AcuGI8eg\n\nEuro on the Rocks is an AI-generated daily newscast about real European news.\n\n#Shorts #Germany #SaxonyAnhalt #AfD #GermanPolitics"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-11T12:00:00+00:00"
+    },
+    {
+      "id": "carousel",
+      "kind": "carousel",
+      "story": null,
+      "time": "10:45",
+      "assets": [
+        "carousel_00_cover.png",
+        "carousel_01_germany.png",
+        "carousel_02_france.png",
+        "carousel_03_eu.png",
+        "carousel_04_ukraine.png",
+        "carousel_99_cta.png"
+      ],
+      "caption": {
+        "instagram": "From Magdeburg to Brussels, European politics is coming undone in broad daylight. ⬅️ Swipe for today in Europe.\n\n1. 🇩🇪 The AfD Breaks the Firewall in Saxony-Anhalt\n2. 🇫🇷 Lecornu Faces Censure Votes After Ramming Through Budget\n3. 🇪🇺 Brussels Cancels Trillion-Euro Summit Because Spain Has No Government\n4. 🇺🇦 Kyiv Paralyzed by Ballistic Barrage as Ukrainian Drones Hit Baltic Port\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: The Kyiv Independent, The New Voice of Ukraine, شفق نيوز.\n\n#Germany #SaxonyAnhalt #France #Lecornu #EU #Brussels #Ukraine #Russia #EuroOnTheRocks #Europe",
+        "facebook": "The Summit That Never Was: Firewalls crumble in Germany. France faces censure. Brussels cancels itself.\n\n🇩🇪 Ulrich Siegmund was elected minister-president with help from opposing lawmakers, shattering Germany's post-war political taboo.\n🇫🇷 Sébastien Lecornu faces two no-confidence motions in Paris this morning after bypassing parliament to pass social security reforms.\n🇪🇺 EU leaders postponed their long-term budget and Ukraine loan talks to January after Madrid admitted it has no mandate to sign.\n🇺🇦 Russian missiles struck Kyiv's infrastructure and closed a major bridge, while Ukrainian long-range drones set an oil port ablaze near St. Petersburg.\n\n🎧 Listen: https://open.spotify.com/episode/760MxmHOOlDFv6AcuGI8eg\n\nAI-generated newscast about real news. Sources: The Kyiv Independent, The New Voice of Ukraine, شفق نيوز."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-11T13:45:00+00:00"
+    },
+    {
+      "id": "reel_2",
+      "kind": "reel",
+      "story": 2,
+      "time": "12:00",
+      "assets": [
+        "story2_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇫🇷 Lecornu Faces Censure Votes After Ramming Through Budget\n\nPrime Minister Sébastien Lecornu faces two no-confidence motions this morning after invoking Article 49.3. He is expected to survive thanks to the National Rally's abstention, but Marine Le Pen's price tag in pension concessions keeps climbing. Governing France is currently a daily extortion racket.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news.\n\n#France #Lecornu #AssembleeNationale #FrenchPolitics #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇫🇷 Lecornu Faces Censure Votes After Ramming Through Budget\n\nPrime Minister Sébastien Lecornu faces two no-confidence motions this morning after invoking Article 49.3. He is expected to survive thanks to the National Rally's abstention, but Marine Le Pen's price tag in pension concessions keeps climbing. Governing France is currently a daily extortion racket.\n\n🎧 Full episode: https://open.spotify.com/episode/760MxmHOOlDFv6AcuGI8eg\n\nAI-generated newscast about real news.",
+        "tiktok": "France's prime minister survives censure, but the price keeps climbing. Full episode: link in bio. AI-generated newscast about real news. #France #Lecornu #AssembleeNationale #FrenchPolitics #EuroOnTheRocks",
+        "youtube_title": "French Government Faces Censure Vote Over Bypassed Budget #Shorts",
+        "youtube_description": "Sébastien Lecornu faces two no-confidence motions in Paris this morning after bypassing parliament to pass social security reforms.\n\nFull episode: https://open.spotify.com/episode/760MxmHOOlDFv6AcuGI8eg\n\nEuro on the Rocks is an AI-generated daily newscast about real European news.\n\n#Shorts #France #Lecornu #AssembleeNationale #FrenchPolitics"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-11T15:00:00+00:00"
+    },
+    {
+      "id": "headline_4",
+      "kind": "video",
+      "story": 4,
+      "time": "14:15",
+      "assets": [
+        "story4_headline_video.mp4"
+      ],
+      "caption": {
+        "instagram": "🇺🇦 Kyiv's bridges close under missile fire while Baltic oil burns.\n\nRussian missiles struck Kyiv's infrastructure and closed a major bridge, while Ukrainian long-range drones set an oil port ablaze near St. Petersburg.\n\n🎧 Full episode on Spotify, link in bio.\n\nHeadline: شفق نيوز. AI-generated newscast about real news. Sources: The New Voice of Ukraine, The Kyiv Independent, شفق نيوز.\n\n#Ukraine #Russia #Kyiv #UstLuga #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇺🇦 Kyiv's bridges close under missile fire while Baltic oil burns.\n\n“Shafaq News..Ukrainian drones hit Russian Baltic port as Russia strikes Kyiv” (شفق نيوز): https://news.google.com/rss/articles/CBMilgFBVV95cUxOaU9MNTFvSFdXdUhZWndsbVBCZEkyVmsyTEppSk9wUEVNalU5UVhIRENjMUViU3prUkZBang5RjBMN05hVEh4S2o3X09KcWhFdEkxTC1UV29yR3QwdENId2c4bll4ZGtHWmtGaE90bElyMlNxZndHaENPLU9RT1ZJWjhNdjVLZEJfamJOS1BzeEttQ1lvYmc?oc=5\n\nRussian missiles struck Kyiv's infrastructure and closed a major bridge, while Ukrainian long-range drones set an oil port ablaze near St. Petersburg.\n\n🎧 https://open.spotify.com/episode/760MxmHOOlDFv6AcuGI8eg\n\nAI-generated newscast about real news. Sources: The New Voice of Ukraine, The Kyiv Independent, شفق نيوز.",
+        "tiktok": "Kyiv's bridges close under missile fire while Baltic oil burns. Headline: شفق نيوز. Full episode: link in bio. AI-generated newscast about real news. Sources: The New Voice of Ukraine, The Kyiv Independent, شفق نيوز. #Ukraine #Russia #Kyiv #UstLuga #EuroOnTheRocks",
+        "youtube_title": "Kyiv's bridges close under missile fire while Baltic oil burns. #Shorts",
+        "youtube_description": "Russian missiles struck Kyiv's infrastructure and closed a major bridge, while Ukrainian long-range drones set an oil port ablaze near St. Petersburg.\n\nHeadline shown: “Shafaq News..Ukrainian drones hit Russian Baltic port as Russia strikes Kyiv” (شفق نيوز) https://news.google.com/rss/articles/CBMilgFBVV95cUxOaU9MNTFvSFdXdUhZWndsbVBCZEkyVmsyTEppSk9wUEVNalU5UVhIRENjMUViU3prUkZBang5RjBMN05hVEh4S2o3X09KcWhFdEkxTC1UV29yR3QwdENId2c4bll4ZGtHWmtGaE90bElyMlNxZndHaENPLU9RT1ZJWjhNdjVLZEJfamJOS1BzeEttQ1lvYmc?oc=5\n\nFull episode: https://open.spotify.com/episode/760MxmHOOlDFv6AcuGI8eg\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: The New Voice of Ukraine, The Kyiv Independent, شفق نيوز.\n\n#Shorts #Ukraine #Russia #Kyiv #UstLuga"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-11T17:15:00+00:00"
+    },
+    {
+      "id": "reel_3",
+      "kind": "reel",
+      "story": 3,
+      "time": "17:30",
+      "assets": [
+        "story3_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇪🇺 Brussels Cancels Trillion-Euro Summit Because Spain Has No Government\n\nEuropean Council President António Costa called off next week's crucial summit after Spain's caretaker prime minister conceded he cannot commit to a seven-year budget. The delay postpones critical Ukraine funding into an unpredictable election year across Europe. Sometimes the smoothest diplomacy in Brussels is simply not showing up.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news.\n\n#EU #Brussels #EUSummit #EuropeanUnion #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇪🇺 Brussels Cancels Trillion-Euro Summit Because Spain Has No Government\n\nEuropean Council President António Costa called off next week's crucial summit after Spain's caretaker prime minister conceded he cannot commit to a seven-year budget. The delay postpones critical Ukraine funding into an unpredictable election year across Europe. Sometimes the smoothest diplomacy in Brussels is simply not showing up.\n\n🎧 Full episode: https://open.spotify.com/episode/760MxmHOOlDFv6AcuGI8eg\n\nAI-generated newscast about real news.",
+        "tiktok": "Brussels pulled off its best summit in years by cancelling it. Full episode: link in bio. AI-generated newscast about real news. #EU #Brussels #EUSummit #EuropeanUnion #EuroOnTheRocks",
+        "youtube_title": "EU Summit Scrapped Over Spanish Government Gridlock #Shorts",
+        "youtube_description": "EU leaders postponed their long-term budget and Ukraine loan talks to January after Madrid admitted it has no mandate to sign.\n\nFull episode: https://open.spotify.com/episode/760MxmHOOlDFv6AcuGI8eg\n\nEuro on the Rocks is an AI-generated daily newscast about real European news.\n\n#Shorts #EU #Brussels #EUSummit #EuropeanUnion"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-11T20:30:00+00:00"
+    }
+  ],
+  "files": {
+    "carousel_00_cover": "carousel_00_cover.png",
+    "carousel_01": "carousel_01_germany.png",
+    "card_1": "story1_card_vertical.png",
+    "quote_1": "story1_quote_square.png",
+    "headline_1": "story1_headline_square.png",
+    "carousel_02": "carousel_02_france.png",
+    "card_2": "story2_card_vertical.png",
+    "quote_2": "story2_quote_square.png",
+    "headline_2": "story2_headline_square.png",
+    "carousel_03": "carousel_03_eu.png",
+    "card_3": "story3_card_vertical.png",
+    "quote_3": "story3_quote_square.png",
+    "headline_3": "story3_headline_square.png",
+    "carousel_04": "carousel_04_ukraine.png",
+    "card_4": "story4_card_vertical.png",
+    "quote_4": "story4_quote_square.png",
+    "headline_4": "story4_headline_square.png",
+    "carousel_99_cta": "carousel_99_cta.png",
+    "reel_1": "story1_audiogram.mp4",
+    "reel_2": "story2_audiogram.mp4",
+    "reel_3": "story3_audiogram.mp4",
+    "headline_video_4": "story4_headline_video.mp4"
+  },
+  "hosted": true,
+  "drive_folder": "https://drive.google.com/drive/folders/1hs6c67a_EywIQZQGLEYsKPT8b5GTzUNf"
+}
