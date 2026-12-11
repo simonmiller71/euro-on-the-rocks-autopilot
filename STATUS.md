@@ -9,7 +9,7 @@ Pack: https://drive.google.com/drive/folders/1hs6c67a_EywIQZQGLEYsKPT8b5GTzUNf
 | Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
 |---|---|---|---|---|---|
 | 2026-12-11T12:00 | reel_1 | done ([view](https://www.instagram.com/reel/DgztN7nN4vC/)) | done ([view](https://www.facebook.com/1763064765534860)) | done ([view](https://youtube.com/shorts/EFb4HcAMnJE)) | disabled |
-| 2026-12-11T13:45 | carousel | error: POST 17841463638420900/media_publish: 400 {'message': 'Media ID is not available | done ([view](https://www.facebook.com/1537853982738883_122111903685562549)) | - | - |
+| 2026-12-11T13:45 | carousel | done: POST 17841463638420900/media_publish: 400 {'message': 'Media ID is not available | done ([view](https://www.facebook.com/1537853982738883_122111903685562549)) | - | - |
 | 2026-12-11T15:00 | reel_2 | pending | pending | pending | disabled |
 | 2026-12-11T17:15 | headline_4 | pending | pending | pending | disabled |
 | 2026-12-11T20:30 | reel_3 | pending | pending | pending | disabled |
