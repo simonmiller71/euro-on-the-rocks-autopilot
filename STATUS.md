@@ -12,7 +12,7 @@ Pack: https://drive.google.com/drive/folders/11ufgEywh4HfSIxnQq-OChpMoKbUuj-7w
 | 2026-12-12T13:45 | carousel | done ([view](https://www.instagram.com/p/Dg2dtfijPDw/)) | done ([view](https://www.facebook.com/1537853982738883_122112381273562549)) | - | - |
 | 2026-12-12T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/Dg2m21sOv-4/)) | done ([view](https://www.facebook.com/1807649923861840)) | done ([view](https://youtube.com/shorts/bFyhFfxzw18)) | disabled |
 | 2026-12-12T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/Dg20kmtRi8C/)) | done ([view](https://www.facebook.com/1205249668777472)) | done ([view](https://youtube.com/shorts/Rfi_wRPXXz0)) | disabled |
-| 2026-12-12T20:30 | reel_3 | pending | pending | pending | disabled |
+| 2026-12-12T20:30 | reel_3 | done ([view](https://www.instagram.com/reel/Dg3LgeVhFt6/)) | done ([view](https://www.facebook.com/1147430371541158)) | done ([view](https://youtube.com/shorts/O11LGUjO4t4)) | disabled |
 
 ## 2026-12-11 · The Summit That Never Was
 
