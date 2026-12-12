@@ -1,0 +1,401 @@
+{
+  "day": "2026-12-12",
+  "title": "Closed on Sunday",
+  "spotify_url": "https://open.spotify.com/episode/7jwQhriXZj9WmLHBNhkiqx",
+  "plan_source": "gemini",
+  "factcheck_status": "ok",
+  "factcheck_problems": [],
+  "stories": [
+    {
+      "country": "France",
+      "flag": "🇫🇷",
+      "kicker": "FRANCE",
+      "headline": "Surviving Censure by Stepping on the Exact Same Rake",
+      "dek": "Prime Minister Sébastien Lecornu survived two no-confidence votes after forcing through the social security budget and immediately deployed decree powers again.",
+      "stats": [],
+      "quote_sentences": [
+        23,
+        24
+      ],
+      "clip_sentences": [
+        28,
+        32
+      ],
+      "outlets": [],
+      "hashtags": [
+        "#France",
+        "#Lecornu",
+        "#FrenchPolitics",
+        "#Article493"
+      ],
+      "blurb": "French Prime Minister Sébastien Lecornu survived two no-confidence motions after bypassing parliament on the budget, only to trigger the same decree mechanism immediately afterwards. Marine Le Pen’s National Rally spared him after pensions were shielded from cuts. Governing in Paris has effectively become a subscription service renewed one crisis at a time.",
+      "tiktok_line": "Surviving a no-confidence vote only to do the exact same thing five minutes later.",
+      "youtube_title": "France's Prime Minister Survives Censure, Then Does It Again",
+      "id": 1,
+      "quote": "One does admire the consistency. It is like apologising for stepping on a rake and then stepping on it again to prove the first time was policy.",
+      "clip_text": "Notice what each camp wants for itself. The left wants the government gone and the budget rewritten. The Socialists want distance from both the hard left and the centre. The National Rally wants pensioners protected and the power to decide when a crisis becomes fatal. Lecornu wants another week.",
+      "press": {
+        "title": "France: PM survives no-confidence votes to pass 2027 budget by decree",
+        "outlet": "DW.com",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObUQzakFyandFQ1daZ2pyUlg1RVcyS3FMNXVjdW9xanJlM0pkMVk0V1NLeU1JZGI1bTBUd21saGh6SEdCdFNmX3E3eFZJYkZWTkhmQ0lfMkQ1Y0hSSkxGZFQyZTZVeVMwbGZueWU3c0stMmN4d0dFdy1QY3lBZ0l5blFUQzJ2RXc5eVkxSVFyOWFiWE95MmFIWUJBUkVjX1pBU0xj0gGjAUFVX3lxTE5yYkpsTk1kbUFLanliSjVHbGtMNHQyZUhoZDBFdmRFY3RUQzZPNTRmUEt5a1VaSkx2VEN6bHd2MXdSSWJmNzYzTFNTTnJ2SWluTEEwYWVKTExUT1J6ZG93eHdzN0pBZnB0X1JrUlVJdzJsWTlnTUNpak4yaTViMjNDU0VFbW1HdUw4aEdwV0k0UWtYckJTTjZHVWx1R0pHZXItXzQ?oc=5",
+        "date": "2026-12-12"
+      }
+    },
+    {
+      "country": "Belgium",
+      "flag": "🇧🇪",
+      "kicker": "BELGIUM",
+      "headline": "A Supermarket Strike That Stops at the Language Border",
+      "dek": "Lidl stores across Wallonia and Brussels closed in a strike over Sunday work, while Flemish outlets stayed open as usual.",
+      "stats": [],
+      "quote_sentences": [
+        14,
+        15
+      ],
+      "clip_sentences": [
+        8,
+        11
+      ],
+      "outlets": [],
+      "hashtags": [
+        "#Belgium",
+        "#Wallonia",
+        "#Flanders",
+        "#LidlStrike"
+      ],
+      "blurb": "Lidl staff in French-speaking Wallonia went on strike over Sunday opening rules and workload, shutting roughly two dozen shops while Flemish branches operated normally. Unions in the south rejected terms accepted elsewhere, pausing action only until early January. Belgium remains entirely capable of turning a supermarket rota into an existential linguistic divide.",
+      "tiktok_line": "One country, one supermarket chain, two completely different opinions on working Sunday.",
+      "youtube_title": "Belgium's Supermarket Strike Stops at the Language Border",
+      "id": 2,
+      "quote": "Flanders is selling groceries. Belgium, as ever, has found a way to disagree with itself in two languages and call it a national debate.",
+      "clip_text": "Same chain, same country, same Sunday, entirely different answer. That split is the story. The Christian union in the French speaking south rejected a Sunday work deal that another union accepted at a rival discount chain, and now the argument has spread from shop to shop. Management says it is in constant and constructive dialogue, which is corporate language for please stop closing the tills before Christmas.",
+      "press": null
+    },
+    {
+      "country": "European Union",
+      "flag": "🇪🇺",
+      "kicker": "EU",
+      "headline": "Changing the Sanctions Calendar So Small Capitals Cannot Say No",
+      "dek": "EU ambassadors agreed on a twenty-second sanctions package against Russia while Slovenia allocated 2.5 million euros for Ukrainian energy repairs.",
+      "stats": [
+        {
+          "value": "€2.5M",
+          "label": "Slovenia Ukraine energy aid"
+        }
+      ],
+      "quote_sentences": [
+        48,
+        49
+      ],
+      "clip_sentences": [
+        48,
+        50
+      ],
+      "outlets": [
+        "SeeNews"
+      ],
+      "hashtags": [
+        "#EuropeanUnion",
+        "#Sanctions",
+        "#Russia",
+        "#Ukraine"
+      ],
+      "blurb": "EU ambassadors agreed on a twenty-second sanctions package against Russia after Bulgaria dropped its objections. Crucially, sectoral measures will now run for thirty-six months instead of twelve, cutting down opportunities for individual member states to brandish a veto. The system has decided that fewer votes make for much better European harmony.",
+      "tiktok_line": "The EU figured out how to stop small countries vetoing Russian sanctions.",
+      "youtube_title": "How the EU Is Quietly Outsmarting the National Veto",
+      "id": 3,
+      "quote": "When small countries use a veto, larger ones call it obstruction. When larger countries design the rules to avoid that veto, they call it efficiency.",
+      "clip_text": "When small countries use a veto, larger ones call it obstruction. When larger countries design the rules to avoid that veto, they call it efficiency. Both descriptions can be true, which is why European politics is such a rich field for historians and such a headache for anyone who bought the brochure.",
+      "press": {
+        "title": "Slovenia backs Ukrainian energy infrastructure repairs with 2.5 mln euro",
+        "outlet": "SeeNews",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRmkteWI5dVJJV3dFVTBVeXRtb0ZBRUVsanJMRm1KSnQzSDhPaF9XT3ZFVndScFR5VE13elUwSzNjbTY4WE1SSUpyWW15RHFnSkc3UXppQWV5a1FPbXBvRWRWLXFIbDBXQ2xaU1dzOEJsejFVd1BoLWNLdDZpRF9pSEU2c3c1dVFHVE1hRTJVdHNZaV9Kcjg5cjVab1M1elFtTnI4VXJiLW4?oc=5",
+        "date": "2026-12-11"
+      }
+    },
+    {
+      "country": "Eurozone",
+      "flag": "📈",
+      "kicker": "MARKETS",
+      "headline": "One Currency, Twenty Economies, and an Imminent Rate Decision",
+      "dek": "German inflation was confirmed at 2.7 percent as markets braced for an expected European Central Bank interest rate hike.",
+      "stats": [
+        {
+          "value": "2.7%",
+          "label": "German inflation confirmed"
+        }
+      ],
+      "quote_sentences": [
+        70,
+        70
+      ],
+      "clip_sentences": [
+        69,
+        70
+      ],
+      "outlets": [
+        "AOL.com"
+      ],
+      "hashtags": [
+        "#ECB",
+        "#Euro",
+        "#Inflation",
+        "#EuropeanEconomy"
+      ],
+      "blurb": "German inflation was confirmed at 2.7 percent while the euro lingered near twenty-month lows ahead of an expected European Central Bank rate hike. Setting monetary policy across twenty diverging economies remains an unenviable balancing act. Walloon shop staff and Frankfurt bankers must somehow share the exact same price of money.",
+      "tiktok_line": "Setting one interest rate for twenty different European economies is going great.",
+      "youtube_title": "Why the ECB's One-Size-Fits-All Currency Never Fits",
+      "id": 4,
+      "quote": "One currency, many economies, and a central bank trying to set one price of money for Walloon shop workers, French pensioners, Slovenian ministers, and German exporters at the same time.",
+      "clip_text": "German inflation was confirmed at two point seven percent, French inflation came in a touch lower than forecast, and the euro area trade surplus missed expectations. One currency, many economies, and a central bank trying to set one price of money for Walloon shop workers, French pensioners, Slovenian ministers, and German exporters at the same time.",
+      "press": {
+        "title": "German November inflation confirmed at 2.7%",
+        "outlet": "AOL.com",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZVY2YjN0elFDeEZCUVExbVZpYmJrQ05hUE9pcUxGaHQ1Tk5iblFISm44by1TU0tNSUlmcUc0V2pRVHVpLUZlM0E0SUZXdTIxamFjcUItdDFFbXE5MmlNdzdKWi1zaV9lWkR5R0pPcXhGWFVqcnNWTlhod0ZocmxQdTRoeWNYSkJS?oc=5",
+        "date": "2026-12-10"
+      }
+    }
+  ],
+  "clips": {
+    "1": {
+      "file": "story1_audiogram.mp4",
+      "start": 213.75,
+      "end": 234.83,
+      "seconds": 21.1,
+      "aligned": false
+    },
+    "2": {
+      "file": "story2_audiogram.mp4",
+      "start": 74.22,
+      "end": 102.93,
+      "seconds": 28.7,
+      "aligned": false
+    },
+    "3": {
+      "file": "story3_audiogram.mp4",
+      "start": 347.34,
+      "end": 369.7,
+      "seconds": 22.4,
+      "aligned": false
+    },
+    "headline_4": {
+      "file": "story4_headline_video.mp4",
+      "start": 536.07,
+      "end": 549.09,
+      "seconds": 13.0,
+      "aligned": false
+    }
+  },
+  "posts": [
+    {
+      "id": "reel_1",
+      "kind": "reel",
+      "story": 1,
+      "time": "09:00",
+      "assets": [
+        "story1_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇫🇷 Surviving Censure by Stepping on the Exact Same Rake\n\nFrench Prime Minister Sébastien Lecornu survived two no-confidence motions after bypassing parliament on the budget, only to trigger the same decree mechanism immediately afterwards. Marine Le Pen’s National Rally spared him after pensions were shielded from cuts. Governing in Paris has effectively become a subscription service renewed one crisis at a time.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news.\n\n#France #Lecornu #FrenchPolitics #Article493 #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇫🇷 Surviving Censure by Stepping on the Exact Same Rake\n\nFrench Prime Minister Sébastien Lecornu survived two no-confidence motions after bypassing parliament on the budget, only to trigger the same decree mechanism immediately afterwards. Marine Le Pen’s National Rally spared him after pensions were shielded from cuts. Governing in Paris has effectively become a subscription service renewed one crisis at a time.\n\n🎧 Full episode: https://open.spotify.com/episode/7jwQhriXZj9WmLHBNhkiqx\n\nAI-generated newscast about real news.",
+        "tiktok": "Surviving a no-confidence vote only to do the exact same thing five minutes later. Full episode: link in bio. AI-generated newscast about real news. #France #Lecornu #FrenchPolitics #Article493 #EuroOnTheRocks",
+        "youtube_title": "France's Prime Minister Survives Censure, Then Does It Again #Shorts",
+        "youtube_description": "Prime Minister Sébastien Lecornu survived two no-confidence votes after forcing through the social security budget and immediately deployed decree powers again.\n\nFull episode: https://open.spotify.com/episode/7jwQhriXZj9WmLHBNhkiqx\n\nEuro on the Rocks is an AI-generated daily newscast about real European news.\n\n#Shorts #France #Lecornu #FrenchPolitics #Article493"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-12T12:00:00+00:00"
+    },
+    {
+      "id": "carousel",
+      "kind": "carousel",
+      "story": null,
+      "time": "10:45",
+      "assets": [
+        "carousel_00_cover.png",
+        "carousel_01_france.png",
+        "carousel_02_belgium.png",
+        "carousel_03_eu.png",
+        "carousel_04_markets.png",
+        "carousel_99_cta.png"
+      ],
+      "caption": {
+        "instagram": "Four ways Europe proved this week that unity is strictly an optional extra: ⬅️ Swipe for today in Europe.\n\n1. 🇫🇷 Surviving Censure by Stepping on the Exact Same Rake\n2. 🇧🇪 A Supermarket Strike That Stops at the Language Border\n3. 🇪🇺 Changing the Sanctions Calendar So Small Capitals Cannot Say No\n4. 📈 One Currency, Twenty Economies, and an Imminent Rate Decision\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: AOL.com, SeeNews.\n\n#France #Lecornu #Belgium #Wallonia #EuropeanUnion #Sanctions #ECB #Euro #EuroOnTheRocks #Europe",
+        "facebook": "Closed on Sunday: France dodges censure. Belgium splits on Sundays. Sanctions shift.\n\n🇫🇷 Prime Minister Sébastien Lecornu survived two no-confidence votes after forcing through the social security budget and immediately deployed decree powers again.\n🇧🇪 Lidl stores across Wallonia and Brussels closed in a strike over Sunday work, while Flemish outlets stayed open as usual.\n🇪🇺 EU ambassadors agreed on a twenty-second sanctions package against Russia while Slovenia allocated 2.5 million euros for Ukrainian energy repairs.\n📈 German inflation was confirmed at 2.7 percent as markets braced for an expected European Central Bank interest rate hike.\n\n🎧 Listen: https://open.spotify.com/episode/7jwQhriXZj9WmLHBNhkiqx\n\nAI-generated newscast about real news. Sources: AOL.com, SeeNews."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-12T13:45:00+00:00"
+    },
+    {
+      "id": "reel_2",
+      "kind": "reel",
+      "story": 2,
+      "time": "12:00",
+      "assets": [
+        "story2_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇧🇪 A Supermarket Strike That Stops at the Language Border\n\nLidl staff in French-speaking Wallonia went on strike over Sunday opening rules and workload, shutting roughly two dozen shops while Flemish branches operated normally. Unions in the south rejected terms accepted elsewhere, pausing action only until early January. Belgium remains entirely capable of turning a supermarket rota into an existential linguistic divide.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news.\n\n#Belgium #Wallonia #Flanders #LidlStrike #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇧🇪 A Supermarket Strike That Stops at the Language Border\n\nLidl staff in French-speaking Wallonia went on strike over Sunday opening rules and workload, shutting roughly two dozen shops while Flemish branches operated normally. Unions in the south rejected terms accepted elsewhere, pausing action only until early January. Belgium remains entirely capable of turning a supermarket rota into an existential linguistic divide.\n\n🎧 Full episode: https://open.spotify.com/episode/7jwQhriXZj9WmLHBNhkiqx\n\nAI-generated newscast about real news.",
+        "tiktok": "One country, one supermarket chain, two completely different opinions on working Sunday. Full episode: link in bio. AI-generated newscast about real news. #Belgium #Wallonia #Flanders #LidlStrike #EuroOnTheRocks",
+        "youtube_title": "Belgium's Supermarket Strike Stops at the Language Border #Shorts",
+        "youtube_description": "Lidl stores across Wallonia and Brussels closed in a strike over Sunday work, while Flemish outlets stayed open as usual.\n\nFull episode: https://open.spotify.com/episode/7jwQhriXZj9WmLHBNhkiqx\n\nEuro on the Rocks is an AI-generated daily newscast about real European news.\n\n#Shorts #Belgium #Wallonia #Flanders #LidlStrike"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-12T15:00:00+00:00"
+    },
+    {
+      "id": "headline_4",
+      "kind": "video",
+      "story": 4,
+      "time": "14:15",
+      "assets": [
+        "story4_headline_video.mp4"
+      ],
+      "caption": {
+        "instagram": "📈 Setting one interest rate for twenty different European economies is going great.\n\nGerman inflation was confirmed at 2.7 percent as markets braced for an expected European Central Bank interest rate hike.\n\n🎧 Full episode on Spotify, link in bio.\n\nHeadline: AOL.com. AI-generated newscast about real news. Sources: AOL.com.\n\n#ECB #Euro #Inflation #EuropeanEconomy #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "📈 Setting one interest rate for twenty different European economies is going great.\n\n“German November inflation confirmed at 2.7%” (AOL.com): https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZVY2YjN0elFDeEZCUVExbVZpYmJrQ05hUE9pcUxGaHQ1Tk5iblFISm44by1TU0tNSUlmcUc0V2pRVHVpLUZlM0E0SUZXdTIxamFjcUItdDFFbXE5MmlNdzdKWi1zaV9lWkR5R0pPcXhGWFVqcnNWTlhod0ZocmxQdTRoeWNYSkJS?oc=5\n\nGerman inflation was confirmed at 2.7 percent as markets braced for an expected European Central Bank interest rate hike.\n\n🎧 https://open.spotify.com/episode/7jwQhriXZj9WmLHBNhkiqx\n\nAI-generated newscast about real news. Sources: AOL.com.",
+        "tiktok": "Setting one interest rate for twenty different European economies is going great. Headline: AOL.com. Full episode: link in bio. AI-generated newscast about real news. Sources: AOL.com. #ECB #Euro #Inflation #EuropeanEconomy #EuroOnTheRocks",
+        "youtube_title": "Setting one interest rate for twenty different European economies is going great. #Shorts",
+        "youtube_description": "German inflation was confirmed at 2.7 percent as markets braced for an expected European Central Bank interest rate hike.\n\nHeadline shown: “German November inflation confirmed at 2.7%” (AOL.com) https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZVY2YjN0elFDeEZCUVExbVZpYmJrQ05hUE9pcUxGaHQ1Tk5iblFISm44by1TU0tNSUlmcUc0V2pRVHVpLUZlM0E0SUZXdTIxamFjcUItdDFFbXE5MmlNdzdKWi1zaV9lWkR5R0pPcXhGWFVqcnNWTlhod0ZocmxQdTRoeWNYSkJS?oc=5\n\nFull episode: https://open.spotify.com/episode/7jwQhriXZj9WmLHBNhkiqx\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: AOL.com.\n\n#Shorts #ECB #Euro #Inflation #EuropeanEconomy"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-12T17:15:00+00:00"
+    },
+    {
+      "id": "reel_3",
+      "kind": "reel",
+      "story": 3,
+      "time": "17:30",
+      "assets": [
+        "story3_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇪🇺 Changing the Sanctions Calendar So Small Capitals Cannot Say No\n\nEU ambassadors agreed on a twenty-second sanctions package against Russia after Bulgaria dropped its objections. Crucially, sectoral measures will now run for thirty-six months instead of twelve, cutting down opportunities for individual member states to brandish a veto. The system has decided that fewer votes make for much better European harmony.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: SeeNews.\n\n#EuropeanUnion #Sanctions #Russia #Ukraine #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇪🇺 Changing the Sanctions Calendar So Small Capitals Cannot Say No\n\nEU ambassadors agreed on a twenty-second sanctions package against Russia after Bulgaria dropped its objections. Crucially, sectoral measures will now run for thirty-six months instead of twelve, cutting down opportunities for individual member states to brandish a veto. The system has decided that fewer votes make for much better European harmony.\n\n🎧 Full episode: https://open.spotify.com/episode/7jwQhriXZj9WmLHBNhkiqx\n\nAI-generated newscast about real news. Sources: SeeNews.",
+        "tiktok": "The EU figured out how to stop small countries vetoing Russian sanctions. Full episode: link in bio. AI-generated newscast about real news. Sources: SeeNews. #EuropeanUnion #Sanctions #Russia #Ukraine #EuroOnTheRocks",
+        "youtube_title": "How the EU Is Quietly Outsmarting the National Veto #Shorts",
+        "youtube_description": "EU ambassadors agreed on a twenty-second sanctions package against Russia while Slovenia allocated 2.5 million euros for Ukrainian energy repairs.\n\nFull episode: https://open.spotify.com/episode/7jwQhriXZj9WmLHBNhkiqx\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: SeeNews.\n\n#Shorts #EuropeanUnion #Sanctions #Russia #Ukraine"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-12T20:30:00+00:00"
+    }
+  ],
+  "files": {
+    "carousel_00_cover": "carousel_00_cover.png",
+    "carousel_01": "carousel_01_france.png",
+    "card_1": "story1_card_vertical.png",
+    "quote_1": "story1_quote_square.png",
+    "headline_1": "story1_headline_square.png",
+    "carousel_02": "carousel_02_belgium.png",
+    "card_2": "story2_card_vertical.png",
+    "quote_2": "story2_quote_square.png",
+    "carousel_03": "carousel_03_eu.png",
+    "card_3": "story3_card_vertical.png",
+    "quote_3": "story3_quote_square.png",
+    "headline_3": "story3_headline_square.png",
+    "carousel_04": "carousel_04_markets.png",
+    "card_4": "story4_card_vertical.png",
+    "quote_4": "story4_quote_square.png",
+    "headline_4": "story4_headline_square.png",
+    "carousel_99_cta": "carousel_99_cta.png",
+    "reel_1": "story1_audiogram.mp4",
+    "reel_2": "story2_audiogram.mp4",
+    "reel_3": "story3_audiogram.mp4",
+    "headline_video_4": "story4_headline_video.mp4"
+  },
+  "hosted": true,
+  "drive_folder": "https://drive.google.com/drive/folders/11ufgEywh4HfSIxnQq-OChpMoKbUuj-7w"
+}

@@ -2,6 +2,18 @@
 
 Updated automatically after every run.
 
+## 2026-12-12 · Closed on Sunday
+
+Pack: https://drive.google.com/drive/folders/11ufgEywh4HfSIxnQq-OChpMoKbUuj-7w
+
+| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
+|---|---|---|---|---|---|
+| 2026-12-12T12:00 | reel_1 | pending | pending | pending | disabled |
+| 2026-12-12T13:45 | carousel | pending | pending | - | - |
+| 2026-12-12T15:00 | reel_2 | pending | pending | pending | disabled |
+| 2026-12-12T17:15 | headline_4 | pending | pending | pending | disabled |
+| 2026-12-12T20:30 | reel_3 | pending | pending | pending | disabled |
+
 ## 2026-12-11 · The Summit That Never Was
 
 Pack: https://drive.google.com/drive/folders/1hs6c67a_EywIQZQGLEYsKPT8b5GTzUNf
@@ -73,15 +85,3 @@ Pack: https://drive.google.com/drive/folders/1gCQaqabhUmKNhnpeOV5BTabZxtlfceYV
 | 2026-12-06T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/DgnJp65K0uX/)) | done ([view](https://www.facebook.com/1181805260979447)) | done ([view](https://youtube.com/shorts/XwY9p8x45bg)) | disabled |
 | 2026-12-06T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/DgnZprjuSlG/)) | done ([view](https://www.facebook.com/1844858853396223)) | done ([view](https://youtube.com/shorts/mga3DnLu5H4)) | disabled |
 | 2026-12-06T20:30 | reel_3 | done ([view](https://www.instagram.com/reel/DgnuTGnBKn7/)) | done ([view](https://www.facebook.com/1647314427081756)) | done ([view](https://youtube.com/shorts/07C3Iq5Delg)) | disabled |
-
-## 2026-12-05 · The Button Nobody Votes For
-
-Pack: https://drive.google.com/drive/folders/1jOM3Kk8iLF_rX7URqWJWrV3rdB0uQaUo
-
-| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
-|---|---|---|---|---|---|
-| 2026-12-05T12:00 | reel_1 | done ([view](https://www.instagram.com/reel/DgkPYRpSYsP/)) | done ([view](https://www.facebook.com/1681015133820314)) | done ([view](https://youtube.com/shorts/N9-pTZzUcVc)) | disabled |
-| 2026-12-05T13:45 | carousel | done ([view](https://www.instagram.com/p/Dgkax3Nmh30/)) | done ([view](https://www.facebook.com/1537853982738883_122108168031562549)) | - | - |
-| 2026-12-05T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/Dgkj6Ytzq-Y/)) | done ([view](https://www.facebook.com/2770132550070827)) | done ([view](https://youtube.com/shorts/iFGWXYU4Jic)) | disabled |
-| 2026-12-05T17:15 | headline_1 | done ([view](https://www.instagram.com/reel/DgkzFp5Ja-s/)) | done ([view](https://www.facebook.com/1877196903296407)) | done ([view](https://youtube.com/shorts/6lWoGznXUjs)) | disabled |
-| 2026-12-05T20:30 | reel_3 | done ([view](https://www.instagram.com/reel/DglJ_xZu5_C/)) | done ([view](https://www.facebook.com/2379227099502985)) | done ([view](https://youtube.com/shorts/7ekSL4wc6o8)) | disabled |
