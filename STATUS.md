@@ -2,6 +2,18 @@
 
 Updated automatically after every run.
 
+## 2026-12-13 · Forty Cities, Five Vetoes
+
+Pack: https://drive.google.com/drive/folders/18RRx5bXj5MbgbVPner1d1LaJ2Yy9i2FN
+
+| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
+|---|---|---|---|---|---|
+| 2026-12-13T12:00 | reel_1 | held (fact-check unavailable) | held (fact-check unavailable) | held (fact-check unavailable) | disabled |
+| 2026-12-13T13:45 | carousel | held (fact-check unavailable) | held (fact-check unavailable) | - | - |
+| 2026-12-13T15:00 | reel_2 | held (fact-check unavailable) | held (fact-check unavailable) | held (fact-check unavailable) | disabled |
+| 2026-12-13T17:15 | quote_4 | held (fact-check unavailable) | held (fact-check unavailable) | skipped (video only) | disabled |
+| 2026-12-13T20:30 | reel_3 | held (fact-check unavailable) | held (fact-check unavailable) | held (fact-check unavailable) | disabled |
+
 ## 2026-12-12 · Closed on Sunday
 
 Pack: https://drive.google.com/drive/folders/11ufgEywh4HfSIxnQq-OChpMoKbUuj-7w
@@ -73,15 +85,3 @@ Pack: https://drive.google.com/drive/folders/1OO2ZP4gaQ7tDACgaaPtSD1531qXaNZ47
 | 2026-12-07T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/Dgpv0eKMD7y/)) | done ([view](https://www.facebook.com/1143787985119919)) | done ([view](https://youtube.com/shorts/wTCqiAIpquU)) | disabled |
 | 2026-12-07T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/Dgp8v3ihaR8/)) | done ([view](https://www.facebook.com/1473563468177755)) | done ([view](https://youtube.com/shorts/xZbkvbTUc40)) | disabled |
 | 2026-12-07T20:30 | reel_3 | done: reel upload: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError" | done ([view](https://www.facebook.com/2809827012795508)) | done ([view](https://youtube.com/shorts/jMcAnZ70ikQ)) | disabled |
-
-## 2026-12-06 · Name a Date, Moscow
-
-Pack: https://drive.google.com/drive/folders/1gCQaqabhUmKNhnpeOV5BTabZxtlfceYV
-
-| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
-|---|---|---|---|---|---|
-| 2026-12-06T12:00 | reel_1 | done ([view](https://www.instagram.com/reel/Dgm1DqLxb49/)) | done ([view](https://www.facebook.com/2255776052028080)) | done ([view](https://youtube.com/shorts/eWPdSg5ItzI)) | disabled |
-| 2026-12-06T13:45 | carousel | done ([view](https://www.instagram.com/p/DgnAfnBjAhj/)) | done ([view](https://www.facebook.com/1537853982738883_122109194643562549)) | - | - |
-| 2026-12-06T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/DgnJp65K0uX/)) | done ([view](https://www.facebook.com/1181805260979447)) | done ([view](https://youtube.com/shorts/XwY9p8x45bg)) | disabled |
-| 2026-12-06T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/DgnZprjuSlG/)) | done ([view](https://www.facebook.com/1844858853396223)) | done ([view](https://youtube.com/shorts/mga3DnLu5H4)) | disabled |
-| 2026-12-06T20:30 | reel_3 | done ([view](https://www.instagram.com/reel/DgnuTGnBKn7/)) | done ([view](https://www.facebook.com/1647314427081756)) | done ([view](https://youtube.com/shorts/07C3Iq5Delg)) | disabled |
