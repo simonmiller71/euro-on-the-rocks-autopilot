@@ -12,7 +12,7 @@ Pack: https://drive.google.com/drive/folders/1bHphs-CEic7UiQcbFPeDxVMZJucL396p
 | 2026-12-14T13:45 | carousel | done ([view](https://www.instagram.com/p/Dg7nq3KD8Nh/)) | done ([view](https://www.facebook.com/1537853982738883_122113157871562549)) | - | - |
 | 2026-12-14T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/Dg7wTWfPLMx/)) | done ([view](https://www.facebook.com/3057856301253214)) | done ([view](https://youtube.com/shorts/w5Egq9baHSk)) | disabled |
 | 2026-12-14T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/Dg7-EFLNINg/)) | done ([view](https://www.facebook.com/1180975401186448)) | done ([view](https://youtube.com/shorts/4_N6kvdul-4)) | disabled |
-| 2026-12-14T20:30 | reel_3 | pending | pending | pending | disabled |
+| 2026-12-14T20:30 | reel_3 | done ([view](https://www.instagram.com/reel/Dg8VCN6KxTg/)) | done ([view](https://www.facebook.com/1509258354480075)) | done ([view](https://youtube.com/shorts/vgI2Gb-A57A)) | disabled |
 
 ## 2026-12-13 · Forty Cities, Five Vetoes
 
