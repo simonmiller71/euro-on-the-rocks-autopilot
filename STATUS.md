@@ -2,6 +2,18 @@
 
 Updated automatically after every run.
 
+## 2026-12-14 · Welcome In, Sit Quietly
+
+Pack: https://drive.google.com/drive/folders/1bHphs-CEic7UiQcbFPeDxVMZJucL396p
+
+| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
+|---|---|---|---|---|---|
+| 2026-12-14T12:00 | reel_1 | pending | pending | pending | disabled |
+| 2026-12-14T13:45 | carousel | pending | pending | - | - |
+| 2026-12-14T15:00 | reel_2 | pending | pending | pending | disabled |
+| 2026-12-14T17:15 | headline_4 | pending | pending | pending | disabled |
+| 2026-12-14T20:30 | reel_3 | pending | pending | pending | disabled |
+
 ## 2026-12-13 · Forty Cities, Five Vetoes
 
 Pack: https://drive.google.com/drive/folders/18RRx5bXj5MbgbVPner1d1LaJ2Yy9i2FN
@@ -73,15 +85,3 @@ Pack: https://drive.google.com/drive/folders/1M5rKRUpygZjjQ-aZW183Goc8i5YULJ_w
 | 2026-12-08T15:00 | reel_2 | done: reel upload: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError" | done ([view](https://www.facebook.com/1644378790758841)) | done ([view](https://youtube.com/shorts/NeBWRyWPmRo)) | disabled |
 | 2026-12-08T17:15 | headline_1 | done ([view](https://www.instagram.com/reel/DgshauBvPph/)) | done ([view](https://www.facebook.com/1864201591586877)) | done ([view](https://youtube.com/shorts/V9lI46E8_Kg)) | disabled |
 | 2026-12-08T20:30 | reel_3 | done: reel upload: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError" | done ([view](https://www.facebook.com/1185692567326007)) | done ([view](https://youtube.com/shorts/dAaQhWeMHdY)) | disabled |
-
-## 2026-12-07 · The Carbon Rebellion
-
-Pack: https://drive.google.com/drive/folders/1OO2ZP4gaQ7tDACgaaPtSD1531qXaNZ47
-
-| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
-|---|---|---|---|---|---|
-| 2026-12-07T12:00 | reel_1 | done ([view](https://www.instagram.com/reel/DgpaaFtM_Gh/)) | done ([view](https://www.facebook.com/2585507825265174)) | done ([view](https://youtube.com/shorts/MrscuwClD_E)) | disabled |
-| 2026-12-07T13:45 | carousel | done ([view](https://www.instagram.com/p/Dgpl2RxnDui/)) | done ([view](https://www.facebook.com/1537853982738883_122109943521562549)) | - | - |
-| 2026-12-07T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/Dgpv0eKMD7y/)) | done ([view](https://www.facebook.com/1143787985119919)) | done ([view](https://youtube.com/shorts/wTCqiAIpquU)) | disabled |
-| 2026-12-07T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/Dgp8v3ihaR8/)) | done ([view](https://www.facebook.com/1473563468177755)) | done ([view](https://youtube.com/shorts/xZbkvbTUc40)) | disabled |
-| 2026-12-07T20:30 | reel_3 | done: reel upload: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError" | done ([view](https://www.facebook.com/2809827012795508)) | done ([view](https://youtube.com/shorts/jMcAnZ70ikQ)) | disabled |

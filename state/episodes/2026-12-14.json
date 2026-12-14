@@ -1,0 +1,434 @@
+{
+  "day": "2026-12-14",
+  "title": "Welcome In, Sit Quietly",
+  "spotify_url": "https://open.spotify.com/episode/1kHAIEYoeprjYubUYxwq7l",
+  "plan_source": "gemini",
+  "factcheck_status": "ok",
+  "factcheck_problems": [],
+  "stories": [
+    {
+      "country": "Montenegro",
+      "flag": "🇲🇪",
+      "kicker": "MONTENEGRO",
+      "headline": "Montenegro offered EU membership, provided it keeps entirely quiet",
+      "dek": "France, Germany, and the Netherlands are pushing to insert a 15-year veto ban into Montenegro's EU accession treaty.",
+      "stats": [
+        {
+          "value": "15 years",
+          "label": "proposed veto ban"
+        }
+      ],
+      "quote_sentences": [
+        7,
+        8
+      ],
+      "clip_sentences": [
+        19,
+        23
+      ],
+      "outlets": [
+        "European Western Balkans",
+        "German Council on Foreign Relations",
+        "TodayPress.tv",
+        "1TV.GE"
+      ],
+      "hashtags": [
+        "#Montenegro",
+        "#EUEnlargement",
+        "#EuropeanUnion",
+        "#Brussels"
+      ],
+      "blurb": "France, Germany, and the Netherlands want Montenegro's accession treaty to bar it from exercising its veto for fifteen years. Podgorica would be granted a seat at the European table, provided it remains strictly decorative. Joining the club now evidently begins with a prolonged diplomatic childhood.",
+      "tiktok_line": "The EU wants Montenegro to join, on condition it stays silent until 2043.",
+      "youtube_title": "The EU's New Rule for Joining: Keep Your Mouth Shut",
+      "id": 1,
+      "quote": "That is not a probationary period. That is a childhood.",
+      "clip_text": "France wants insurance against another awkward veto. Germany wants enlargement without another Hungary shaped headache, though nobody needs to say the name aloud. The Netherlands wants budget discipline. Cyprus wants the principle that small states are not decorative. Each capital is defending its own interest, and Montenegro is learning that joining Europe means first being discussed as a risk to be managed.",
+      "press": null
+    },
+    {
+      "country": "EU",
+      "flag": "🇪🇺",
+      "kicker": "EU",
+      "headline": "Europe and India prepare to sign a long-delayed trade agreement",
+      "dek": "The EU and India are scheduled to sign a free trade agreement Wednesday, slashing steep Indian duties on European exports.",
+      "stats": [
+        {
+          "value": "110% → 10%",
+          "label": "quota car tariff drop"
+        },
+        {
+          "value": "250,000",
+          "label": "annual vehicle quota"
+        }
+      ],
+      "quote_sentences": [
+        55,
+        55
+      ],
+      "clip_sentences": [
+        53,
+        55
+      ],
+      "outlets": [
+        "Council",
+        "European Union",
+        "Euronews.com",
+        "EU Today"
+      ],
+      "hashtags": [
+        "#EUTrade",
+        "#India",
+        "#FreeTrade",
+        "#Brussels"
+      ],
+      "blurb": "Brussels and New Delhi are set to sign their free trade agreement on Wednesday, slashing car tariffs from 110% to 10% under an annual quota. European exporters stand to save billions in duties across autos, wine, and machinery. Still, signature is not ratification, and Brussels specialises in the distance between the photo-op and reality.",
+      "tiktok_line": "Brussels and India just agreed to slash car tariffs from 110% to 10%.",
+      "youtube_title": "EU and India Clinch Trade Deal—Now for Ratification",
+      "id": 2,
+      "quote": "But signature is not entry into force, and Europe specialises in the gap between the photograph and the fact.",
+      "clip_text": "The Council estimates annual tariff savings of around four billion euros for European exporters. German carmakers, French wine growers, and Italian machinery firms can all read that paragraph with pleasure, each for entirely national reasons. But signature is not entry into force, and Europe specialises in the gap between the photograph and the fact.",
+      "press": {
+        "title": "EU–India Trade Agreement Opens a New Front in Europe’s Economic Diversification Strategy",
+        "outlet": "EU Today",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRUY4SDl3N0VEVDRhNGJ6elg3MlFaRnl5VXZHLS1kOTUzZlM3aGN0eXhFWFNlMVFBNFJlcWgxMzFjMUZRaTFTeFpWSTVPbi1uY1ZRNWFmQzRYaktmcmdtaUhiSXlqVkNTelZvenJhb0lWdnY2c0F3OFFkNHlqVzNHOA?oc=5",
+        "date": "2026-12-11"
+      }
+    },
+    {
+      "country": "Portugal",
+      "flag": "🇵🇹",
+      "kicker": "PORTUGAL",
+      "headline": "Housing protesters across Portugal decorate a Christmas tree with demands",
+      "dek": "Demonstrators marched across eighteen Portuguese cities on Saturday demanding the withdrawal of rental law changes.",
+      "stats": [
+        {
+          "value": "18",
+          "label": "cities with protests"
+        }
+      ],
+      "quote_sentences": [
+        38,
+        39
+      ],
+      "clip_sentences": [
+        33,
+        34
+      ],
+      "outlets": [
+        "Euronews.com",
+        "Portugal Resident",
+        "Demócrata",
+        "IFN"
+      ],
+      "hashtags": [
+        "#Portugal",
+        "#HousingCrisis",
+        "#Lisbon",
+        "#Porto"
+      ],
+      "blurb": "Thousands rallied across eighteen Portuguese cities on Saturday to resist rental reforms that could speed up evictions. In Porto, demonstrators even decorated a Christmas tree with their housing demands. The government wants a functional rental market, while renters merely want a home that does not devour the entire paycheck.",
+      "tiktok_line": "Protesters in Portugal hung housing demands on a Christmas tree.",
+      "youtube_title": "Christmas Tree Protests: Portugal's Housing Crisis Hits 18 Cities",
+      "id": 3,
+      "quote": "Portugal's government wants a rental market that functions. Portugal's renters want a home that does not consume the month.",
+      "clip_text": "The street beat takes us to Portugal, where housing protesters marched in eighteen cities on Saturday, from Viana do Castelo to Faro and out to Madeira and the Azores. In Porto, demonstrators put their demands on a Christmas tree as the march crossed the city centre toward the Ribeira, which is festive, photogenic, and a sad comment on the price of a roof.",
+      "press": {
+        "title": "Thousands of people protest in 18 cities of Portugal against the cost of housing",
+        "outlet": "Demócrata",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSW15M0ZraFhxc2FfbW4tc3I3Z1VSeFhubWl0OG1zVTdzVWlaZ3hpakk4OW9lUmo3dTQzd3pjaHRlbUdCMWJ2NEpkZTcxOTBfZWhEY290clBNbjh1R3FkcldLdzVYWVpVOEsxdHBrSzYzYTZ6aGx3cmxvNUMxUlRCQ0NWZGQzWWF3dFNpZ1dvaFRFelZtajI5Q3ZsTFpjemdCV2pEMWp3ZmNZOEVOenNMLWlOQ1VvOXdxeG9Sa3RSckzSAcYBQVVfeXFMTlFxSFYxaTR4X0VpM3FfN2hMMlVORlVKdGFYSHNXN1ZJMXJIY2dCNXRjdmhPYkNEUS0zdXp4N1h2akFBaXpvZ1JIc2xfdmFaQUttUlFPVWpKRTJiZjVDM0FWQUhHUGdVSHVpVDNmU3ZmbkVkN04yLVBvbF9JdmRyNGJyUURZVnRxanlhVE5CNGxFWGtRaTlLb0RmR192NFRvV0I0UGM4WnRENHVlc2JsOUNzLWVBQWRkM1BsWW05QWJUc1RkZEhn?oc=5",
+        "date": "2026-12-12"
+      }
+    },
+    {
+      "country": "Spain",
+      "flag": "🇪🇸",
+      "kicker": "SPAIN",
+      "headline": "Thirty thousand march in Madrid as teachers' strike nears two months",
+      "dek": "Approximately 30,000 demonstrators rallied in Madrid on Sunday behind public school teachers striking for lower workloads and better pay.",
+      "stats": [
+        {
+          "value": "30,000",
+          "label": "demonstrators in Madrid"
+        },
+        {
+          "value": "~2 months",
+          "label": "duration of teachers' strike"
+        }
+      ],
+      "quote_sentences": [
+        47,
+        47
+      ],
+      "clip_sentences": [
+        42,
+        43
+      ],
+      "outlets": [
+        "Demócrata",
+        "El Constitucional",
+        "RUSSPAIN.com"
+      ],
+      "hashtags": [
+        "#Spain",
+        "#Madrid",
+        "#HuelgaEducacion",
+        "#PublicServices"
+      ],
+      "blurb": "Around 30,000 people took to the streets of Madrid on Sunday to back public school teachers whose strike is approaching two months. Educators are asking for smaller classes, less paperwork, and higher wages. As usual, the state promises world-class services, staff present the bill, and authorities discover the cupboard is bare.",
+      "tiktok_line": "30,000 people marched in Madrid as teachers' strike hits two months.",
+      "youtube_title": "Madrid Teachers' Strike Nears Two Months as 30,000 March",
+      "id": 4,
+      "quote": "The state promises services, the staff present the bill, and the government discovers the cupboard is bare.",
+      "clip_text": "In Madrid, around thirty thousand people marched from Atocha to Plaza de España behind public school teachers whose indefinite strike is approaching two months. The teachers want smaller classes, fewer teaching hours, less paperwork, and a pay rise, and the regional government insists negotiations belong in the official sectoral board rather than with the strike committee.",
+      "press": {
+        "title": "Striking teachers block Madrid's Gran Vía again and set up 28 desks to demand that Ayuso sit down to negotiate",
+        "outlet": "El Constitucional",
+        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRHlUVjg0eGVpdzBKd0c5WDZzMkpxVnNldUNFTEJkaUhlVHZPbGgyWG5LLUFpc0NCb2g2QjdEdFVEbG5UWkctX3hBNEhUQ0UwWFA2RnRTbHFkald4MXhuLWpUM3RWZ2huNFFvdEF1REhWaDcwcTlQZVVxcDFFR1ZERHF4bzhtWEF4TzNaUGw4MElwanA3VG1nN0RFUm0ya1pIbEZURTdaRjlOQlRER1ZhZWM2WjJHNzU4LUdzSF9McjlEV3lLSEdwel85R05KdFZjdjNZUzFTSklscVdELUxnT21FSmNiMFVKNks2MUVhZDk5Q0N6b183MjgwbEFzTkN6RFFlMTdVcmc?oc=5",
+        "date": "2026-12-10"
+      }
+    }
+  ],
+  "clips": {
+    "1": {
+      "file": "story1_audiogram.mp4",
+      "start": 142.26,
+      "end": 169.22,
+      "seconds": 27.0,
+      "aligned": true
+    },
+    "2": {
+      "file": "story2_audiogram.mp4",
+      "start": 398.08,
+      "end": 422.89,
+      "seconds": 24.8,
+      "aligned": true
+    },
+    "3": {
+      "file": "story3_audiogram.mp4",
+      "start": 227.65,
+      "end": 251.33,
+      "seconds": 23.7,
+      "aligned": true
+    },
+    "headline_4": {
+      "file": "story4_headline_video.mp4",
+      "start": 349.5,
+      "end": 356.32,
+      "seconds": 6.8,
+      "aligned": true
+    }
+  },
+  "posts": [
+    {
+      "id": "reel_1",
+      "kind": "reel",
+      "story": 1,
+      "time": "09:00",
+      "assets": [
+        "story1_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇲🇪 Montenegro offered EU membership, provided it keeps entirely quiet\n\nFrance, Germany, and the Netherlands want Montenegro's accession treaty to bar it from exercising its veto for fifteen years. Podgorica would be granted a seat at the European table, provided it remains strictly decorative. Joining the club now evidently begins with a prolonged diplomatic childhood.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: European Western Balkans, German Council on Foreign Relations, TodayPress.tv, 1TV.GE.\n\n#Montenegro #EUEnlargement #EuropeanUnion #Brussels #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇲🇪 Montenegro offered EU membership, provided it keeps entirely quiet\n\nFrance, Germany, and the Netherlands want Montenegro's accession treaty to bar it from exercising its veto for fifteen years. Podgorica would be granted a seat at the European table, provided it remains strictly decorative. Joining the club now evidently begins with a prolonged diplomatic childhood.\n\n🎧 Full episode: https://open.spotify.com/episode/1kHAIEYoeprjYubUYxwq7l\n\nAI-generated newscast about real news. Sources: European Western Balkans, German Council on Foreign Relations, TodayPress.tv, 1TV.GE.",
+        "tiktok": "The EU wants Montenegro to join, on condition it stays silent until 2043. Full episode: link in bio. AI-generated newscast about real news. Sources: European Western Balkans, German Council on Foreign Relations, TodayPress.tv, 1TV.GE. #Montenegro #EUEnlargement #EuropeanUnion #Brussels #EuroOnTheRocks",
+        "youtube_title": "The EU's New Rule for Joining: Keep Your Mouth Shut #Shorts",
+        "youtube_description": "France, Germany, and the Netherlands are pushing to insert a 15-year veto ban into Montenegro's EU accession treaty.\n\nFull episode: https://open.spotify.com/episode/1kHAIEYoeprjYubUYxwq7l\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: European Western Balkans, German Council on Foreign Relations, TodayPress.tv, 1TV.GE.\n\n#Shorts #Montenegro #EUEnlargement #EuropeanUnion #Brussels"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-14T12:00:00+00:00"
+    },
+    {
+      "id": "carousel",
+      "kind": "carousel",
+      "story": null,
+      "time": "10:45",
+      "assets": [
+        "carousel_00_cover.png",
+        "carousel_01_montenegro.png",
+        "carousel_02_eu.png",
+        "carousel_03_portugal.png",
+        "carousel_04_spain.png",
+        "carousel_99_cta.png"
+      ],
+      "caption": {
+        "instagram": "Muzzled newcomers, massive trade deals, and winter strikes across Europe today. ⬅️ Swipe for today in Europe.\n\n1. 🇲🇪 Montenegro offered EU membership, provided it keeps entirely quiet\n2. 🇪🇺 Europe and India prepare to sign a long-delayed trade agreement\n3. 🇵🇹 Housing protesters across Portugal decorate a Christmas tree with demands\n4. 🇪🇸 Thirty thousand march in Madrid as teachers' strike nears two months\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: 1TV.GE, Council, Demócrata, EU Today, El Constitucional, Euronews.com, European Union, European Western Balkans, German Council on Foreign Relations, IFN, Portugal Resident, RUSSPAIN.com, TodayPress.tv.\n\n#Montenegro #EUEnlargement #EUTrade #India #Portugal #HousingCrisis #Spain #Madrid #EuroOnTheRocks #Europe",
+        "facebook": "Welcome In, Sit Quietly: Montenegro muzzled. India signs. Portugal protests. Spain marches.\n\n🇲🇪 France, Germany, and the Netherlands are pushing to insert a 15-year veto ban into Montenegro's EU accession treaty.\n🇪🇺 The EU and India are scheduled to sign a free trade agreement Wednesday, slashing steep Indian duties on European exports.\n🇵🇹 Demonstrators marched across eighteen Portuguese cities on Saturday demanding the withdrawal of rental law changes.\n🇪🇸 Approximately 30,000 demonstrators rallied in Madrid on Sunday behind public school teachers striking for lower workloads and better pay.\n\n🎧 Listen: https://open.spotify.com/episode/1kHAIEYoeprjYubUYxwq7l\n\nAI-generated newscast about real news. Sources: 1TV.GE, Council, Demócrata, EU Today, El Constitucional, Euronews.com, European Union, European Western Balkans, German Council on Foreign Relations, IFN, Portugal Resident, RUSSPAIN.com, TodayPress.tv."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-14T13:45:00+00:00"
+    },
+    {
+      "id": "reel_2",
+      "kind": "reel",
+      "story": 2,
+      "time": "12:00",
+      "assets": [
+        "story2_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇪🇺 Europe and India prepare to sign a long-delayed trade agreement\n\nBrussels and New Delhi are set to sign their free trade agreement on Wednesday, slashing car tariffs from 110% to 10% under an annual quota. European exporters stand to save billions in duties across autos, wine, and machinery. Still, signature is not ratification, and Brussels specialises in the distance between the photo-op and reality.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Council, European Union, Euronews.com, EU Today.\n\n#EUTrade #India #FreeTrade #Brussels #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇪🇺 Europe and India prepare to sign a long-delayed trade agreement\n\nBrussels and New Delhi are set to sign their free trade agreement on Wednesday, slashing car tariffs from 110% to 10% under an annual quota. European exporters stand to save billions in duties across autos, wine, and machinery. Still, signature is not ratification, and Brussels specialises in the distance between the photo-op and reality.\n\n🎧 Full episode: https://open.spotify.com/episode/1kHAIEYoeprjYubUYxwq7l\n\nAI-generated newscast about real news. Sources: Council, European Union, Euronews.com, EU Today.",
+        "tiktok": "Brussels and India just agreed to slash car tariffs from 110% to 10%. Full episode: link in bio. AI-generated newscast about real news. Sources: Council, European Union, Euronews.com, EU Today. #EUTrade #India #FreeTrade #Brussels #EuroOnTheRocks",
+        "youtube_title": "EU and India Clinch Trade Deal—Now for Ratification #Shorts",
+        "youtube_description": "The EU and India are scheduled to sign a free trade agreement Wednesday, slashing steep Indian duties on European exports.\n\nFull episode: https://open.spotify.com/episode/1kHAIEYoeprjYubUYxwq7l\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Council, European Union, Euronews.com, EU Today.\n\n#Shorts #EUTrade #India #FreeTrade #Brussels"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-14T15:00:00+00:00"
+    },
+    {
+      "id": "headline_4",
+      "kind": "video",
+      "story": 4,
+      "time": "14:15",
+      "assets": [
+        "story4_headline_video.mp4"
+      ],
+      "caption": {
+        "instagram": "🇪🇸 30,000 people marched in Madrid as teachers' strike hits two months.\n\nApproximately 30,000 demonstrators rallied in Madrid on Sunday behind public school teachers striking for lower workloads and better pay.\n\n🎧 Full episode on Spotify, link in bio.\n\nHeadline: El Constitucional. AI-generated newscast about real news. Sources: Demócrata, El Constitucional, RUSSPAIN.com.\n\n#Spain #Madrid #HuelgaEducacion #PublicServices #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇪🇸 30,000 people marched in Madrid as teachers' strike hits two months.\n\n“Striking teachers block Madrid's Gran Vía again and set up 28 desks to demand that Ayuso sit down to negotiate” (El Constitucional): https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRHlUVjg0eGVpdzBKd0c5WDZzMkpxVnNldUNFTEJkaUhlVHZPbGgyWG5LLUFpc0NCb2g2QjdEdFVEbG5UWkctX3hBNEhUQ0UwWFA2RnRTbHFkald4MXhuLWpUM3RWZ2huNFFvdEF1REhWaDcwcTlQZVVxcDFFR1ZERHF4bzhtWEF4TzNaUGw4MElwanA3VG1nN0RFUm0ya1pIbEZURTdaRjlOQlRER1ZhZWM2WjJHNzU4LUdzSF9McjlEV3lLSEdwel85R05KdFZjdjNZUzFTSklscVdELUxnT21FSmNiMFVKNks2MUVhZDk5Q0N6b183MjgwbEFzTkN6RFFlMTdVcmc?oc=5\n\nApproximately 30,000 demonstrators rallied in Madrid on Sunday behind public school teachers striking for lower workloads and better pay.\n\n🎧 https://open.spotify.com/episode/1kHAIEYoeprjYubUYxwq7l\n\nAI-generated newscast about real news. Sources: Demócrata, El Constitucional, RUSSPAIN.com.",
+        "tiktok": "30,000 people marched in Madrid as teachers' strike hits two months. Headline: El Constitucional. Full episode: link in bio. AI-generated newscast about real news. Sources: Demócrata, El Constitucional, RUSSPAIN.com. #Spain #Madrid #HuelgaEducacion #PublicServices #EuroOnTheRocks",
+        "youtube_title": "30,000 people marched in Madrid as teachers' strike hits two months. #Shorts",
+        "youtube_description": "Approximately 30,000 demonstrators rallied in Madrid on Sunday behind public school teachers striking for lower workloads and better pay.\n\nHeadline shown: “Striking teachers block Madrid's Gran Vía again and set up 28 desks to demand that Ayuso sit down to negotiate” (El Constitucional) https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRHlUVjg0eGVpdzBKd0c5WDZzMkpxVnNldUNFTEJkaUhlVHZPbGgyWG5LLUFpc0NCb2g2QjdEdFVEbG5UWkctX3hBNEhUQ0UwWFA2RnRTbHFkald4MXhuLWpUM3RWZ2huNFFvdEF1REhWaDcwcTlQZVVxcDFFR1ZERHF4bzhtWEF4TzNaUGw4MElwanA3VG1nN0RFUm0ya1pIbEZURTdaRjlOQlRER1ZhZWM2WjJHNzU4LUdzSF9McjlEV3lLSEdwel85R05KdFZjdjNZUzFTSklscVdELUxnT21FSmNiMFVKNks2MUVhZDk5Q0N6b183MjgwbEFzTkN6RFFlMTdVcmc?oc=5\n\nFull episode: https://open.spotify.com/episode/1kHAIEYoeprjYubUYxwq7l\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Demócrata, El Constitucional, RUSSPAIN.com.\n\n#Shorts #Spain #Madrid #HuelgaEducacion #PublicServices"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-14T17:15:00+00:00"
+    },
+    {
+      "id": "reel_3",
+      "kind": "reel",
+      "story": 3,
+      "time": "17:30",
+      "assets": [
+        "story3_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇵🇹 Housing protesters across Portugal decorate a Christmas tree with demands\n\nThousands rallied across eighteen Portuguese cities on Saturday to resist rental reforms that could speed up evictions. In Porto, demonstrators even decorated a Christmas tree with their housing demands. The government wants a functional rental market, while renters merely want a home that does not devour the entire paycheck.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Euronews.com, Portugal Resident, Demócrata, IFN.\n\n#Portugal #HousingCrisis #Lisbon #Porto #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇵🇹 Housing protesters across Portugal decorate a Christmas tree with demands\n\nThousands rallied across eighteen Portuguese cities on Saturday to resist rental reforms that could speed up evictions. In Porto, demonstrators even decorated a Christmas tree with their housing demands. The government wants a functional rental market, while renters merely want a home that does not devour the entire paycheck.\n\n🎧 Full episode: https://open.spotify.com/episode/1kHAIEYoeprjYubUYxwq7l\n\nAI-generated newscast about real news. Sources: Euronews.com, Portugal Resident, Demócrata, IFN.",
+        "tiktok": "Protesters in Portugal hung housing demands on a Christmas tree. Full episode: link in bio. AI-generated newscast about real news. Sources: Euronews.com, Portugal Resident, Demócrata, IFN. #Portugal #HousingCrisis #Lisbon #Porto #EuroOnTheRocks",
+        "youtube_title": "Christmas Tree Protests: Portugal's Housing Crisis Hits 18 Cities #Shorts",
+        "youtube_description": "Demonstrators marched across eighteen Portuguese cities on Saturday demanding the withdrawal of rental law changes.\n\nFull episode: https://open.spotify.com/episode/1kHAIEYoeprjYubUYxwq7l\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Euronews.com, Portugal Resident, Demócrata, IFN.\n\n#Shorts #Portugal #HousingCrisis #Lisbon #Porto"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-14T20:30:00+00:00"
+    }
+  ],
+  "files": {
+    "carousel_00_cover": "carousel_00_cover.png",
+    "carousel_01": "carousel_01_montenegro.png",
+    "card_1": "story1_card_vertical.png",
+    "quote_1": "story1_quote_square.png",
+    "carousel_02": "carousel_02_eu.png",
+    "card_2": "story2_card_vertical.png",
+    "quote_2": "story2_quote_square.png",
+    "headline_2": "story2_headline_square.png",
+    "carousel_03": "carousel_03_portugal.png",
+    "card_3": "story3_card_vertical.png",
+    "quote_3": "story3_quote_square.png",
+    "headline_3": "story3_headline_square.png",
+    "carousel_04": "carousel_04_spain.png",
+    "card_4": "story4_card_vertical.png",
+    "quote_4": "story4_quote_square.png",
+    "headline_4": "story4_headline_square.png",
+    "carousel_99_cta": "carousel_99_cta.png",
+    "reel_1": "story1_audiogram.mp4",
+    "reel_2": "story2_audiogram.mp4",
+    "reel_3": "story3_audiogram.mp4",
+    "headline_video_4": "story4_headline_video.mp4"
+  },
+  "hosted": true,
+  "drive_folder": "https://drive.google.com/drive/folders/1bHphs-CEic7UiQcbFPeDxVMZJucL396p"
+}
