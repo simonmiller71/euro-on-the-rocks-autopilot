@@ -2,6 +2,18 @@
 
 Updated automatically after every run.
 
+## 2026-12-15 · The Farm Gate Stays Shut
+
+Pack: https://drive.google.com/drive/folders/1FiLCZcxpacX1PLDv9jT4K2rq7wQqhQV7
+
+| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
+|---|---|---|---|---|---|
+| 2026-12-15T12:00 | reel_1 | pending | pending | pending | disabled |
+| 2026-12-15T13:45 | carousel | pending | pending | - | - |
+| 2026-12-15T15:00 | reel_2 | pending | pending | pending | disabled |
+| 2026-12-15T17:15 | headline_1 | pending | pending | pending | disabled |
+| 2026-12-15T20:30 | reel_3 | pending | pending | pending | disabled |
+
 ## 2026-12-14 · Welcome In, Sit Quietly
 
 Pack: https://drive.google.com/drive/folders/1bHphs-CEic7UiQcbFPeDxVMZJucL396p
@@ -73,15 +85,3 @@ Pack: https://drive.google.com/drive/folders/1OnGXIq85lEVdy7nC-LmgciuNwp-T_vXh
 | 2026-12-09T15:00 | reel_2 | done: reel upload: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError" | done ([view](https://www.facebook.com/1157083103395578)) | done ([view](https://youtube.com/shorts/8VcOQGni7uI)) | disabled |
 | 2026-12-09T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/DgvGskEKZPJ/)) | done ([view](https://www.facebook.com/1026199277205681)) | done ([view](https://youtube.com/shorts/QJpqZdSRERM)) | disabled |
 | 2026-12-09T20:30 | reel_3 | done ([view](https://www.instagram.com/reel/DgvdgChOUio/)) | done ([view](https://www.facebook.com/1060830583709881)) | done ([view](https://youtube.com/shorts/OWRL_9hqbTM)) | disabled |
-
-## 2026-12-08 · The Lifeline Le Pen Threw
-
-Pack: https://drive.google.com/drive/folders/1M5rKRUpygZjjQ-aZW183Goc8i5YULJ_w
-
-| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
-|---|---|---|---|---|---|
-| 2026-12-08T12:00 | reel_1 | done ([view](https://www.instagram.com/reel/Dgr_Bf4FrQu/)) | done ([view](https://www.facebook.com/1165562412504776)) | done ([view](https://youtube.com/shorts/QUywcPZtKKY)) | disabled |
-| 2026-12-08T13:45 | carousel | done ([view](https://www.instagram.com/p/DgsKsbuDOzP/)) | done ([view](https://www.facebook.com/1537853982738883_122110563549562549)) | - | - |
-| 2026-12-08T15:00 | reel_2 | done: reel upload: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError" | done ([view](https://www.facebook.com/1644378790758841)) | done ([view](https://youtube.com/shorts/NeBWRyWPmRo)) | disabled |
-| 2026-12-08T17:15 | headline_1 | done ([view](https://www.instagram.com/reel/DgshauBvPph/)) | done ([view](https://www.facebook.com/1864201591586877)) | done ([view](https://youtube.com/shorts/V9lI46E8_Kg)) | disabled |
-| 2026-12-08T20:30 | reel_3 | done: reel upload: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError" | done ([view](https://www.facebook.com/1185692567326007)) | done ([view](https://youtube.com/shorts/dAaQhWeMHdY)) | disabled |

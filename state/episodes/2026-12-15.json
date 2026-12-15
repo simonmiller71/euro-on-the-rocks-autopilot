@@ -1,0 +1,431 @@
+{
+  "day": "2026-12-15",
+  "title": "The Farm Gate Stays Shut",
+  "spotify_url": "https://open.spotify.com/episode/1GDpRq1KF5JqOiZs20VctC",
+  "plan_source": "gemini",
+  "factcheck_status": "ok",
+  "factcheck_problems": [],
+  "stories": [
+    {
+      "country": "Poland & Hungary",
+      "flag": "🇪🇺",
+      "kicker": "EU ENLARGEMENT",
+      "headline": "Poland and Hungary slam the farm gate on Ukraine's EU talks",
+      "dek": "Warsaw and Budapest blocked the opening of the agriculture cluster for Ukraine's accession talks over domestic market protections.",
+      "stats": [
+        {
+          "value": "6",
+          "label": "capitals with reservations"
+        }
+      ],
+      "quote_sentences": [
+        18,
+        19
+      ],
+      "clip_sentences": [
+        17,
+        20
+      ],
+      "outlets": [
+        "Kyiv Post",
+        "UkraMedia News",
+        "Odessa Journal"
+      ],
+      "hashtags": [
+        "#Ukraine",
+        "#Poland",
+        "#Hungary",
+        "#EU"
+      ],
+      "blurb": "It is remarkably easy to applaud Ukraine in a communiqué. It is rather harder to tell your own farmers that a vast agricultural neighbor is joining the club. Poland and Hungary have officially put their shoulders against the farm gate.",
+      "tiktok_line": "Six capitals, six shopping lists, and one door that stays firmly shut.",
+      "youtube_title": "Poland and Hungary Block Ukraine's EU Farm Talks",
+      "id": 1,
+      "quote": "Nobody has to make a grand speech about geopolitics. You simply fold your arms, mention grain prices, and watch the timetable slide into next year.",
+      "clip_text": "Hungary, for its part, has discovered that farm safeguards make a splendidly respectable veto. Nobody has to make a grand speech about geopolitics. You simply fold your arms, mention grain prices, and watch the timetable slide into next year. If Brussels wanted a lesson in how small and medium sized countries bend the big project to national interests, this week is providing the seminar, free of charge.",
+      "press": {
+        "title": "Poland and EU Allies Block Opening of Ukraine’s Agriculture Accession Talks",
+        "outlet": "Kyiv Post",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03Wng5RktPN0hkbUFGVDNsclJuV2V4N2tfVDA3U3kzSjZmaldpUTh4OVI3TmpHSDdBSFIydFZQQy03TWoteVRGTmh3MA?oc=5",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "country": "Greece",
+      "flag": "🇬🇷",
+      "kicker": "GREECE",
+      "headline": "Greek taxi drivers strike as green mandates meet empty pockets",
+      "dek": "Athens cabbies launched a 24-hour strike against mandatory electric vehicle switches as budget debates conclude.",
+      "stats": [
+        {
+          "value": "24h",
+          "label": "taxi strike duration"
+        },
+        {
+          "value": "2.3%",
+          "label": "projected growth"
+        }
+      ],
+      "quote_sentences": [
+        38,
+        39
+      ],
+      "clip_sentences": [
+        37,
+        40
+      ],
+      "outlets": [
+        "GTP Headlines",
+        "News 24/7",
+        "TradingView"
+      ],
+      "hashtags": [
+        "#Greece",
+        "#Athens",
+        "#Strike",
+        "#EUTax"
+      ],
+      "blurb": "A Greek taxi driver being ordered into an electric car he cannot afford is not experiencing the green transition as a noble continental mission. He is experiencing it as a rather hefty bill.",
+      "tiktok_line": "European destiny arrives at home as somebody else's personal expense.",
+      "youtube_title": "Greek Taxis Parked As Green Mandates Hit Wallets",
+      "id": 2,
+      "quote": "A Greek taxi driver being ordered into an electric car he cannot afford is not experiencing the green transition as a noble continental mission. He is experiencing it as a bill.",
+      "clip_text": "There is a pattern here that Brussels prefers not to name. A Greek taxi driver being ordered into an electric car he cannot afford is not experiencing the green transition as a noble continental mission. He is experiencing it as a bill. Polish farmers, Belgian teachers, and Greek cabbies are all making the same discovery from different ends of the map, which is that policies written as European destiny arrive at home as somebody's personal expense.",
+      "press": {
+        "title": "Athens Taxis to Strike for 24 Hours on December 15",
+        "outlet": "GTP Headlines",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc0wtaHNqQzBaSFY3MlRrVlZSQktmYkNiczNsd0J2bFFhMVJ3cWtCS09XMGZQdVJmS2dWYnQ5amlFckVocF9jeVFWZzBGU1RkODRqSHRRUjI4NlpQUmtjRVpHVzZEQjZ4UXotUl9RbG5VSVhJTHFWcDYwV0NZdnpPTnE4OVduTFNrcWc?oc=5",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "country": "Russia & EU",
+      "flag": "🇪🇺",
+      "kicker": "SANCTIONS",
+      "headline": "EU agrees on Russia sanctions package with a three-year clock",
+      "dek": "Foreign ministers reached political agreement on the 22nd sanctions package, removing the twice-yearly renewal ritual.",
+      "stats": [
+        {
+          "value": "3 years",
+          "label": "new sanctions duration"
+        }
+      ],
+      "quote_sentences": [
+        57,
+        58
+      ],
+      "clip_sentences": [
+        54,
+        56
+      ],
+      "outlets": [
+        "The Kyiv Independent",
+        "POLITICO.eu",
+        "The Sofia Globe"
+      ],
+      "hashtags": [
+        "#EU",
+        "#Russia",
+        "#Sanctions",
+        "#Brussels"
+      ],
+      "blurb": "New economic sanctions against Moscow will now run for three years instead of needing a six-month renewal. Sanctions let twenty-seven governments look stern at Moscow, while loans ask them to look at their own treasuries.",
+      "tiktok_line": "Europe is reliably braver looking stern than opening its treasury.",
+      "youtube_title": "EU Agrees New Russia Sanctions With Three-Year Lifespan",
+      "id": 3,
+      "quote": "Sanctions let twenty seven governments look stern at Moscow. A loan asks them to look at their own treasuries.",
+      "clip_text": "The striking detail is the clock. Economic sanctions would now run for three years instead of being renewed every six months, which removes the twice yearly ritual in which every capital gets to threaten a veto and extract a favour. Formal adoption still has to happen by written procedure, with Thursday as the deadline, and the forty five billion euro loan for Ukraine next year remains the harder argument, because loans require somebody to sign.",
+      "press": {
+        "title": "Kallas: EU foreign ministers reach political agreement on 22nd sanctions package on Russia",
+        "outlet": "The Sofia Globe",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYmlTU0x3UkU3dEJqV191Q1UxWFdwUUhQUTVhcFNJdE1RVXppSUI5S1ZmZGlkd2laR0JUdXpGVFNfWmJKNTdDb1NDM0YxQ19xdkJFVmRzem5vOExxcmloX0dXc2c4d1c4UndOSUQyd0NBRUlXR3A5QUU2X2QwWUJLc1UtQllsc3ptNFBIZzIyM2R3c0RGRkNzaEFnellGdGJXcV9LMnVId0NTUXVqMHYxUDNEakJxazlsUUpLZnV6cG45QQ?oc=5",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "country": "Eurozone",
+      "flag": "📈",
+      "kicker": "MARKETS",
+      "headline": "Eurozone inflation cools to 3.7 percent ahead of expected ECB rate hike",
+      "dek": "The European Central Bank is expected to raise its deposit rate to 2.75 percent amid persistent regional inflation splits.",
+      "stats": [
+        {
+          "value": "3.7%",
+          "label": "November inflation"
+        },
+        {
+          "value": "2.75%",
+          "label": "expected deposit rate"
+        }
+      ],
+      "quote_sentences": [
+        66,
+        67
+      ],
+      "clip_sentences": [
+        64,
+        67
+      ],
+      "outlets": [
+        "EU Today",
+        "Reuters",
+        "Morningstar"
+      ],
+      "hashtags": [
+        "#ECB",
+        "#Eurozone",
+        "#Inflation",
+        "#Economy"
+      ],
+      "blurb": "One currency, twenty different economies, and a central bank trying to steer them all with a single lever. Frankfurt calls it monetary policy; a shopkeeper in Naples might use shorter words.",
+      "tiktok_line": "One currency, twenty economies, and a central bank pulling levers.",
+      "youtube_title": "Eurozone Inflation Cools As ECB Rate Hike Looms",
+      "id": 4,
+      "quote": "Frankfurt calls that monetary policy. A shopkeeper in Naples and a factory owner in Bavaria may use shorter words.",
+      "clip_text": "Here is the continental split in one number. Italy's inflation was five point six percent in November, while Germany's was far lower, yet both countries get the same interest rate, set for an average that neither of them actually lives in. Frankfurt calls that monetary policy. A shopkeeper in Naples and a factory owner in Bavaria may use shorter words.",
+      "press": null
+    }
+  ],
+  "clips": {
+    "1": {
+      "file": "story1_audiogram.mp4",
+      "start": 114.06,
+      "end": 140.53,
+      "seconds": 26.5,
+      "aligned": false
+    },
+    "2": {
+      "file": "story2_audiogram.mp4",
+      "start": 278.51,
+      "end": 308.89,
+      "seconds": 30.4,
+      "aligned": false
+    },
+    "3": {
+      "file": "story3_audiogram.mp4",
+      "start": 406.24,
+      "end": 435.84,
+      "seconds": 29.6,
+      "aligned": false
+    },
+    "headline_1": {
+      "file": "story1_headline_video.mp4",
+      "start": 119.53,
+      "end": 129.59,
+      "seconds": 10.1,
+      "aligned": false
+    }
+  },
+  "posts": [
+    {
+      "id": "reel_1",
+      "kind": "reel",
+      "story": 1,
+      "time": "09:00",
+      "assets": [
+        "story1_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇪🇺 Poland and Hungary slam the farm gate on Ukraine's EU talks\n\nIt is remarkably easy to applaud Ukraine in a communiqué. It is rather harder to tell your own farmers that a vast agricultural neighbor is joining the club. Poland and Hungary have officially put their shoulders against the farm gate.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Kyiv Post, UkraMedia News, Odessa Journal.\n\n#Ukraine #Poland #Hungary #EU #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇪🇺 Poland and Hungary slam the farm gate on Ukraine's EU talks\n\nIt is remarkably easy to applaud Ukraine in a communiqué. It is rather harder to tell your own farmers that a vast agricultural neighbor is joining the club. Poland and Hungary have officially put their shoulders against the farm gate.\n\n🎧 Full episode: https://open.spotify.com/episode/1GDpRq1KF5JqOiZs20VctC\n\nAI-generated newscast about real news. Sources: Kyiv Post, UkraMedia News, Odessa Journal.",
+        "tiktok": "Six capitals, six shopping lists, and one door that stays firmly shut. Full episode: link in bio. AI-generated newscast about real news. Sources: Kyiv Post, UkraMedia News, Odessa Journal. #Ukraine #Poland #Hungary #EU #EuroOnTheRocks",
+        "youtube_title": "Poland and Hungary Block Ukraine's EU Farm Talks #Shorts",
+        "youtube_description": "Warsaw and Budapest blocked the opening of the agriculture cluster for Ukraine's accession talks over domestic market protections.\n\nFull episode: https://open.spotify.com/episode/1GDpRq1KF5JqOiZs20VctC\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Kyiv Post, UkraMedia News, Odessa Journal.\n\n#Shorts #Ukraine #Poland #Hungary #EU"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-15T12:00:00+00:00"
+    },
+    {
+      "id": "carousel",
+      "kind": "carousel",
+      "story": null,
+      "time": "10:45",
+      "assets": [
+        "carousel_00_cover.png",
+        "carousel_01_eu-enlargement.png",
+        "carousel_02_greece.png",
+        "carousel_03_sanctions.png",
+        "carousel_04_markets.png",
+        "carousel_99_cta.png"
+      ],
+      "caption": {
+        "instagram": "Here is the real map of Europe this week, itemized in four stories. ⬅️ Swipe for today in Europe.\n\n1. 🇪🇺 Poland and Hungary slam the farm gate on Ukraine's EU talks\n2. 🇬🇷 Greek taxi drivers strike as green mandates meet empty pockets\n3. 🇪🇺 EU agrees on Russia sanctions package with a three-year clock\n4. 📈 Eurozone inflation cools to 3.7 percent ahead of expected ECB rate hike\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: EU Today, GTP Headlines, Kyiv Post, Morningstar, News 24/7, Odessa Journal, POLITICO.eu, Reuters, The Kyiv Independent, The Sofia Globe, TradingView, UkraMedia News.\n\n#Ukraine #Poland #Greece #Athens #EU #Russia #ECB #Eurozone #EuroOnTheRocks #Europe",
+        "facebook": "The Farm Gate Stays Shut: Farm gates shut, taxis idle, and budgets crumble.\n\n🇪🇺 Warsaw and Budapest blocked the opening of the agriculture cluster for Ukraine's accession talks over domestic market protections.\n🇬🇷 Athens cabbies launched a 24-hour strike against mandatory electric vehicle switches as budget debates conclude.\n🇪🇺 Foreign ministers reached political agreement on the 22nd sanctions package, removing the twice-yearly renewal ritual.\n📈 The European Central Bank is expected to raise its deposit rate to 2.75 percent amid persistent regional inflation splits.\n\n🎧 Listen: https://open.spotify.com/episode/1GDpRq1KF5JqOiZs20VctC\n\nAI-generated newscast about real news. Sources: EU Today, GTP Headlines, Kyiv Post, Morningstar, News 24/7, Odessa Journal, POLITICO.eu, Reuters, The Kyiv Independent, The Sofia Globe, TradingView, UkraMedia News."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-15T13:45:00+00:00"
+    },
+    {
+      "id": "reel_2",
+      "kind": "reel",
+      "story": 2,
+      "time": "12:00",
+      "assets": [
+        "story2_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇬🇷 Greek taxi drivers strike as green mandates meet empty pockets\n\nA Greek taxi driver being ordered into an electric car he cannot afford is not experiencing the green transition as a noble continental mission. He is experiencing it as a rather hefty bill.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: GTP Headlines, News 24/7, TradingView.\n\n#Greece #Athens #Strike #EUTax #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇬🇷 Greek taxi drivers strike as green mandates meet empty pockets\n\nA Greek taxi driver being ordered into an electric car he cannot afford is not experiencing the green transition as a noble continental mission. He is experiencing it as a rather hefty bill.\n\n🎧 Full episode: https://open.spotify.com/episode/1GDpRq1KF5JqOiZs20VctC\n\nAI-generated newscast about real news. Sources: GTP Headlines, News 24/7, TradingView.",
+        "tiktok": "European destiny arrives at home as somebody else's personal expense. Full episode: link in bio. AI-generated newscast about real news. Sources: GTP Headlines, News 24/7, TradingView. #Greece #Athens #Strike #EUTax #EuroOnTheRocks",
+        "youtube_title": "Greek Taxis Parked As Green Mandates Hit Wallets #Shorts",
+        "youtube_description": "Athens cabbies launched a 24-hour strike against mandatory electric vehicle switches as budget debates conclude.\n\nFull episode: https://open.spotify.com/episode/1GDpRq1KF5JqOiZs20VctC\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: GTP Headlines, News 24/7, TradingView.\n\n#Shorts #Greece #Athens #Strike #EUTax"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-15T15:00:00+00:00"
+    },
+    {
+      "id": "headline_1",
+      "kind": "video",
+      "story": 1,
+      "time": "14:15",
+      "assets": [
+        "story1_headline_video.mp4"
+      ],
+      "caption": {
+        "instagram": "🇪🇺 Six capitals, six shopping lists, and one door that stays firmly shut.\n\nWarsaw and Budapest blocked the opening of the agriculture cluster for Ukraine's accession talks over domestic market protections.\n\n🎧 Full episode on Spotify, link in bio.\n\nHeadline: Kyiv Post. AI-generated newscast about real news. Sources: Kyiv Post, UkraMedia News, Odessa Journal.\n\n#Ukraine #Poland #Hungary #EU #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇪🇺 Six capitals, six shopping lists, and one door that stays firmly shut.\n\n“Poland and EU Allies Block Opening of Ukraine’s Agriculture Accession Talks” (Kyiv Post): https://news.google.com/rss/articles/CBMiS0FVX3lxTE03Wng5RktPN0hkbUFGVDNsclJuV2V4N2tfVDA3U3kzSjZmaldpUTh4OVI3TmpHSDdBSFIydFZQQy03TWoteVRGTmh3MA?oc=5\n\nWarsaw and Budapest blocked the opening of the agriculture cluster for Ukraine's accession talks over domestic market protections.\n\n🎧 https://open.spotify.com/episode/1GDpRq1KF5JqOiZs20VctC\n\nAI-generated newscast about real news. Sources: Kyiv Post, UkraMedia News, Odessa Journal.",
+        "tiktok": "Six capitals, six shopping lists, and one door that stays firmly shut. Headline: Kyiv Post. Full episode: link in bio. AI-generated newscast about real news. Sources: Kyiv Post, UkraMedia News, Odessa Journal. #Ukraine #Poland #Hungary #EU #EuroOnTheRocks",
+        "youtube_title": "Six capitals, six shopping lists, and one door that stays firmly shut. #Shorts",
+        "youtube_description": "Warsaw and Budapest blocked the opening of the agriculture cluster for Ukraine's accession talks over domestic market protections.\n\nHeadline shown: “Poland and EU Allies Block Opening of Ukraine’s Agriculture Accession Talks” (Kyiv Post) https://news.google.com/rss/articles/CBMiS0FVX3lxTE03Wng5RktPN0hkbUFGVDNsclJuV2V4N2tfVDA3U3kzSjZmaldpUTh4OVI3TmpHSDdBSFIydFZQQy03TWoteVRGTmh3MA?oc=5\n\nFull episode: https://open.spotify.com/episode/1GDpRq1KF5JqOiZs20VctC\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Kyiv Post, UkraMedia News, Odessa Journal.\n\n#Shorts #Ukraine #Poland #Hungary #EU"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-15T17:15:00+00:00"
+    },
+    {
+      "id": "reel_3",
+      "kind": "reel",
+      "story": 3,
+      "time": "17:30",
+      "assets": [
+        "story3_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇪🇺 EU agrees on Russia sanctions package with a three-year clock\n\nNew economic sanctions against Moscow will now run for three years instead of needing a six-month renewal. Sanctions let twenty-seven governments look stern at Moscow, while loans ask them to look at their own treasuries.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: The Kyiv Independent, POLITICO.eu, The Sofia Globe.\n\n#EU #Russia #Sanctions #Brussels #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇪🇺 EU agrees on Russia sanctions package with a three-year clock\n\nNew economic sanctions against Moscow will now run for three years instead of needing a six-month renewal. Sanctions let twenty-seven governments look stern at Moscow, while loans ask them to look at their own treasuries.\n\n🎧 Full episode: https://open.spotify.com/episode/1GDpRq1KF5JqOiZs20VctC\n\nAI-generated newscast about real news. Sources: The Kyiv Independent, POLITICO.eu, The Sofia Globe.",
+        "tiktok": "Europe is reliably braver looking stern than opening its treasury. Full episode: link in bio. AI-generated newscast about real news. Sources: The Kyiv Independent, POLITICO.eu, The Sofia Globe. #EU #Russia #Sanctions #Brussels #EuroOnTheRocks",
+        "youtube_title": "EU Agrees New Russia Sanctions With Three-Year Lifespan #Shorts",
+        "youtube_description": "Foreign ministers reached political agreement on the 22nd sanctions package, removing the twice-yearly renewal ritual.\n\nFull episode: https://open.spotify.com/episode/1GDpRq1KF5JqOiZs20VctC\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: The Kyiv Independent, POLITICO.eu, The Sofia Globe.\n\n#Shorts #EU #Russia #Sanctions #Brussels"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-15T20:30:00+00:00"
+    }
+  ],
+  "files": {
+    "carousel_00_cover": "carousel_00_cover.png",
+    "carousel_01": "carousel_01_eu-enlargement.png",
+    "card_1": "story1_card_vertical.png",
+    "quote_1": "story1_quote_square.png",
+    "headline_1": "story1_headline_square.png",
+    "carousel_02": "carousel_02_greece.png",
+    "card_2": "story2_card_vertical.png",
+    "quote_2": "story2_quote_square.png",
+    "headline_2": "story2_headline_square.png",
+    "carousel_03": "carousel_03_sanctions.png",
+    "card_3": "story3_card_vertical.png",
+    "quote_3": "story3_quote_square.png",
+    "headline_3": "story3_headline_square.png",
+    "carousel_04": "carousel_04_markets.png",
+    "card_4": "story4_card_vertical.png",
+    "quote_4": "story4_quote_square.png",
+    "carousel_99_cta": "carousel_99_cta.png",
+    "reel_1": "story1_audiogram.mp4",
+    "reel_2": "story2_audiogram.mp4",
+    "reel_3": "story3_audiogram.mp4",
+    "headline_video_1": "story1_headline_video.mp4"
+  },
+  "hosted": true,
+  "drive_folder": "https://drive.google.com/drive/folders/1FiLCZcxpacX1PLDv9jT4K2rq7wQqhQV7"
+}
