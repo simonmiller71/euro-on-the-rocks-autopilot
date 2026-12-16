@@ -1,0 +1,449 @@
+{
+  "day": "2026-12-16",
+  "title": "Two Holdouts and a Handshake",
+  "spotify_url": "https://open.spotify.com/episode/5iVUmTohlRey7PQZ6Nn96H",
+  "plan_source": "gemini",
+  "factcheck_status": "ok",
+  "factcheck_problems": [],
+  "stories": [
+    {
+      "country": "Belgium",
+      "flag": "🇧🇪",
+      "kicker": "BELGIUM",
+      "headline": "Prime Minister Quits Over Budget, King Tells Him to Keep Working",
+      "dek": "Bart De Wever's government resigned after failing to agree on budget cuts, but will stay on in a caretaker capacity.",
+      "stats": [
+        {
+          "value": ">113%",
+          "label": "projected Belgian debt next year"
+        },
+        {
+          "value": "5.2%",
+          "label": "Belgian deficit this year"
+        }
+      ],
+      "quote_sentences": [
+        8,
+        8
+      ],
+      "clip_sentences": [
+        6,
+        8
+      ],
+      "outlets": [
+        "BBC",
+        "Al Jazeera",
+        "The Guardian",
+        "Euronews.com"
+      ],
+      "hashtags": [
+        "#Belgium",
+        "#Brussels",
+        "#DeWever",
+        "#EU"
+      ],
+      "blurb": "Bart De Wever tendered his government's resignation to King Philippe after his five-party coalition failed once again to pass a budget. The King accepted and promptly asked him to stay on as caretaker, leaving the EU's host nation governed by a cabinet that officially quit. It turns out agreeing on thirteen billion euros in savings is harder than simply occupying the building.",
+      "tiktok_line": "Belgium has no budget, a prime minister who quit, and the exact same government.",
+      "youtube_title": "Belgium’s Government Quits, But the King Won’t Let Them Leave",
+      "id": 1,
+      "quote": "So Belgium has no agreed budget for next year, a prime minister who has quit, and a government that is still, technically, the government.",
+      "clip_text": "Prime Minister Bart De Wever handed his government's resignation to King Philippe on Saturday after his five party coalition failed, again, to agree a budget. The King accepted, and then asked the same government to carry on in a caretaker capacity. So Belgium has no agreed budget for next year, a prime minister who has quit, and a government that is still, technically, the government.",
+      "press": {
+        "title": "Belgium's prime minister Bart De Wever resigns after failed budget negotiations",
+        "outlet": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xdVd6T1FqOHNlc3RISXh4NXNxS2ZWYW1kajJlVVAxTmJoWG93ZEtSWHNDb0piRkM5a19OcHpDQXY3RHRLcy14MDR6RkxXQ0lWREdrY19sS2l3ams?oc=5",
+        "date": "2026-12-12"
+      }
+    },
+    {
+      "country": "EU",
+      "flag": "🇪🇺",
+      "kicker": "TRADE",
+      "headline": "EU and India Sign Mega Trade Deal with Crucial Pieces Missing",
+      "dek": "The pact opens trade across a combined market of two billion people, but excludes investment protection and public procurement.",
+      "stats": [
+        {
+          "value": "€180B",
+          "label": "annual EU-India trade covered"
+        },
+        {
+          "value": "2B",
+          "label": "people in combined market"
+        }
+      ],
+      "quote_sentences": [
+        40,
+        41
+      ],
+      "clip_sentences": [
+        26,
+        28
+      ],
+      "outlets": [
+        "Council",
+        "European Union",
+        "Reuters",
+        "DW.com"
+      ],
+      "hashtags": [
+        "#EU",
+        "#India",
+        "#Modi",
+        "#Trade",
+        "#VonDerLeyen"
+      ],
+      "blurb": "Indian Prime Minister Narendra Modi meets EU leaders in Brussels tonight to sign an agreement covering a two-billion-person market. While duty-free access expands for textiles, cars, and wine, last-minute disputes left investment protection and public procurement completely out of the pact. Brussels gets the handshake photo, while the lawyers inherit the winter.",
+      "tiktok_line": "India and the EU sign a historic trade pact with the investment rules missing.",
+      "youtube_title": "EU and India Sign Historic Free Trade Deal with Critical Parts Missing",
+      "id": 2,
+      "quote": "Brussels gets the photograph. The lawyers get the winter.",
+      "clip_text": "Tonight in Brussels, Indian Prime Minister Narendra Modi meets European Council President Antonio Costa and European Commission President Ursula von der Leyen to sign the free trade agreement between India and the European Union. Modi arrives at half past six, the leaders meet ten minutes later, there is a family photograph at a quarter to eight, and dinner begins at eight. Somewhere in the margins, pens meet paper.",
+      "press": {
+        "title": "India and EU fail to conclude investment pact to coincide with trade deal",
+        "outlet": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcjFlNzhUOXRQSDk0d3RWU3hITXduQ1F3d2ljOFREc1owRjVwN0pGNkNnb3ZXa3UxbWcyelBzSVhpdnlJalJ3SDBTR2Q1Xy1keE1jdGhXVXZrNUhYaE9UQXhIeEhlOWxWWTNHaW1nT1M3MTFGRDE2eHVHWjNqOTZ1ZjQwMFd0clNWbGlLRnAtNVliSEh0eVdhbnBfc19PTzh4cmlLUWtRaGh5aXBkWEswNA?oc=5",
+        "date": "2026-12-15"
+      }
+    },
+    {
+      "country": "EU",
+      "flag": "🇪🇺",
+      "kicker": "ENLARGEMENT",
+      "headline": "Hungary and Slovakia Block Accession Clusters for Ukraine and Moldova",
+      "dek": "EU member states failed to agree on opening accession chapters after Budapest objected to both and Bratislava blocked agriculture.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "clusters blocked for Ukraine & Moldova"
+        }
+      ],
+      "quote_sentences": [
+        56,
+        56
+      ],
+      "clip_sentences": [
+        43,
+        45
+      ],
+      "outlets": [
+        "The Kyiv Independent",
+        "IntelliNews",
+        "Fox News",
+        "Table.Briefings"
+      ],
+      "hashtags": [
+        "#Ukraine",
+        "#Moldova",
+        "#EUEnlargement",
+        "#Hungary",
+        "#Slovakia"
+      ],
+      "blurb": "European national experts failed on Tuesday to open the final two negotiating clusters on transport, energy, and agriculture for Ukraine and Moldova. While France and Poland backed down after winning safeguards, Hungary blocked both clusters and Slovakia moved to protect its farm subsidies. In Brussels, enlargement policy remains hostage to the smallest domestic balance sheets.",
+      "tiktok_line": "Hungary and Slovakia stall Ukraine and Moldova’s EU accession talks over cash.",
+      "youtube_title": "Hungary and Slovakia Block EU Accession Talks for Ukraine and Moldova",
+      "id": 3,
+      "quote": "A small country does everything asked of it and then waits while two other small countries settle their accounts with Brussels.",
+      "clip_text": "On Tuesday, European national experts failed to agree on opening the last two negotiating clusters for Ukraine and Moldova, covering transport and energy on one side and agriculture on the other. France and Poland began the day with reservations and dropped them after securing amendments. That left Hungary blocking both clusters and Slovakia blocking agriculture alone.",
+      "press": {
+        "title": "Ukraine, Moldova EU bids stall as states block last accession clusters",
+        "outlet": "IntelliNews",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSVR5cmh4RDVZQkhKVVJIODJ1QVVFSlBPMTVyZ3R2ZExIOFNjSUoxTW5IbWhiSm0zcnp2UWJCeGtwOUZzU0t3SHloS3dSOE5RZldjdzgwTmt0UjhQanQ4OTduM0wzdVc2dy1iamFWZ2dLRkh2dldfbHlrNlhxaU9TbE5kNG45M0xDMGFvbTdjY0Fndm5PMzFWbS1tZDVCNXM?oc=5",
+        "date": "2026-12-12"
+      }
+    },
+    {
+      "country": "Austria",
+      "flag": "🇦🇹",
+      "kicker": "AUSTRIA",
+      "headline": "Thousands March in Vienna as City Council Slashes Culture Budget",
+      "dek": "Protesters rallied from the MuseumsQuartier to City Hall against 31 million euros in planned cuts to municipal arts funding.",
+      "stats": [
+        {
+          "value": "€31M",
+          "label": "planned culture budget cuts"
+        },
+        {
+          "value": "€4M",
+          "label": "saved by cancelling Kultursommer"
+        },
+        {
+          "value": "€1.6M",
+          "label": "cut from Vienna Symphony"
+        }
+      ],
+      "quote_sentences": [
+        63,
+        63
+      ],
+      "clip_sentences": [
+        58,
+        61
+      ],
+      "outlets": [
+        "Resident Advisor"
+      ],
+      "hashtags": [
+        "#Vienna",
+        "#Austria",
+        "#Culture",
+        "#Kultursommer",
+        "#ViennaSymphony"
+      ],
+      "blurb": "Thousands protested along Vienna's Ringstrasse on Tuesday evening against municipal plans to slash 31 million euros from the culture budget. The cuts include cancelling the free Kultursommer Wien programme and reducing city funding for the Vienna Symphony by 1.6 million euros. The city councillor framed the austerity as solidarity, even as local orchestras count their remaining chairs.",
+      "tiktok_line": "Vienna cuts 31 million euros from culture as thousands march to City Hall.",
+      "youtube_title": "Vienna Protests Erupt as City Slashes Culture Budget by €31M",
+      "id": 4,
+      "quote": "Vienna's culture councillor defended the savings as a contribution to wider solidarity, a brave sentence in the city of Mozart while the orchestra counts its chairs.",
+      "clip_text": "To the streets, our standing beat, and Vienna put on a very Viennese protest on Tuesday evening. Thousands marched from the MuseumsQuartier along the Ringstrasse to City Hall, where the council was voting on the budget. The target was cuts of about thirty one million euros from the culture budget next year. The free summer programme Kultursommer Wien is to be cancelled, saving about four million euros.",
+      "press": {
+        "title": "Vienna cultural sector to protest €31 million in planned funding cuts · News ⟋ RA",
+        "outlet": "Resident Advisor",
+        "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE14XzlNazRxUDE1WUJfaExxeExuZXJBVkhqWVhVS0lJQjVKY2dZV2NOcktQalpYYTFUb3cwSg?oc=5",
+        "date": "2026-12-15"
+      }
+    }
+  ],
+  "clips": {
+    "1": {
+      "file": "story1_audiogram.mp4",
+      "start": 44.76,
+      "end": 71.92,
+      "seconds": 27.2,
+      "aligned": false
+    },
+    "2": {
+      "file": "story2_audiogram.mp4",
+      "start": 179.05,
+      "end": 207.02,
+      "seconds": 28.0,
+      "aligned": false
+    },
+    "3": {
+      "file": "story3_audiogram.mp4",
+      "start": 290.14,
+      "end": 313.23,
+      "seconds": 23.1,
+      "aligned": false
+    },
+    "headline_4": {
+      "file": "story4_headline_video.mp4",
+      "start": 432.16,
+      "end": 443.45,
+      "seconds": 11.3,
+      "aligned": false
+    }
+  },
+  "posts": [
+    {
+      "id": "reel_1",
+      "kind": "reel",
+      "story": 1,
+      "time": "09:00",
+      "assets": [
+        "story1_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇧🇪 Prime Minister Quits Over Budget, King Tells Him to Keep Working\n\nBart De Wever tendered his government's resignation to King Philippe after his five-party coalition failed once again to pass a budget. The King accepted and promptly asked him to stay on as caretaker, leaving the EU's host nation governed by a cabinet that officially quit. It turns out agreeing on thirteen billion euros in savings is harder than simply occupying the building.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: BBC, Al Jazeera, The Guardian, Euronews.com.\n\n#Belgium #Brussels #DeWever #EU #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇧🇪 Prime Minister Quits Over Budget, King Tells Him to Keep Working\n\nBart De Wever tendered his government's resignation to King Philippe after his five-party coalition failed once again to pass a budget. The King accepted and promptly asked him to stay on as caretaker, leaving the EU's host nation governed by a cabinet that officially quit. It turns out agreeing on thirteen billion euros in savings is harder than simply occupying the building.\n\n🎧 Full episode: https://open.spotify.com/episode/5iVUmTohlRey7PQZ6Nn96H\n\nAI-generated newscast about real news. Sources: BBC, Al Jazeera, The Guardian, Euronews.com.",
+        "tiktok": "Belgium has no budget, a prime minister who quit, and the exact same government. Full episode: link in bio. AI-generated newscast about real news. Sources: BBC, Al Jazeera, The Guardian, Euronews.com. #Belgium #Brussels #DeWever #EU #EuroOnTheRocks",
+        "youtube_title": "Belgium’s Government Quits, But the King Won’t Let Them Leave #Shorts",
+        "youtube_description": "Bart De Wever's government resigned after failing to agree on budget cuts, but will stay on in a caretaker capacity.\n\nFull episode: https://open.spotify.com/episode/5iVUmTohlRey7PQZ6Nn96H\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: BBC, Al Jazeera, The Guardian, Euronews.com.\n\n#Shorts #Belgium #Brussels #DeWever #EU"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-16T12:00:00+00:00"
+    },
+    {
+      "id": "carousel",
+      "kind": "carousel",
+      "story": null,
+      "time": "10:45",
+      "assets": [
+        "carousel_00_cover.png",
+        "carousel_01_belgium.png",
+        "carousel_02_trade.png",
+        "carousel_03_enlargement.png",
+        "carousel_04_austria.png",
+        "carousel_99_cta.png"
+      ],
+      "caption": {
+        "instagram": "Resignations, incomplete mega-deals, and budget battles across Europe this Wednesday. ⬅️ Swipe for today in Europe.\n\n1. 🇧🇪 Prime Minister Quits Over Budget, King Tells Him to Keep Working\n2. 🇪🇺 EU and India Sign Mega Trade Deal with Crucial Pieces Missing\n3. 🇪🇺 Hungary and Slovakia Block Accession Clusters for Ukraine and Moldova\n4. 🇦🇹 Thousands March in Vienna as City Council Slashes Culture Budget\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Al Jazeera, BBC, Council, DW.com, Euronews.com, European Union, Fox News, IntelliNews, Resident Advisor, Reuters, Table.Briefings, The Guardian, The Kyiv Independent.\n\n#Belgium #Brussels #EU #India #Ukraine #Moldova #Vienna #Austria #EuroOnTheRocks #Europe",
+        "facebook": "Two Holdouts and a Handshake: Belgium quits, Modi signs, and two vetoes stall enlargement.\n\n🇧🇪 Bart De Wever's government resigned after failing to agree on budget cuts, but will stay on in a caretaker capacity.\n🇪🇺 The pact opens trade across a combined market of two billion people, but excludes investment protection and public procurement.\n🇪🇺 EU member states failed to agree on opening accession chapters after Budapest objected to both and Bratislava blocked agriculture.\n🇦🇹 Protesters rallied from the MuseumsQuartier to City Hall against 31 million euros in planned cuts to municipal arts funding.\n\n🎧 Listen: https://open.spotify.com/episode/5iVUmTohlRey7PQZ6Nn96H\n\nAI-generated newscast about real news. Sources: Al Jazeera, BBC, Council, DW.com, Euronews.com, European Union, Fox News, IntelliNews, Resident Advisor, Reuters, Table.Briefings, The Guardian, The Kyiv Independent."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-16T13:45:00+00:00"
+    },
+    {
+      "id": "reel_2",
+      "kind": "reel",
+      "story": 2,
+      "time": "12:00",
+      "assets": [
+        "story2_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇪🇺 EU and India Sign Mega Trade Deal with Crucial Pieces Missing\n\nIndian Prime Minister Narendra Modi meets EU leaders in Brussels tonight to sign an agreement covering a two-billion-person market. While duty-free access expands for textiles, cars, and wine, last-minute disputes left investment protection and public procurement completely out of the pact. Brussels gets the handshake photo, while the lawyers inherit the winter.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Council, European Union, Reuters, DW.com.\n\n#EU #India #Modi #Trade #VonDerLeyen #EuroOnTheRocks #Europe #EuropeNews",
+        "facebook": "🇪🇺 EU and India Sign Mega Trade Deal with Crucial Pieces Missing\n\nIndian Prime Minister Narendra Modi meets EU leaders in Brussels tonight to sign an agreement covering a two-billion-person market. While duty-free access expands for textiles, cars, and wine, last-minute disputes left investment protection and public procurement completely out of the pact. Brussels gets the handshake photo, while the lawyers inherit the winter.\n\n🎧 Full episode: https://open.spotify.com/episode/5iVUmTohlRey7PQZ6Nn96H\n\nAI-generated newscast about real news. Sources: Council, European Union, Reuters, DW.com.",
+        "tiktok": "India and the EU sign a historic trade pact with the investment rules missing. Full episode: link in bio. AI-generated newscast about real news. Sources: Council, European Union, Reuters, DW.com. #EU #India #Modi #Trade #VonDerLeyen",
+        "youtube_title": "EU and India Sign Historic Free Trade Deal with Critical Parts Missing #Shorts",
+        "youtube_description": "The pact opens trade across a combined market of two billion people, but excludes investment protection and public procurement.\n\nFull episode: https://open.spotify.com/episode/5iVUmTohlRey7PQZ6Nn96H\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Council, European Union, Reuters, DW.com.\n\n#Shorts #EU #India #Modi #Trade"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-16T15:00:00+00:00"
+    },
+    {
+      "id": "headline_4",
+      "kind": "video",
+      "story": 4,
+      "time": "14:15",
+      "assets": [
+        "story4_headline_video.mp4"
+      ],
+      "caption": {
+        "instagram": "🇦🇹 Vienna cuts 31 million euros from culture as thousands march to City Hall.\n\nProtesters rallied from the MuseumsQuartier to City Hall against 31 million euros in planned cuts to municipal arts funding.\n\n🎧 Full episode on Spotify, link in bio.\n\nHeadline: Resident Advisor. AI-generated newscast about real news. Sources: Resident Advisor.\n\n#Vienna #Austria #Culture #Kultursommer #ViennaSymphony #EuroOnTheRocks #Europe #EuropeNews",
+        "facebook": "🇦🇹 Vienna cuts 31 million euros from culture as thousands march to City Hall.\n\n“Vienna cultural sector to protest €31 million in planned funding cuts · News ⟋ RA” (Resident Advisor): https://news.google.com/rss/articles/CBMiPEFVX3lxTE14XzlNazRxUDE1WUJfaExxeExuZXJBVkhqWVhVS0lJQjVKY2dZV2NOcktQalpYYTFUb3cwSg?oc=5\n\nProtesters rallied from the MuseumsQuartier to City Hall against 31 million euros in planned cuts to municipal arts funding.\n\n🎧 https://open.spotify.com/episode/5iVUmTohlRey7PQZ6Nn96H\n\nAI-generated newscast about real news. Sources: Resident Advisor.",
+        "tiktok": "Vienna cuts 31 million euros from culture as thousands march to City Hall. Headline: Resident Advisor. Full episode: link in bio. AI-generated newscast about real news. Sources: Resident Advisor. #Vienna #Austria #Culture #Kultursommer #ViennaSymphony",
+        "youtube_title": "Vienna cuts 31 million euros from culture as thousands march to City Hall. #Shorts",
+        "youtube_description": "Protesters rallied from the MuseumsQuartier to City Hall against 31 million euros in planned cuts to municipal arts funding.\n\nHeadline shown: “Vienna cultural sector to protest €31 million in planned funding cuts · News ⟋ RA” (Resident Advisor) https://news.google.com/rss/articles/CBMiPEFVX3lxTE14XzlNazRxUDE1WUJfaExxeExuZXJBVkhqWVhVS0lJQjVKY2dZV2NOcktQalpYYTFUb3cwSg?oc=5\n\nFull episode: https://open.spotify.com/episode/5iVUmTohlRey7PQZ6Nn96H\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Resident Advisor.\n\n#Shorts #Vienna #Austria #Culture #Kultursommer"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-16T17:15:00+00:00"
+    },
+    {
+      "id": "reel_3",
+      "kind": "reel",
+      "story": 3,
+      "time": "17:30",
+      "assets": [
+        "story3_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇪🇺 Hungary and Slovakia Block Accession Clusters for Ukraine and Moldova\n\nEuropean national experts failed on Tuesday to open the final two negotiating clusters on transport, energy, and agriculture for Ukraine and Moldova. While France and Poland backed down after winning safeguards, Hungary blocked both clusters and Slovakia moved to protect its farm subsidies. In Brussels, enlargement policy remains hostage to the smallest domestic balance sheets.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: The Kyiv Independent, IntelliNews, Fox News, Table.Briefings.\n\n#Ukraine #Moldova #EUEnlargement #Hungary #Slovakia #EuroOnTheRocks #Europe #EuropeNews",
+        "facebook": "🇪🇺 Hungary and Slovakia Block Accession Clusters for Ukraine and Moldova\n\nEuropean national experts failed on Tuesday to open the final two negotiating clusters on transport, energy, and agriculture for Ukraine and Moldova. While France and Poland backed down after winning safeguards, Hungary blocked both clusters and Slovakia moved to protect its farm subsidies. In Brussels, enlargement policy remains hostage to the smallest domestic balance sheets.\n\n🎧 Full episode: https://open.spotify.com/episode/5iVUmTohlRey7PQZ6Nn96H\n\nAI-generated newscast about real news. Sources: The Kyiv Independent, IntelliNews, Fox News, Table.Briefings.",
+        "tiktok": "Hungary and Slovakia stall Ukraine and Moldova’s EU accession talks over cash. Full episode: link in bio. AI-generated newscast about real news. Sources: The Kyiv Independent, IntelliNews, Fox News, Table.Briefings. #Ukraine #Moldova #EUEnlargement #Hungary #Slovakia",
+        "youtube_title": "Hungary and Slovakia Block EU Accession Talks for Ukraine and Moldova #Shorts",
+        "youtube_description": "EU member states failed to agree on opening accession chapters after Budapest objected to both and Bratislava blocked agriculture.\n\nFull episode: https://open.spotify.com/episode/5iVUmTohlRey7PQZ6Nn96H\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: The Kyiv Independent, IntelliNews, Fox News, Table.Briefings.\n\n#Shorts #Ukraine #Moldova #EUEnlargement #Hungary"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-16T20:30:00+00:00"
+    }
+  ],
+  "files": {
+    "carousel_00_cover": "carousel_00_cover.png",
+    "carousel_01": "carousel_01_belgium.png",
+    "card_1": "story1_card_vertical.png",
+    "quote_1": "story1_quote_square.png",
+    "headline_1": "story1_headline_square.png",
+    "carousel_02": "carousel_02_trade.png",
+    "card_2": "story2_card_vertical.png",
+    "quote_2": "story2_quote_square.png",
+    "headline_2": "story2_headline_square.png",
+    "carousel_03": "carousel_03_enlargement.png",
+    "card_3": "story3_card_vertical.png",
+    "quote_3": "story3_quote_square.png",
+    "headline_3": "story3_headline_square.png",
+    "carousel_04": "carousel_04_austria.png",
+    "card_4": "story4_card_vertical.png",
+    "quote_4": "story4_quote_square.png",
+    "headline_4": "story4_headline_square.png",
+    "carousel_99_cta": "carousel_99_cta.png",
+    "reel_1": "story1_audiogram.mp4",
+    "reel_2": "story2_audiogram.mp4",
+    "reel_3": "story3_audiogram.mp4",
+    "headline_video_4": "story4_headline_video.mp4"
+  },
+  "hosted": true,
+  "drive_folder": "https://drive.google.com/drive/folders/1YMsScNUN8bXaCNzKvOkkJuDQOIYPzzSq"
+}
