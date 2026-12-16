@@ -8,7 +8,7 @@ Pack: https://drive.google.com/drive/folders/1YMsScNUN8bXaCNzKvOkkJuDQOIYPzzSq
 
 | Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
 |---|---|---|---|---|---|
-| 2026-12-16T12:00 | reel_1 | error: reel upload: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError" | done ([view](https://www.facebook.com/1489304939224374)) | done ([view](https://youtube.com/shorts/BPvPXwjpebU)) | disabled |
+| 2026-12-16T12:00 | reel_1 | done: reel upload: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError" | done ([view](https://www.facebook.com/1489304939224374)) | done ([view](https://youtube.com/shorts/BPvPXwjpebU)) | disabled |
 | 2026-12-16T13:45 | carousel | pending | pending | - | - |
 | 2026-12-16T15:00 | reel_2 | pending | pending | pending | disabled |
 | 2026-12-16T17:15 | headline_4 | pending | pending | pending | disabled |
