@@ -1,0 +1,466 @@
+{
+  "day": "2026-12-17",
+  "title": "Fifty Nine Minutes and a Kingfisher",
+  "spotify_url": "https://open.spotify.com/episode/1mZV9lOAzIFGBqLbtQRpNd",
+  "plan_source": "gemini",
+  "factcheck_status": "ok",
+  "factcheck_problems": [
+    {
+      "claim": "Explosives factory blasts near Belgrade killed at least 14 people and injured over 1,700.",
+      "quote": "explosives factory blasts near Belgrade on Saturday killed at least fourteen people and injured more than one thousand seven hundred.",
+      "verdict": "wrong",
+      "correction": "The factory explosions killed at least 11 people, not 14.",
+      "story": "Serbia explosion",
+      "outlets": [
+        "Al Jazeera",
+        "The Telegraph",
+        "BBC",
+        "The Guardian"
+      ],
+      "evidence": [
+        {
+          "title": "Eleven dead, nearly 1,800 injured, in Serbian explosives factory blast",
+          "outlet": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTC1UcDU0Y2hnRXdxRzdFdGtkbEg1SmQyTURyT1hvN2w3bzRxSmVtbUpQeXc1WXNPRHlEbEhwMXBtNnp4NmRBVEFybHlIbmd6TkNtd1VMVXgzTjVuN3lDZGhRcWtWdV9QMjUtYmwtRktWMklJSXJ3Tk1CcVRfNmhuTEhQNlB0am95RGRWZnZKVFpPdWZjSUhscThSREN1S0xRdFhnak9FdGNqb0dUM3JGZXNPUdIBuAFBVV95cUxNczZnVUdoRXJmV0QxMDRNaWtTX0lCYmV4NldJdEh3b0xIcUk1dHhHT2t6aUdSRXVqSHBUSWZqUlNpY3VHb1BYYVU5bzFpZkpQWGI0aDljWkxyUl9UQnI0MUpGWHdXcjZPclY4cGRRalFMYk15TFRpQ29mcnVTQzFvQ1FWU19LZkNEUzNhUWhxbHNuMWVEbHIxcXhCY0xUUmZ3WHhjbllfYUsyLVhTMXNJUjZ5YTh3elo5?oc=5",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "At least 11 killed and 1,700 injured in Serbian weapons factory blast",
+          "outlet": "The Telegraph",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdVdtUVRjVHh0R2lsVlhHQ2praVpMdWV6MVJSVDFpQW1BX3FreTMxOXltbXlqR1I5azFxQ2ZuTmp1bUVJOG9namxHaXVSelNHcnhaN1RXblgxQ1VfMEZjQ2JtRGhsbzFkbldIZE1oMmp5ZEE0emNRSm53OHpCSmNjVHAzSXZzODg2YjdYMS1EcWNCZmwwN0FVR0RPMVpLUldsV1hOaWNhZzRydEhC?oc=5",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+          "outlet": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xLUxmdTdVel9nMk1vTWhsVGJQOXVFRG45T0RLTzN1WFd0SzBfSENmSTFIVk1oclZRaVJqbXdndEEzWm0xNUowQ1JpX2c0d1NNWGFHbm9TbkhpTDA?oc=5",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "Huge blast at Serbian explosives factory kills at least 11 people",
+          "outlet": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNV0VrVDdzWGtDcTNBZG5tQlBxczJUekpSU1EzY19zaTBkampfQU9ldHhnYXFnMmgyS205azdJbGt1UFR4ZVJwWnlqQWJXWnMtQ182N2FfWEtwZmlUZ2N3aVlEQW9BZlQtUDhBQmtKZUl6bVJISGgzOWlmdWN1Skg2ZS1uLUdUbFlyN2JRN1QtYlFXTjNyZElyMktPdlJfVTF1TUw3U0xDcEhGWFNhbTlyWk4xZzNCVjFfdmVXUFNHVHdXbERkRG9CTmpyYUQxN2dCcVE?oc=5",
+          "date": "2026-12-12"
+        }
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "country": "EU",
+      "flag": "🇪🇺",
+      "kicker": "EU",
+      "headline": "ECB trades Beethoven for a kingfisher on new euro banknotes",
+      "dek": "The European Central Bank unveiled redesigned euro banknotes featuring birds and rivers following public surveys across the continent.",
+      "stats": [
+        {
+          "value": "10m",
+          "label": "survey responses"
+        },
+        {
+          "value": "€10",
+          "label": "note to feature kingfisher"
+        }
+      ],
+      "quote_sentences": [
+        49,
+        50
+      ],
+      "clip_sentences": [
+        37,
+        39
+      ],
+      "outlets": [],
+      "hashtags": [
+        "#Euro",
+        "#ECB",
+        "#CultureWar",
+        "#EuropeanUnion"
+      ],
+      "blurb": "The European Central Bank has unveiled its next generation of banknotes, opting for kingfishers and storks over historical giants like Beethoven and Da Vinci. The design has already sparked a culture war in France, where the National Rally lamented the loss of human monuments. Turns out, Europeans would simply rather look at a bird than argue over whose composer deserves a wallet.",
+      "tiktok_line": "The EU picked a kingfisher over Beethoven just to avoid another argument.",
+      "youtube_title": "Why Beethoven Lost to a Songbird on the New Euro",
+      "id": 1,
+      "quote": "That is not a shared identity. That is an armistice with feathers.",
+      "clip_text": "Meanwhile France has found a new front in the culture war, and it is a kingfisher. On Monday the European Central Bank unveiled the next euro banknotes, and the winner, after surveys drawing nearly ten million responses, is birds and rivers, a kingfisher on the ten and a stork on the fifty, with institution buildings on the back. Beethoven and Leonardo lost to a songbird.",
+      "press": {
+        "title": "Storks and kingfishers to feature on redesigned euro banknotes",
+        "outlet": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdGxoLXVFVkFqdVlyeEUySE9NeHFJbWJlcFpqbzZmY1hVQmJnN1BZdE9fN0tZUHM0TktFeGxwaGw1MkZSb0VKalc4eGZJVFA5NWtJaUtoQWg4UU53SFFfb3hja2pTY1hLOFdMWk1QY1dKN3p3VXh4WG1vRHQ4YkhHSm5TSzAxS3EzaUFZeWVMMTAxcW5jTzFTVUhLck5RSHFZVEdLTGlVT2ZHRlB2eUxXMmd3S3JQd2xJekE?oc=5",
+        "date": "2026-12-15"
+      }
+    },
+    {
+      "country": "EU",
+      "flag": "🇪🇺",
+      "kicker": "EU",
+      "headline": "Leaders hold 59-minute Brussels summit and postpone Ukraine funding",
+      "dek": "EU leaders dropped accession vetoes for Ukraine and Moldova but postponed decisions on a €45 billion loan until January.",
+      "stats": [
+        {
+          "value": "59 min",
+          "label": "summit duration"
+        },
+        {
+          "value": "€45bn",
+          "label": "Ukraine loan postponed"
+        }
+      ],
+      "quote_sentences": [
+        24,
+        25
+      ],
+      "clip_sentences": [
+        11,
+        15
+      ],
+      "outlets": [],
+      "hashtags": [
+        "#EUSummit",
+        "#Brussels",
+        "#Ukraine",
+        "#EuropeanCouncil"
+      ],
+      "blurb": "EU leaders managed to wrap up their latest Brussels summit in an astonishing fifty-nine minutes after Spain pulled the plug on budget negotiations. While Hungary and Slovakia dropped vetoes on Ukraine's accession clusters, the crucial forty-five billion euro funding package was punted to January. The family photo was warm, but the actual invoice remains locked in a drawer.",
+      "tiktok_line": "EU leaders held a 59-minute summit and kicked the bill to January.",
+      "youtube_title": "The 59-Minute EU Summit: Big Smiles, Zero Cash",
+      "id": 2,
+      "quote": "So the photograph is warm, the conclusions are adopted, and the invoice sits in a drawer marked January. That drawer is getting crowded.",
+      "clip_text": "Notice what each capital was defending, because nobody was defending an abstraction. Poland wanted protection for Polish farmers. Hungary wanted its minority rights deal with Kyiv honoured and its leverage kept for the budget fight. Slovakia wanted Balkan candidates treated by the same rules and its farmers shielded from Ukrainian grain. Every government arrived with a shopping list written at home, and the summit moved exactly as far as those lists allowed.",
+      "press": {
+        "title": "EU leaders agree to open Clusters 4 and 5 with Ukraine and Moldova “by the end of the year”",
+        "outlet": "The New Union Post",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBLNWtmMlI3cUk1SkFzVXZfZTQ0UXRnRExfOTFYcERfWFdCSjltc3ZVOEl1LWpzZ0RuNlhzbWJqRFZuVUFLVVhfY0FfQnBkU1ljWHkzeHF1MG5LNmJjQ2JJNGhDZlQ1UE9FbDNlbjdaTm4wbUJBT3pPbFdZMA?oc=5",
+        "date": "2026-12-17"
+      }
+    },
+    {
+      "country": "Croatia",
+      "flag": "🇭🇷",
+      "kicker": "CROATIA",
+      "headline": "Croatia stands alone to block Montenegro from closing EU chapters",
+      "dek": "Zagreb is blocking four of Montenegro's six remaining EU accession chapters over bilateral disputes dating back to the 1990s.",
+      "stats": [
+        {
+          "value": "4",
+          "label": "chapters blocked by Zagreb"
+        },
+        {
+          "value": "6",
+          "label": "total remaining chapters"
+        }
+      ],
+      "quote_sentences": [
+        35,
+        36
+      ],
+      "clip_sentences": [
+        31,
+        32
+      ],
+      "outlets": [
+        "IntelliNews",
+        "EUalive"
+      ],
+      "hashtags": [
+        "#Croatia",
+        "#Montenegro",
+        "#EUEnlargement",
+        "#Balkans"
+      ],
+      "blurb": "Croatia is single-handedly halting Montenegro's EU membership bid by refusing to close four of its final six negotiating chapters. Zagreb is pressing eight bilateral demands rooted in the 1990s, rejecting European Commission mediation along the way. In a system built on unanimity, being small with a veto makes you the ultimate bouncer.",
+      "tiktok_line": "Croatia proves that a small country with a veto is a bouncer.",
+      "youtube_title": "How Croatia Is Single-Handedly Blocking Montenegro",
+      "id": 3,
+      "quote": "Small is not weak in this system. Small, with a veto, is a bouncer.",
+      "clip_text": "There is a lesson in that which the big capitals keep relearning. Unanimity means a country of four million people can hold a candidate of six hundred thousand at the door until a border confirmed in two thousand and two is confirmed again to its satisfaction, and Paris and Berlin can do nothing except wait and grumble.",
+      "press": {
+        "title": "Croatia alone blocks four of Montenegro’s last six EU accession chapters",
+        "outlet": "IntelliNews",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTnd4V2tsTDkzSEFuc1B3U0M3anRzR0Fzc3hXNVFNc1FWMG1iVnNMSUZ0Q080S1RLcmdjRHZwVmxkTE5WWGJYdzRFeVpLUGVNYlF2UTVDZl9KcHBPa09LS0g1RnBrcXpocWVlY2NHSDgtMXVKZ1ZCQ2pIZkpxc1JoaWl6ckdaWU9BWlVndHRZY09hUS1fb0h0aHd3Q2hVNFA4ekE?oc=5",
+        "date": "2026-12-17"
+      }
+    },
+    {
+      "country": "Markets",
+      "flag": "📈",
+      "kicker": "MARKETS",
+      "headline": "ECB raises deposit rate to 2.75% amid diverging Eurozone economies",
+      "dek": "The European Central Bank raised its deposit rate a quarter point as inflation remains elevated while European business activity slows.",
+      "stats": [
+        {
+          "value": "2.75%",
+          "label": "new ECB deposit rate"
+        },
+        {
+          "value": "3.7%",
+          "label": "eurozone inflation rate"
+        }
+      ],
+      "quote_sentences": [
+        68,
+        68
+      ],
+      "clip_sentences": [
+        67,
+        68
+      ],
+      "outlets": [],
+      "hashtags": [
+        "#ECB",
+        "#Economy",
+        "#Eurozone",
+        "#InterestRates"
+      ],
+      "blurb": "The European Central Bank delivered its third interest rate hike of the year, bringing the deposit rate to 2.75 percent as inflation lingers at 3.7 percent. The decision lands as Germany grows while French output contracts, highlighting the single currency's eternal dilemma. One interest rate for economies moving in opposite directions remains the project's original sin.",
+      "tiktok_line": "One interest rate for diverging economies is the euro's original sin.",
+      "youtube_title": "The ECB Hikes Rates Into a Slowdown",
+      "id": 4,
+      "quote": "One interest rate for economies moving in opposite directions is the original sin of the single currency wearing a new hat.",
+      "clip_text": "Inflation runs at three point seven percent, nearly double the target, while business activity has slowed to a six month low and French output contracts even as Germany grows. One interest rate for economies moving in opposite directions is the original sin of the single currency wearing a new hat.",
+      "press": null
+    }
+  ],
+  "clips": {
+    "1": {
+      "file": "story1_audiogram.mp4",
+      "start": 268.94,
+      "end": 295.17,
+      "seconds": 26.2,
+      "aligned": false
+    },
+    "2": {
+      "file": "story2_audiogram.mp4",
+      "start": 77.81,
+      "end": 106.84,
+      "seconds": 29.0,
+      "aligned": false
+    },
+    "3": {
+      "file": "story3_audiogram.mp4",
+      "start": 229.43,
+      "end": 252.48,
+      "seconds": 23.0,
+      "aligned": false
+    },
+    "headline_1": {
+      "file": "story1_headline_video.mp4",
+      "start": 355.52,
+      "end": 360.61,
+      "seconds": 5.1,
+      "aligned": false
+    }
+  },
+  "posts": [
+    {
+      "id": "reel_1",
+      "kind": "reel",
+      "story": 1,
+      "time": "09:00",
+      "assets": [
+        "story1_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇪🇺 ECB trades Beethoven for a kingfisher on new euro banknotes\n\nThe European Central Bank has unveiled its next generation of banknotes, opting for kingfishers and storks over historical giants like Beethoven and Da Vinci. The design has already sparked a culture war in France, where the National Rally lamented the loss of human monuments. Turns out, Europeans would simply rather look at a bird than argue over whose composer deserves a wallet.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news.\n\n#Euro #ECB #CultureWar #EuropeanUnion #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇪🇺 ECB trades Beethoven for a kingfisher on new euro banknotes\n\nThe European Central Bank has unveiled its next generation of banknotes, opting for kingfishers and storks over historical giants like Beethoven and Da Vinci. The design has already sparked a culture war in France, where the National Rally lamented the loss of human monuments. Turns out, Europeans would simply rather look at a bird than argue over whose composer deserves a wallet.\n\n🎧 Full episode: https://open.spotify.com/episode/1mZV9lOAzIFGBqLbtQRpNd\n\nAI-generated newscast about real news.",
+        "tiktok": "The EU picked a kingfisher over Beethoven just to avoid another argument. Full episode: link in bio. AI-generated newscast about real news. #Euro #ECB #CultureWar #EuropeanUnion #EuroOnTheRocks",
+        "youtube_title": "Why Beethoven Lost to a Songbird on the New Euro #Shorts",
+        "youtube_description": "The European Central Bank unveiled redesigned euro banknotes featuring birds and rivers following public surveys across the continent.\n\nFull episode: https://open.spotify.com/episode/1mZV9lOAzIFGBqLbtQRpNd\n\nEuro on the Rocks is an AI-generated daily newscast about real European news.\n\n#Shorts #Euro #ECB #CultureWar #EuropeanUnion"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-17T12:00:00+00:00"
+    },
+    {
+      "id": "carousel",
+      "kind": "carousel",
+      "story": null,
+      "time": "10:45",
+      "assets": [
+        "carousel_00_cover.png",
+        "carousel_01_eu.png",
+        "carousel_02_eu.png",
+        "carousel_03_croatia.png",
+        "carousel_04_markets.png",
+        "carousel_99_cta.png"
+      ],
+      "caption": {
+        "instagram": "Fifty-nine minutes in Brussels, a kingfisher on the euro, and a lonely Croatian veto. ⬅️ Swipe for today in Europe.\n\n1. 🇪🇺 ECB trades Beethoven for a kingfisher on new euro banknotes\n2. 🇪🇺 Leaders hold 59-minute Brussels summit and postpone Ukraine funding\n3. 🇭🇷 Croatia stands alone to block Montenegro from closing EU chapters\n4. 📈 ECB raises deposit rate to 2.75% amid diverging Eurozone economies\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: EUalive, IntelliNews.\n\n#Euro #ECB #EUSummit #Brussels #Croatia #Montenegro #Economy #EuroOnTheRocks #Europe #EuropeNews",
+        "facebook": "Fifty Nine Minutes and a Kingfisher: A 59-minute summit, feathered banknotes, and a lonely veto.\n\n🇪🇺 The European Central Bank unveiled redesigned euro banknotes featuring birds and rivers following public surveys across the continent.\n🇪🇺 EU leaders dropped accession vetoes for Ukraine and Moldova but postponed decisions on a €45 billion loan until January.\n🇭🇷 Zagreb is blocking four of Montenegro's six remaining EU accession chapters over bilateral disputes dating back to the 1990s.\n📈 The European Central Bank raised its deposit rate a quarter point as inflation remains elevated while European business activity slows.\n\n🎧 Listen: https://open.spotify.com/episode/1mZV9lOAzIFGBqLbtQRpNd\n\nAI-generated newscast about real news. Sources: EUalive, IntelliNews."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-17T13:45:00+00:00"
+    },
+    {
+      "id": "reel_2",
+      "kind": "reel",
+      "story": 2,
+      "time": "12:00",
+      "assets": [
+        "story2_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇪🇺 Leaders hold 59-minute Brussels summit and postpone Ukraine funding\n\nEU leaders managed to wrap up their latest Brussels summit in an astonishing fifty-nine minutes after Spain pulled the plug on budget negotiations. While Hungary and Slovakia dropped vetoes on Ukraine's accession clusters, the crucial forty-five billion euro funding package was punted to January. The family photo was warm, but the actual invoice remains locked in a drawer.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news.\n\n#EUSummit #Brussels #Ukraine #EuropeanCouncil #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇪🇺 Leaders hold 59-minute Brussels summit and postpone Ukraine funding\n\nEU leaders managed to wrap up their latest Brussels summit in an astonishing fifty-nine minutes after Spain pulled the plug on budget negotiations. While Hungary and Slovakia dropped vetoes on Ukraine's accession clusters, the crucial forty-five billion euro funding package was punted to January. The family photo was warm, but the actual invoice remains locked in a drawer.\n\n🎧 Full episode: https://open.spotify.com/episode/1mZV9lOAzIFGBqLbtQRpNd\n\nAI-generated newscast about real news.",
+        "tiktok": "EU leaders held a 59-minute summit and kicked the bill to January. Full episode: link in bio. AI-generated newscast about real news. #EUSummit #Brussels #Ukraine #EuropeanCouncil #EuroOnTheRocks",
+        "youtube_title": "The 59-Minute EU Summit: Big Smiles, Zero Cash #Shorts",
+        "youtube_description": "EU leaders dropped accession vetoes for Ukraine and Moldova but postponed decisions on a €45 billion loan until January.\n\nFull episode: https://open.spotify.com/episode/1mZV9lOAzIFGBqLbtQRpNd\n\nEuro on the Rocks is an AI-generated daily newscast about real European news.\n\n#Shorts #EUSummit #Brussels #Ukraine #EuropeanCouncil"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-17T15:00:00+00:00"
+    },
+    {
+      "id": "headline_1",
+      "kind": "video",
+      "story": 1,
+      "time": "14:15",
+      "assets": [
+        "story1_headline_video.mp4"
+      ],
+      "caption": {
+        "instagram": "🇪🇺 The EU picked a kingfisher over Beethoven just to avoid another argument.\n\nThe European Central Bank unveiled redesigned euro banknotes featuring birds and rivers following public surveys across the continent.\n\n🎧 Full episode on Spotify, link in bio.\n\nHeadline: The Guardian. AI-generated newscast about real news.\n\n#Euro #ECB #CultureWar #EuropeanUnion #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇪🇺 The EU picked a kingfisher over Beethoven just to avoid another argument.\n\n“Storks and kingfishers to feature on redesigned euro banknotes” (The Guardian): https://news.google.com/rss/articles/CBMiugFBVV95cUxQdGxoLXVFVkFqdVlyeEUySE9NeHFJbWJlcFpqbzZmY1hVQmJnN1BZdE9fN0tZUHM0TktFeGxwaGw1MkZSb0VKalc4eGZJVFA5NWtJaUtoQWg4UU53SFFfb3hja2pTY1hLOFdMWk1QY1dKN3p3VXh4WG1vRHQ4YkhHSm5TSzAxS3EzaUFZeWVMMTAxcW5jTzFTVUhLck5RSHFZVEdLTGlVT2ZHRlB2eUxXMmd3S3JQd2xJekE?oc=5\n\nThe European Central Bank unveiled redesigned euro banknotes featuring birds and rivers following public surveys across the continent.\n\n🎧 https://open.spotify.com/episode/1mZV9lOAzIFGBqLbtQRpNd\n\nAI-generated newscast about real news.",
+        "tiktok": "The EU picked a kingfisher over Beethoven just to avoid another argument. Headline: The Guardian. Full episode: link in bio. AI-generated newscast about real news. #Euro #ECB #CultureWar #EuropeanUnion #EuroOnTheRocks",
+        "youtube_title": "The EU picked a kingfisher over Beethoven just to avoid another argument. #Shorts",
+        "youtube_description": "The European Central Bank unveiled redesigned euro banknotes featuring birds and rivers following public surveys across the continent.\n\nHeadline shown: “Storks and kingfishers to feature on redesigned euro banknotes” (The Guardian) https://news.google.com/rss/articles/CBMiugFBVV95cUxQdGxoLXVFVkFqdVlyeEUySE9NeHFJbWJlcFpqbzZmY1hVQmJnN1BZdE9fN0tZUHM0TktFeGxwaGw1MkZSb0VKalc4eGZJVFA5NWtJaUtoQWg4UU53SFFfb3hja2pTY1hLOFdMWk1QY1dKN3p3VXh4WG1vRHQ4YkhHSm5TSzAxS3EzaUFZeWVMMTAxcW5jTzFTVUhLck5RSHFZVEdLTGlVT2ZHRlB2eUxXMmd3S3JQd2xJekE?oc=5\n\nFull episode: https://open.spotify.com/episode/1mZV9lOAzIFGBqLbtQRpNd\n\nEuro on the Rocks is an AI-generated daily newscast about real European news.\n\n#Shorts #Euro #ECB #CultureWar #EuropeanUnion"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-17T17:15:00+00:00"
+    },
+    {
+      "id": "reel_3",
+      "kind": "reel",
+      "story": 3,
+      "time": "17:30",
+      "assets": [
+        "story3_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇭🇷 Croatia stands alone to block Montenegro from closing EU chapters\n\nCroatia is single-handedly halting Montenegro's EU membership bid by refusing to close four of its final six negotiating chapters. Zagreb is pressing eight bilateral demands rooted in the 1990s, rejecting European Commission mediation along the way. In a system built on unanimity, being small with a veto makes you the ultimate bouncer.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: IntelliNews, EUalive.\n\n#Croatia #Montenegro #EUEnlargement #Balkans #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇭🇷 Croatia stands alone to block Montenegro from closing EU chapters\n\nCroatia is single-handedly halting Montenegro's EU membership bid by refusing to close four of its final six negotiating chapters. Zagreb is pressing eight bilateral demands rooted in the 1990s, rejecting European Commission mediation along the way. In a system built on unanimity, being small with a veto makes you the ultimate bouncer.\n\n🎧 Full episode: https://open.spotify.com/episode/1mZV9lOAzIFGBqLbtQRpNd\n\nAI-generated newscast about real news. Sources: IntelliNews, EUalive.",
+        "tiktok": "Croatia proves that a small country with a veto is a bouncer. Full episode: link in bio. AI-generated newscast about real news. Sources: IntelliNews, EUalive. #Croatia #Montenegro #EUEnlargement #Balkans #EuroOnTheRocks",
+        "youtube_title": "How Croatia Is Single-Handedly Blocking Montenegro #Shorts",
+        "youtube_description": "Zagreb is blocking four of Montenegro's six remaining EU accession chapters over bilateral disputes dating back to the 1990s.\n\nFull episode: https://open.spotify.com/episode/1mZV9lOAzIFGBqLbtQRpNd\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: IntelliNews, EUalive.\n\n#Shorts #Croatia #Montenegro #EUEnlargement #Balkans"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-17T20:30:00+00:00"
+    }
+  ],
+  "files": {
+    "carousel_00_cover": "carousel_00_cover.png",
+    "carousel_01": "carousel_01_eu.png",
+    "card_1": "story1_card_vertical.png",
+    "quote_1": "story1_quote_square.png",
+    "headline_1": "story1_headline_square.png",
+    "carousel_02": "carousel_02_eu.png",
+    "card_2": "story2_card_vertical.png",
+    "quote_2": "story2_quote_square.png",
+    "headline_2": "story2_headline_square.png",
+    "carousel_03": "carousel_03_croatia.png",
+    "card_3": "story3_card_vertical.png",
+    "quote_3": "story3_quote_square.png",
+    "headline_3": "story3_headline_square.png",
+    "carousel_04": "carousel_04_markets.png",
+    "card_4": "story4_card_vertical.png",
+    "quote_4": "story4_quote_square.png",
+    "carousel_99_cta": "carousel_99_cta.png",
+    "reel_1": "story1_audiogram.mp4",
+    "reel_2": "story2_audiogram.mp4",
+    "reel_3": "story3_audiogram.mp4",
+    "headline_video_1": "story1_headline_video.mp4"
+  },
+  "hosted": true,
+  "drive_folder": "https://drive.google.com/drive/folders/1xdJklVPdoHMZCkcPb3LODk03NRValX0I"
+}

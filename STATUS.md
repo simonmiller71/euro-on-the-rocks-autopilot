@@ -2,6 +2,18 @@
 
 Updated automatically after every run.
 
+## 2026-12-17 · Fifty Nine Minutes and a Kingfisher
+
+Pack: https://drive.google.com/drive/folders/1xdJklVPdoHMZCkcPb3LODk03NRValX0I
+
+| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
+|---|---|---|---|---|---|
+| 2026-12-17T12:00 | reel_1 | pending | pending | pending | disabled |
+| 2026-12-17T13:45 | carousel | pending | pending | - | - |
+| 2026-12-17T15:00 | reel_2 | pending | pending | pending | disabled |
+| 2026-12-17T17:15 | headline_1 | pending | pending | pending | disabled |
+| 2026-12-17T20:30 | reel_3 | pending | pending | pending | disabled |
+
 ## 2026-12-16 · Two Holdouts and a Handshake
 
 Pack: https://drive.google.com/drive/folders/1YMsScNUN8bXaCNzKvOkkJuDQOIYPzzSq
@@ -73,15 +85,3 @@ Pack: https://drive.google.com/drive/folders/1hs6c67a_EywIQZQGLEYsKPT8b5GTzUNf
 | 2026-12-11T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/Dg0B7RnS4c1/)) | done ([view](https://www.facebook.com/1816090319479167)) | done ([view](https://youtube.com/shorts/NWfZZkRzs30)) | disabled |
 | 2026-12-11T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/Dg0RFWDBTR0/)) | done ([view](https://www.facebook.com/2220533155484279)) | done ([view](https://youtube.com/shorts/hT1SL11yseM)) | disabled |
 | 2026-12-11T20:30 | reel_3 | done ([view](https://www.instagram.com/reel/Dg0oDDxMWni/)) | done ([view](https://www.facebook.com/2702303096881615)) | done ([view](https://youtube.com/shorts/876ornqGeSk)) | disabled |
-
-## 2026-12-10 · The Rebate Rebellion
-
-Pack: https://drive.google.com/drive/folders/1wrgAcSmADW93TqDuykX0lIZDhPM-oB5U
-
-| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
-|---|---|---|---|---|---|
-| 2026-12-10T12:00 | reel_1 | done ([view](https://www.instagram.com/reel/DgxG5FxvXXL/)) | done ([view](https://www.facebook.com/1173411071769218)) | done ([view](https://youtube.com/shorts/sON5jY-TkgQ)) | disabled |
-| 2026-12-10T13:45 | carousel | done ([view](https://www.instagram.com/p/DgxUvYPDi-q/)) | done ([view](https://www.facebook.com/1537853982738883_122111469903562549)) | - | - |
-| 2026-12-10T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/Dgxb7_eRnke/)) | done ([view](https://www.facebook.com/1156635476978482)) | done ([view](https://youtube.com/shorts/QbvOnXEBKjI)) | disabled |
-| 2026-12-10T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/DgxsEkVsZlO/)) | done ([view](https://www.facebook.com/1613039500577913)) | done ([view](https://youtube.com/shorts/kHUhbWTYg-s)) | disabled |
-| 2026-12-10T20:30 | reel_3 | done ([view](https://www.instagram.com/reel/DgyChtxiANn/)) | done ([view](https://www.facebook.com/1524476106229556)) | done ([view](https://youtube.com/shorts/2AE1pEzzIVQ)) | disabled |
