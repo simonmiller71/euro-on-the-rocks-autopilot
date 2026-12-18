@@ -2,6 +2,18 @@
 
 Updated automatically after every run.
 
+## 2026-12-18 · Four Chairs Stay Empty
+
+Pack: https://drive.google.com/drive/folders/18GyVBbPkxIJzwNPTMX0Y6_3bjiEFkyVb
+
+| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
+|---|---|---|---|---|---|
+| 2026-12-18T12:00 | reel_1 | held (fact-check unavailable) | held (fact-check unavailable) | held (fact-check unavailable) | disabled |
+| 2026-12-18T13:45 | carousel | held (fact-check unavailable) | held (fact-check unavailable) | - | - |
+| 2026-12-18T15:00 | reel_2 | held (fact-check unavailable) | held (fact-check unavailable) | held (fact-check unavailable) | disabled |
+| 2026-12-18T17:15 | quote_4 | held (fact-check unavailable) | held (fact-check unavailable) | skipped (video only) | disabled |
+| 2026-12-18T20:30 | reel_3 | held (fact-check unavailable) | held (fact-check unavailable) | held (fact-check unavailable) | disabled |
+
 ## 2026-12-17 · Fifty Nine Minutes and a Kingfisher
 
 Pack: https://drive.google.com/drive/folders/1xdJklVPdoHMZCkcPb3LODk03NRValX0I
@@ -73,15 +85,3 @@ Pack: https://drive.google.com/drive/folders/11ufgEywh4HfSIxnQq-OChpMoKbUuj-7w
 | 2026-12-12T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/Dg2m21sOv-4/)) | done ([view](https://www.facebook.com/1807649923861840)) | done ([view](https://youtube.com/shorts/bFyhFfxzw18)) | disabled |
 | 2026-12-12T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/Dg20kmtRi8C/)) | done ([view](https://www.facebook.com/1205249668777472)) | done ([view](https://youtube.com/shorts/Rfi_wRPXXz0)) | disabled |
 | 2026-12-12T20:30 | reel_3 | done ([view](https://www.instagram.com/reel/Dg3LgeVhFt6/)) | done ([view](https://www.facebook.com/1147430371541158)) | done ([view](https://youtube.com/shorts/O11LGUjO4t4)) | disabled |
-
-## 2026-12-11 · The Summit That Never Was
-
-Pack: https://drive.google.com/drive/folders/1hs6c67a_EywIQZQGLEYsKPT8b5GTzUNf
-
-| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
-|---|---|---|---|---|---|
-| 2026-12-11T12:00 | reel_1 | done ([view](https://www.instagram.com/reel/DgztN7nN4vC/)) | done ([view](https://www.facebook.com/1763064765534860)) | done ([view](https://youtube.com/shorts/EFb4HcAMnJE)) | disabled |
-| 2026-12-11T13:45 | carousel | done: POST 17841463638420900/media_publish: 400 {'message': 'Media ID is not available | done ([view](https://www.facebook.com/1537853982738883_122111903685562549)) | - | - |
-| 2026-12-11T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/Dg0B7RnS4c1/)) | done ([view](https://www.facebook.com/1816090319479167)) | done ([view](https://youtube.com/shorts/NWfZZkRzs30)) | disabled |
-| 2026-12-11T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/Dg0RFWDBTR0/)) | done ([view](https://www.facebook.com/2220533155484279)) | done ([view](https://youtube.com/shorts/hT1SL11yseM)) | disabled |
-| 2026-12-11T20:30 | reel_3 | done ([view](https://www.instagram.com/reel/Dg0oDDxMWni/)) | done ([view](https://www.facebook.com/2702303096881615)) | done ([view](https://youtube.com/shorts/876ornqGeSk)) | disabled |

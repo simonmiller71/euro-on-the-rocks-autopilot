@@ -1,0 +1,411 @@
+{
+  "day": "2026-12-18",
+  "title": "Four Chairs Stay Empty",
+  "spotify_url": "https://open.spotify.com/episode/6GW1QlvyBXyUgbGQMrWBmd",
+  "plan_source": "gemini",
+  "factcheck_status": "unavailable",
+  "factcheck_problems": [],
+  "stories": [
+    {
+      "country": "European Union",
+      "flag": "🇪🇺",
+      "kicker": "EU",
+      "headline": "Farmers Postpone Brussels Protest Because Summit Is Postponed",
+      "dek": "Over a thousand tractors stay parked after the European Council summit they were planning to protest slid into January.",
+      "stats": [
+        {
+          "value": "1,000+",
+          "label": "tractors expected"
+        },
+        {
+          "value": "20+",
+          "label": "countries involved"
+        },
+        {
+          "value": "20%",
+          "label": "possible budget cuts"
+        }
+      ],
+      "quote_sentences": [
+        37,
+        37
+      ],
+      "clip_sentences": [
+        26,
+        29
+      ],
+      "outlets": [],
+      "hashtags": [
+        "#EU",
+        "#Brussels",
+        "#FarmersProtest",
+        "#Agriculture"
+      ],
+      "blurb": "A massive tractor protest against EU budget cuts was called off when leaders delayed their summit to January. Even grassroots revolts now operate strictly according to the European Council's meeting schedule. Brussels offered flexibility on existing funds, which solves everything except the bills.",
+      "tiktok_line": "Even Europe's tractor rebellions now run on the European Council's calendar.",
+      "youtube_title": "Farmers Postpone Protest Because EU Leaders Postponed Summit",
+      "id": 1,
+      "quote": "It is the bureaucratic equivalent of telling a man his house is on fire and handing him permission to use his own bucket.",
+      "clip_text": "A very large demonstration was planned in Brussels for Thursday, farmers from more than twenty countries, over a thousand tractors expected, all protesting possible cuts of more than twenty percent to the farm budget and the rising cost of fertiliser and paperwork. Then the summit they were coming to protest at was postponed to January. So the farmers postponed the protest. Even the rebellion now runs on the European Council's calendar.",
+      "press": null
+    },
+    {
+      "country": "European Union",
+      "flag": "🇪🇺",
+      "kicker": "EU",
+      "headline": "Four EU Governments Refuse to Back Ukraine's 45 Billion Loan",
+      "dek": "Hungary, Czechia, Slovakia, and Bulgaria balk at guarantees as Germany ties funding to EU budget talks.",
+      "stats": [
+        {
+          "value": "€45B",
+          "label": "proposed loan for Ukraine"
+        },
+        {
+          "value": "4",
+          "label": "governments refusing guarantees"
+        }
+      ],
+      "quote_sentences": [
+        9,
+        9
+      ],
+      "clip_sentences": [
+        8,
+        11
+      ],
+      "outlets": [],
+      "hashtags": [
+        "#EU",
+        "#Ukraine",
+        "#Brussels",
+        "#EuropeanCouncil"
+      ],
+      "blurb": "A €45 billion loan to fund Ukraine next year sits in limbo after four member states declined to guarantee it. Germany has compounded the delay by chaining the aid to seven-year budget negotiations. In Brussels, the smallest veto remains the most valuable currency.",
+      "tiktok_line": "In Brussels, every veto is valuable until someone actually uses it.",
+      "youtube_title": "Four EU Nations Block Ukraine's 45 Billion Euro Loan",
+      "id": 2,
+      "quote": "Budapest, Prague and Bratislava have worked out that in a club where every decision needs every signature, the smallest signature is suddenly the most valuable object in the room.",
+      "clip_text": "This is the small country revolt in its purest form. Budapest, Prague and Bratislava have worked out that in a club where every decision needs every signature, the smallest signature is suddenly the most valuable object in the room. Brussels built that rule. Brussels now discovers, with an expression of wounded surprise, that people use it.",
+      "press": null
+    },
+    {
+      "country": "France",
+      "flag": "🇫🇷",
+      "kicker": "FRANCE",
+      "headline": "France Deploys 70,000 Police to Protect Christmas Markets from Protesters",
+      "dek": "Authorities close town centres to protests and brace for potential unrest across the country this weekend.",
+      "stats": [
+        {
+          "value": "70,000",
+          "label": "security forces deployed"
+        }
+      ],
+      "quote_sentences": [
+        45,
+        46
+      ],
+      "clip_sentences": [
+        43,
+        46
+      ],
+      "outlets": [],
+      "hashtags": [
+        "#France",
+        "#Paris",
+        "#Protests",
+        "#Security"
+      ],
+      "blurb": "France is deploying 70,000 security forces ahead of the final shopping weekend before Christmas amid fears of protest violence. Demonstrations have been banned from town centres to shield holiday markets. A government guarding Christmas stalls from its own citizens is less a policy than a diagnosis.",
+      "tiktok_line": "France deploys 70,000 security forces to guard Christmas markets from its citizens.",
+      "youtube_title": "France Deploys 70,000 Police to Protect Christmas Markets",
+      "id": 3,
+      "quote": "That is not a policy. That is a diagnosis.",
+      "clip_text": "Turnout at these protests has been falling since the autumn peak, which is why the call has gone out to the barricade enthusiasts. France has been marching since September, first about schools, then about the cost of living, and the government that cannot pass a budget without procedural tricks now guards the Christmas markets from its own citizens. That is not a policy. That is a diagnosis.",
+      "press": null
+    },
+    {
+      "country": "European Union",
+      "flag": "📈",
+      "kicker": "MARKETS",
+      "headline": "EU Gas Storage Hits Decade Low as Power Price Disparities Widen",
+      "dek": "Wholesale power topped 300 euros per megawatt-hour in Greece and Romania while Finland paid barely a third.",
+      "stats": [
+        {
+          "value": "56%",
+          "label": "EU gas storage level"
+        },
+        {
+          "value": "<45%",
+          "label": "German gas storage"
+        },
+        {
+          "value": "3x",
+          "label": "power price difference"
+        }
+      ],
+      "quote_sentences": [
+        58,
+        58
+      ],
+      "clip_sentences": [
+        57,
+        59
+      ],
+      "outlets": [],
+      "hashtags": [
+        "#Energy",
+        "#GasStorage",
+        "#Electricity",
+        "#Europe"
+      ],
+      "blurb": "EU gas reserves have dropped to 56 percent, the lowest mid-December level in a decade, with German storage under 45 percent. Across the single market, power prices in south-eastern Europe are running at triple the rates paid in Finland. Common currency or not, heating bills remain strictly national.",
+      "tiktok_line": "Electricity in Athens costs three times more than in Helsinki right now.",
+      "youtube_title": "EU Gas Storage Hits 10-Year Low as Power Prices Diverge",
+      "id": 4,
+      "quote": "A Greek pensioner and a Finnish pensioner do not live in the same Europe, whatever the anthem says.",
+      "clip_text": "One market, one currency for most of them, and a threefold difference in the price of keeping the lights on depending on which side of an invisible line your house sits. A Greek pensioner and a Finnish pensioner do not live in the same Europe, whatever the anthem says. They live in two countries that share a flag and a heating bill problem, and each government will fix its own first.",
+      "press": null
+    }
+  ],
+  "clips": {
+    "1": {
+      "file": "story1_audiogram.mp4",
+      "start": 182.15,
+      "end": 208.91,
+      "seconds": 26.8,
+      "aligned": true
+    },
+    "2": {
+      "file": "story2_audiogram.mp4",
+      "start": 75.51,
+      "end": 99.21,
+      "seconds": 23.7,
+      "aligned": true
+    },
+    "3": {
+      "file": "story3_audiogram.mp4",
+      "start": 287.31,
+      "end": 312.27,
+      "seconds": 25.0,
+      "aligned": true
+    }
+  },
+  "posts": [
+    {
+      "id": "reel_1",
+      "kind": "reel",
+      "story": 1,
+      "time": "09:00",
+      "assets": [
+        "story1_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇪🇺 Farmers Postpone Brussels Protest Because Summit Is Postponed\n\nA massive tractor protest against EU budget cuts was called off when leaders delayed their summit to January. Even grassroots revolts now operate strictly according to the European Council's meeting schedule. Brussels offered flexibility on existing funds, which solves everything except the bills.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news.\n\n#EU #Brussels #FarmersProtest #Agriculture #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇪🇺 Farmers Postpone Brussels Protest Because Summit Is Postponed\n\nA massive tractor protest against EU budget cuts was called off when leaders delayed their summit to January. Even grassroots revolts now operate strictly according to the European Council's meeting schedule. Brussels offered flexibility on existing funds, which solves everything except the bills.\n\n🎧 Full episode: https://open.spotify.com/episode/6GW1QlvyBXyUgbGQMrWBmd\n\nAI-generated newscast about real news.",
+        "tiktok": "Even Europe's tractor rebellions now run on the European Council's calendar. Full episode: link in bio. AI-generated newscast about real news. #EU #Brussels #FarmersProtest #Agriculture #EuroOnTheRocks",
+        "youtube_title": "Farmers Postpone Protest Because EU Leaders Postponed Summit #Shorts",
+        "youtube_description": "Over a thousand tractors stay parked after the European Council summit they were planning to protest slid into January.\n\nFull episode: https://open.spotify.com/episode/6GW1QlvyBXyUgbGQMrWBmd\n\nEuro on the Rocks is an AI-generated daily newscast about real European news.\n\n#Shorts #EU #Brussels #FarmersProtest #Agriculture"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "held",
+          "attempts": 0,
+          "reason": "fact-check unavailable"
+        },
+        "facebook": {
+          "status": "held",
+          "attempts": 0,
+          "reason": "fact-check unavailable"
+        },
+        "youtube": {
+          "status": "held",
+          "attempts": 0,
+          "reason": "fact-check unavailable"
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": null,
+        "reason": "fact-check unavailable"
+      },
+      "due_utc": "2026-12-18T12:00:00+00:00"
+    },
+    {
+      "id": "carousel",
+      "kind": "carousel",
+      "story": null,
+      "time": "10:45",
+      "assets": [
+        "carousel_00_cover.png",
+        "carousel_01_eu.png",
+        "carousel_02_eu.png",
+        "carousel_03_france.png",
+        "carousel_04_markets.png",
+        "carousel_99_cta.png"
+      ],
+      "caption": {
+        "instagram": "Empty chairs in Brussels, tractors on standby, and 70,000 police in France. ⬅️ Swipe for today in Europe.\n\n1. 🇪🇺 Farmers Postpone Brussels Protest Because Summit Is Postponed\n2. 🇪🇺 Four EU Governments Refuse to Back Ukraine's 45 Billion Loan\n3. 🇫🇷 France Deploys 70,000 Police to Protect Christmas Markets from Protesters\n4. 📈 EU Gas Storage Hits Decade Low as Power Price Disparities Widen\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news.\n\n#EU #Brussels #Ukraine #France #Paris #Energy #GasStorage #EuroOnTheRocks #Europe #EuropeNews",
+        "facebook": "Four Chairs Stay Empty: Farmers wait. Loans stall. France guards its markets.\n\n🇪🇺 Over a thousand tractors stay parked after the European Council summit they were planning to protest slid into January.\n🇪🇺 Hungary, Czechia, Slovakia, and Bulgaria balk at guarantees as Germany ties funding to EU budget talks.\n🇫🇷 Authorities close town centres to protests and brace for potential unrest across the country this weekend.\n📈 Wholesale power topped 300 euros per megawatt-hour in Greece and Romania while Finland paid barely a third.\n\n🎧 Listen: https://open.spotify.com/episode/6GW1QlvyBXyUgbGQMrWBmd\n\nAI-generated newscast about real news."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "held",
+          "attempts": 0,
+          "reason": "fact-check unavailable"
+        },
+        "facebook": {
+          "status": "held",
+          "attempts": 0,
+          "reason": "fact-check unavailable"
+        }
+      },
+      "review": {
+        "hold": null,
+        "reason": "fact-check unavailable"
+      },
+      "due_utc": "2026-12-18T13:45:00+00:00"
+    },
+    {
+      "id": "reel_2",
+      "kind": "reel",
+      "story": 2,
+      "time": "12:00",
+      "assets": [
+        "story2_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇪🇺 Four EU Governments Refuse to Back Ukraine's 45 Billion Loan\n\nA €45 billion loan to fund Ukraine next year sits in limbo after four member states declined to guarantee it. Germany has compounded the delay by chaining the aid to seven-year budget negotiations. In Brussels, the smallest veto remains the most valuable currency.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news.\n\n#EU #Ukraine #Brussels #EuropeanCouncil #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇪🇺 Four EU Governments Refuse to Back Ukraine's 45 Billion Loan\n\nA €45 billion loan to fund Ukraine next year sits in limbo after four member states declined to guarantee it. Germany has compounded the delay by chaining the aid to seven-year budget negotiations. In Brussels, the smallest veto remains the most valuable currency.\n\n🎧 Full episode: https://open.spotify.com/episode/6GW1QlvyBXyUgbGQMrWBmd\n\nAI-generated newscast about real news.",
+        "tiktok": "In Brussels, every veto is valuable until someone actually uses it. Full episode: link in bio. AI-generated newscast about real news. #EU #Ukraine #Brussels #EuropeanCouncil #EuroOnTheRocks",
+        "youtube_title": "Four EU Nations Block Ukraine's 45 Billion Euro Loan #Shorts",
+        "youtube_description": "Hungary, Czechia, Slovakia, and Bulgaria balk at guarantees as Germany ties funding to EU budget talks.\n\nFull episode: https://open.spotify.com/episode/6GW1QlvyBXyUgbGQMrWBmd\n\nEuro on the Rocks is an AI-generated daily newscast about real European news.\n\n#Shorts #EU #Ukraine #Brussels #EuropeanCouncil"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "held",
+          "attempts": 0,
+          "reason": "fact-check unavailable"
+        },
+        "facebook": {
+          "status": "held",
+          "attempts": 0,
+          "reason": "fact-check unavailable"
+        },
+        "youtube": {
+          "status": "held",
+          "attempts": 0,
+          "reason": "fact-check unavailable"
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": null,
+        "reason": "fact-check unavailable"
+      },
+      "due_utc": "2026-12-18T15:00:00+00:00"
+    },
+    {
+      "id": "quote_4",
+      "kind": "quote",
+      "story": 4,
+      "time": "14:15",
+      "assets": [
+        "story4_quote_square.png"
+      ],
+      "caption": {
+        "instagram": "📈 EU Gas Storage Hits Decade Low as Power Price Disparities Widen\n\nWholesale power topped 300 euros per megawatt-hour in Greece and Romania while Finland paid barely a third.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news.\n\n#Energy #GasStorage #Electricity #Europe #EuroOnTheRocks #EuropeNews #EUpolitics",
+        "facebook": "“A Greek pensioner and a Finnish pensioner do not live in the same Europe, whatever the anthem says.”\n\nWholesale power topped 300 euros per megawatt-hour in Greece and Romania while Finland paid barely a third.\n\n🎧 https://open.spotify.com/episode/6GW1QlvyBXyUgbGQMrWBmd\n\nAI-generated newscast about real news."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "held",
+          "attempts": 0,
+          "reason": "fact-check unavailable"
+        },
+        "facebook": {
+          "status": "held",
+          "attempts": 0,
+          "reason": "fact-check unavailable"
+        },
+        "youtube": {
+          "status": "skipped",
+          "reason": "video only"
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": null,
+        "reason": "fact-check unavailable"
+      },
+      "due_utc": "2026-12-18T17:15:00+00:00"
+    },
+    {
+      "id": "reel_3",
+      "kind": "reel",
+      "story": 3,
+      "time": "17:30",
+      "assets": [
+        "story3_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇫🇷 France Deploys 70,000 Police to Protect Christmas Markets from Protesters\n\nFrance is deploying 70,000 security forces ahead of the final shopping weekend before Christmas amid fears of protest violence. Demonstrations have been banned from town centres to shield holiday markets. A government guarding Christmas stalls from its own citizens is less a policy than a diagnosis.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news.\n\n#France #Paris #Protests #Security #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇫🇷 France Deploys 70,000 Police to Protect Christmas Markets from Protesters\n\nFrance is deploying 70,000 security forces ahead of the final shopping weekend before Christmas amid fears of protest violence. Demonstrations have been banned from town centres to shield holiday markets. A government guarding Christmas stalls from its own citizens is less a policy than a diagnosis.\n\n🎧 Full episode: https://open.spotify.com/episode/6GW1QlvyBXyUgbGQMrWBmd\n\nAI-generated newscast about real news.",
+        "tiktok": "France deploys 70,000 security forces to guard Christmas markets from its citizens. Full episode: link in bio. AI-generated newscast about real news. #France #Paris #Protests #Security #EuroOnTheRocks",
+        "youtube_title": "France Deploys 70,000 Police to Protect Christmas Markets #Shorts",
+        "youtube_description": "Authorities close town centres to protests and brace for potential unrest across the country this weekend.\n\nFull episode: https://open.spotify.com/episode/6GW1QlvyBXyUgbGQMrWBmd\n\nEuro on the Rocks is an AI-generated daily newscast about real European news.\n\n#Shorts #France #Paris #Protests #Security"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "held",
+          "attempts": 0,
+          "reason": "fact-check unavailable"
+        },
+        "facebook": {
+          "status": "held",
+          "attempts": 0,
+          "reason": "fact-check unavailable"
+        },
+        "youtube": {
+          "status": "held",
+          "attempts": 0,
+          "reason": "fact-check unavailable"
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": null,
+        "reason": "fact-check unavailable"
+      },
+      "due_utc": "2026-12-18T20:30:00+00:00"
+    }
+  ],
+  "files": {
+    "carousel_00_cover": "carousel_00_cover.png",
+    "carousel_01": "carousel_01_eu.png",
+    "card_1": "story1_card_vertical.png",
+    "quote_1": "story1_quote_square.png",
+    "carousel_02": "carousel_02_eu.png",
+    "card_2": "story2_card_vertical.png",
+    "quote_2": "story2_quote_square.png",
+    "carousel_03": "carousel_03_france.png",
+    "card_3": "story3_card_vertical.png",
+    "quote_3": "story3_quote_square.png",
+    "carousel_04": "carousel_04_markets.png",
+    "card_4": "story4_card_vertical.png",
+    "quote_4": "story4_quote_square.png",
+    "carousel_99_cta": "carousel_99_cta.png",
+    "reel_1": "story1_audiogram.mp4",
+    "reel_2": "story2_audiogram.mp4",
+    "reel_3": "story3_audiogram.mp4"
+  },
+  "hosted": true,
+  "drive_folder": "https://drive.google.com/drive/folders/18GyVBbPkxIJzwNPTMX0Y6_3bjiEFkyVb"
+}
