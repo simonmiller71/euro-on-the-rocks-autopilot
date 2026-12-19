@@ -1,0 +1,428 @@
+{
+  "day": "2026-12-19",
+  "title": "Seven Vetoes After Midnight",
+  "spotify_url": "https://open.spotify.com/episode/6ZGn0UU9bet53uT4HVxQ9u",
+  "plan_source": "gemini",
+  "factcheck_status": "ok",
+  "factcheck_problems": [],
+  "stories": [
+    {
+      "country": "EU",
+      "flag": "🇪🇺",
+      "kicker": "EU",
+      "headline": "Seven Capitals Revolt After Midnight Over Second Carbon Market",
+      "dek": "Seven EU governments blocked the revision of the emissions trading system overnight to shield voters from new transport and heating charges.",
+      "stats": [],
+      "quote_sentences": [
+        7,
+        8
+      ],
+      "clip_sentences": [
+        22,
+        25
+      ],
+      "outlets": [
+        "Agerpres"
+      ],
+      "hashtags": [
+        "#EU",
+        "#EmissionsTrading",
+        "#EnergyCrisis",
+        "#EuropeanUnion"
+      ],
+      "blurb": "Brussels discovered that environmental consensus evaporates the second carbon pricing hits home heating and the school run. After a round of midnight telephone diplomacy led by Rome, seven governments banded together to shelve the file until the new year. Taxing industry is technical; taxing the family boiler is electoral suicide.",
+      "tiktok_line": "Seven EU leaders blocked carbon market reforms to stop heating bills from spiking.",
+      "youtube_title": "Seven EU Countries Block Carbon Market Revision After Midnight Calls",
+      "id": 1,
+      "quote": "Taxing a smokestack is architecture. Taxing the school run and the heating bill is politics.",
+      "clip_text": "Talks resume from January, but the pattern is impossible to miss. The targets get agreed at the level of speeches, the machinery gets designed at the level of committees, and then the charge reaches a boiler in Bucharest or a delivery van in Thessaloniki and a coalition of governments discovers its conscience. Finland, Denmark and Sweden wanted the climate file kept strong. The seven who blocked it wanted their voters kept warm and mobile.",
+      "press": {
+        "title": "Meloni scuppers extension of EU carbon trading system",
+        "outlet": "Financial Times",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS3owMHhqazJQZ1FxWkZ2Uzd1RnF5NWQyT013RnVZZGVZTy1EWlF6Ui1fT2VjYjFEMl9Tb2V6N3RDT1Bndm9BWlcyRW5rOW9qNXI3S1E4T0c2QUNMcEZQaDZYaWV4MHdPQVZWdk9kcFVxeVN6a2ZYekhDWU5WenJ4blRZM0M?oc=5",
+        "date": "2026-12-12"
+      }
+    },
+    {
+      "country": "Cyprus",
+      "flag": "🇨🇾",
+      "kicker": "CYPRUS",
+      "headline": "Cyprus Dockworkers Shut Island Ports Over Gruelling Shift Rotas",
+      "dek": "Cargo handling at Limassol, Larnaca, and Vasiliko halted as dockworkers staged a twenty-four-hour strike over compulsory overtime.",
+      "stats": [
+        {
+          "value": "24h",
+          "label": "strike duration"
+        }
+      ],
+      "quote_sentences": [
+        43,
+        43
+      ],
+      "clip_sentences": [
+        38,
+        41
+      ],
+      "outlets": [
+        "Philenews",
+        "Ink.com"
+      ],
+      "hashtags": [
+        "#Cyprus",
+        "#PortStrike",
+        "#Limassol",
+        "#Shipping"
+      ],
+      "blurb": "Dockworkers and tally clerks walked off the job across Cyprus on Friday, bringing commercial ports to a dead stop over mandatory overtime after midnight shifts. With a collective agreement expired for twelve months, unions rejected government mediation. On an island completely reliant on sea cargo, the front door remained firmly shut.",
+      "tiktok_line": "Cyprus dockworkers just shut down the entire island's ports over compulsory overtime.",
+      "youtube_title": "Cyprus Ports Frozen in 24-Hour Strike Over Compulsory Overtime",
+      "id": 2,
+      "quote": "On an island, the port is the front door, and on Friday it stayed shut.",
+      "clip_text": "The detail that explains the anger is a timetable. Workers who start at midnight are supposed to finish at half past seven in the morning, but frequently work until ten or eleven, and may be called back later the same day. Staff based in Limassol are also sent to cover Larnaca. One union leader put it with admirable bluntness, saying the workers should not be exterminated and should come and leave safely.",
+      "press": {
+        "title": "Dockworkers on strike at Limassol, Larnaca and Vasilikos ports",
+        "outlet": "Philenews",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZmFKZnUxRmxFcjNmdDR3ZUVpM3dzemhQa0VEZkhBRVlDMWM0UUQyYkYycjFINjhWLUJPa0YzN2VyZW96d0JtenVBRTB2MUU5NjBuZ29TVHhic1Q3X3Nkc05CSVFFdEQyLU83dzRhSmtHN0N6TWhYV1ZJQ3RDRnRXa2VCVG1vUVg2eFp6UDVpcjhlTGR5UlJuWV9uY0gyd0E?oc=5",
+        "date": "2026-12-18"
+      }
+    },
+    {
+      "country": "EU",
+      "flag": "🇪🇺",
+      "kicker": "EU",
+      "headline": "EU Opens All Accession Clusters for Ukraine and Moldova",
+      "dek": "The European Union formally opened the final two accession clusters for Kyiv and Chisinau after farm dispute safeguards were settled.",
+      "stats": [
+        {
+          "value": "6",
+          "label": "clusters now open"
+        },
+        {
+          "value": "2",
+          "label": "candidate nations"
+        }
+      ],
+      "quote_sentences": [
+        56,
+        57
+      ],
+      "clip_sentences": [
+        53,
+        55
+      ],
+      "outlets": [
+        "Council",
+        "European Union",
+        "European Western Balkans"
+      ],
+      "hashtags": [
+        "#Ukraine",
+        "#Moldova",
+        "#EUExpansion",
+        "#EuropeanUnion"
+      ],
+      "blurb": "Brussels officially opened the final negotiating clusters for Ukraine and Moldova, covering agriculture, green policy, and connectivity. Opening accession chapters is an uplifting diplomatic ritual; actually closing thirty-three chapters against protectionist farming lobbies is where the real fight begins.",
+      "tiktok_line": "Ukraine and Moldova just got all six EU accession clusters officially opened.",
+      "youtube_title": "EU Formally Opens All Accession Clusters for Ukraine and Moldova",
+      "id": 3,
+      "quote": "Opening a cluster is the easy ceremony. Closing one means thirty three chapters of law and a veto for every member state.",
+      "clip_text": "One door did open on Friday. The European Union formally opened the last two accession clusters for Ukraine and Moldova, covering the green agenda, connectivity, resources, agriculture and cohesion, so all six clusters are now open for both countries. Hungary and Slovakia dropped their remaining objections after farm safeguards were strengthened, Ukraine is a giant grain exporter, and farmers in Poland and its neighbours fear cheaper competition far more than they fear a communiqué.",
+      "press": {
+        "title": "EU opens negotiations with Ukraine and Moldova on the final accession clusters",
+        "outlet": "European Western Balkans",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdVdjcnZqWGo5b0g2S3BESlNZYUpNUTE3Zl9TYlFoM2hlSTAwQlFuUkpNVDBScHAwaGQwOWgwYmJKX2RPTlo5Q2t2OE8tUldTcHVtdUFtU3QzX19NRThnX2FaN29aSFRsWlIxVXdTOGdZNWpVY3pTZ1gxZzYtQ0t5MUJERXVSMlFYajdQY1RzRnNoYU93bFFDQUFSa0wwZ0UtRHN1UHpjdmNNVlp5RWRBbGJ4NFVtdGlzMWo3UVpZQmcta2s?oc=5",
+        "date": "2026-12-18"
+      }
+    },
+    {
+      "country": "Markets",
+      "flag": "📈",
+      "kicker": "MARKETS",
+      "headline": "ECB Delivers Third Rate Hike of the Year to 2.75%",
+      "dek": "The European Central Bank raised key interest rates by 25 basis points as winter exposes stark energy divides across member states.",
+      "stats": [
+        {
+          "value": "2.75%",
+          "label": "ECB deposit rate"
+        },
+        {
+          "value": "+25 bps",
+          "label": "rate hike"
+        }
+      ],
+      "quote_sentences": [
+        65,
+        65
+      ],
+      "clip_sentences": [
+        59,
+        60
+      ],
+      "outlets": [
+        "Financial Times",
+        "ING Think"
+      ],
+      "hashtags": [
+        "#ECB",
+        "#InterestRates",
+        "#Eurozone",
+        "#Economy"
+      ],
+      "blurb": "The European Central Bank raised its deposit rate to 2.75% on Thursday in its third hike of the year, keeping the euro near $1.07. Meanwhile, gas reserves tell a fragmented story: Portugal sits comfortable while Germany and Slovakia scramble into winter.",
+      "tiktok_line": "The ECB hiked rates again to 2.75% as winter splits Europe's energy reserves.",
+      "youtube_title": "ECB Hikes Deposit Rate to 2.75% in Third Increase of the Year",
+      "id": 4,
+      "quote": "One currency, one central bank, and winter arriving at completely different speeds depending on which side of a border your boiler sits.",
+      "clip_text": "To the markets, where the European Central Bank raised its three key rates by a quarter of a point on Thursday, taking the deposit rate to two point seven five percent from the twenty third of December, its third increase of the year. The euro sits near one dollar and seven cents, weak enough to make importers wince and exporters quietly pleased.",
+      "press": {
+        "title": "ECB raises interest rates a quarter point to 2.75%",
+        "outlet": "Financial Times",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZWhmb1o5M3dHcnVld3JhWEdLQUYtUkhPUVFJMTlPTU54SjBTd0xwME44WWE2SlExVGQzdDMtdkxrWjUzNW02ZjFFdEhyOG85MTZYbUViZGlPSTJMZWl1N1FmMUhSMTBzRTVwY2RmMG5pVy1lXzJtZlVYeTBocUhDNkFOV00?oc=5",
+        "date": "2026-12-17"
+      }
+    }
+  ],
+  "clips": {
+    "1": {
+      "file": "story1_audiogram.mp4",
+      "start": 135.13,
+      "end": 162.39,
+      "seconds": 27.3,
+      "aligned": false
+    },
+    "2": {
+      "file": "story2_audiogram.mp4",
+      "start": 281.56,
+      "end": 308.09,
+      "seconds": 26.5,
+      "aligned": false
+    },
+    "3": {
+      "file": "story3_audiogram.mp4",
+      "start": 402.49,
+      "end": 429.74,
+      "seconds": 27.3,
+      "aligned": false
+    },
+    "headline_4": {
+      "file": "story4_headline_video.mp4",
+      "start": 491.73,
+      "end": 500.04,
+      "seconds": 8.3,
+      "aligned": false
+    }
+  },
+  "posts": [
+    {
+      "id": "reel_1",
+      "kind": "reel",
+      "story": 1,
+      "time": "09:00",
+      "assets": [
+        "story1_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇪🇺 Seven Capitals Revolt After Midnight Over Second Carbon Market\n\nBrussels discovered that environmental consensus evaporates the second carbon pricing hits home heating and the school run. After a round of midnight telephone diplomacy led by Rome, seven governments banded together to shelve the file until the new year. Taxing industry is technical; taxing the family boiler is electoral suicide.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Agerpres.\n\n#EU #EmissionsTrading #EnergyCrisis #EuropeanUnion #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇪🇺 Seven Capitals Revolt After Midnight Over Second Carbon Market\n\nBrussels discovered that environmental consensus evaporates the second carbon pricing hits home heating and the school run. After a round of midnight telephone diplomacy led by Rome, seven governments banded together to shelve the file until the new year. Taxing industry is technical; taxing the family boiler is electoral suicide.\n\n🎧 Full episode: https://open.spotify.com/episode/6ZGn0UU9bet53uT4HVxQ9u\n\nAI-generated newscast about real news. Sources: Agerpres.",
+        "tiktok": "Seven EU leaders blocked carbon market reforms to stop heating bills from spiking. Full episode: link in bio. AI-generated newscast about real news. Sources: Agerpres. #EU #EmissionsTrading #EnergyCrisis #EuropeanUnion #EuroOnTheRocks",
+        "youtube_title": "Seven EU Countries Block Carbon Market Revision After Midnight Calls #Shorts",
+        "youtube_description": "Seven EU governments blocked the revision of the emissions trading system overnight to shield voters from new transport and heating charges.\n\nFull episode: https://open.spotify.com/episode/6ZGn0UU9bet53uT4HVxQ9u\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Agerpres.\n\n#Shorts #EU #EmissionsTrading #EnergyCrisis #EuropeanUnion"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-19T12:00:00+00:00"
+    },
+    {
+      "id": "carousel",
+      "kind": "carousel",
+      "story": null,
+      "time": "10:45",
+      "assets": [
+        "carousel_00_cover.png",
+        "carousel_01_eu.png",
+        "carousel_02_cyprus.png",
+        "carousel_03_eu.png",
+        "carousel_04_markets.png",
+        "carousel_99_cta.png"
+      ],
+      "caption": {
+        "instagram": "From midnight climate rebellions to shuttered island docks, here is Saturday across Europe. ⬅️ Swipe for today in Europe.\n\n1. 🇪🇺 Seven Capitals Revolt After Midnight Over Second Carbon Market\n2. 🇨🇾 Cyprus Dockworkers Shut Island Ports Over Gruelling Shift Rotas\n3. 🇪🇺 EU Opens All Accession Clusters for Ukraine and Moldova\n4. 📈 ECB Delivers Third Rate Hike of the Year to 2.75%\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Agerpres, Council, European Union, European Western Balkans, Financial Times, ING Think, Ink.com, Philenews.\n\n#EU #EmissionsTrading #Cyprus #PortStrike #Ukraine #Moldova #ECB #InterestRates #EuroOnTheRocks #Europe",
+        "facebook": "Seven Vetoes After Midnight: Seven climate vetoes. Shuttered island ports. ECB hikes rates.\n\n🇪🇺 Seven EU governments blocked the revision of the emissions trading system overnight to shield voters from new transport and heating charges.\n🇨🇾 Cargo handling at Limassol, Larnaca, and Vasiliko halted as dockworkers staged a twenty-four-hour strike over compulsory overtime.\n🇪🇺 The European Union formally opened the final two accession clusters for Kyiv and Chisinau after farm dispute safeguards were settled.\n📈 The European Central Bank raised key interest rates by 25 basis points as winter exposes stark energy divides across member states.\n\n🎧 Listen: https://open.spotify.com/episode/6ZGn0UU9bet53uT4HVxQ9u\n\nAI-generated newscast about real news. Sources: Agerpres, Council, European Union, European Western Balkans, Financial Times, ING Think, Ink.com, Philenews."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-19T13:45:00+00:00"
+    },
+    {
+      "id": "reel_2",
+      "kind": "reel",
+      "story": 2,
+      "time": "12:00",
+      "assets": [
+        "story2_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇨🇾 Cyprus Dockworkers Shut Island Ports Over Gruelling Shift Rotas\n\nDockworkers and tally clerks walked off the job across Cyprus on Friday, bringing commercial ports to a dead stop over mandatory overtime after midnight shifts. With a collective agreement expired for twelve months, unions rejected government mediation. On an island completely reliant on sea cargo, the front door remained firmly shut.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Philenews, Ink.com.\n\n#Cyprus #PortStrike #Limassol #Shipping #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇨🇾 Cyprus Dockworkers Shut Island Ports Over Gruelling Shift Rotas\n\nDockworkers and tally clerks walked off the job across Cyprus on Friday, bringing commercial ports to a dead stop over mandatory overtime after midnight shifts. With a collective agreement expired for twelve months, unions rejected government mediation. On an island completely reliant on sea cargo, the front door remained firmly shut.\n\n🎧 Full episode: https://open.spotify.com/episode/6ZGn0UU9bet53uT4HVxQ9u\n\nAI-generated newscast about real news. Sources: Philenews, Ink.com.",
+        "tiktok": "Cyprus dockworkers just shut down the entire island's ports over compulsory overtime. Full episode: link in bio. AI-generated newscast about real news. Sources: Philenews, Ink.com. #Cyprus #PortStrike #Limassol #Shipping #EuroOnTheRocks",
+        "youtube_title": "Cyprus Ports Frozen in 24-Hour Strike Over Compulsory Overtime #Shorts",
+        "youtube_description": "Cargo handling at Limassol, Larnaca, and Vasiliko halted as dockworkers staged a twenty-four-hour strike over compulsory overtime.\n\nFull episode: https://open.spotify.com/episode/6ZGn0UU9bet53uT4HVxQ9u\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Philenews, Ink.com.\n\n#Shorts #Cyprus #PortStrike #Limassol #Shipping"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-19T15:00:00+00:00"
+    },
+    {
+      "id": "headline_4",
+      "kind": "video",
+      "story": 4,
+      "time": "14:15",
+      "assets": [
+        "story4_headline_video.mp4"
+      ],
+      "caption": {
+        "instagram": "📈 The ECB hiked rates again to 2.75% as winter splits Europe's energy reserves.\n\nThe European Central Bank raised key interest rates by 25 basis points as winter exposes stark energy divides across member states.\n\n🎧 Full episode on Spotify, link in bio.\n\nHeadline: Financial Times. AI-generated newscast about real news. Sources: Financial Times, ING Think.\n\n#ECB #InterestRates #Eurozone #Economy #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "📈 The ECB hiked rates again to 2.75% as winter splits Europe's energy reserves.\n\n“ECB raises interest rates a quarter point to 2.75%” (Financial Times): https://news.google.com/rss/articles/CBMihAFBVV95cUxNZWhmb1o5M3dHcnVld3JhWEdLQUYtUkhPUVFJMTlPTU54SjBTd0xwME44WWE2SlExVGQzdDMtdkxrWjUzNW02ZjFFdEhyOG85MTZYbUViZGlPSTJMZWl1N1FmMUhSMTBzRTVwY2RmMG5pVy1lXzJtZlVYeTBocUhDNkFOV00?oc=5\n\nThe European Central Bank raised key interest rates by 25 basis points as winter exposes stark energy divides across member states.\n\n🎧 https://open.spotify.com/episode/6ZGn0UU9bet53uT4HVxQ9u\n\nAI-generated newscast about real news. Sources: Financial Times, ING Think.",
+        "tiktok": "The ECB hiked rates again to 2.75% as winter splits Europe's energy reserves. Headline: Financial Times. Full episode: link in bio. AI-generated newscast about real news. Sources: Financial Times, ING Think. #ECB #InterestRates #Eurozone #Economy #EuroOnTheRocks",
+        "youtube_title": "The ECB hiked rates again to 2.75% as winter splits Europe's energy reserves. #Shorts",
+        "youtube_description": "The European Central Bank raised key interest rates by 25 basis points as winter exposes stark energy divides across member states.\n\nHeadline shown: “ECB raises interest rates a quarter point to 2.75%” (Financial Times) https://news.google.com/rss/articles/CBMihAFBVV95cUxNZWhmb1o5M3dHcnVld3JhWEdLQUYtUkhPUVFJMTlPTU54SjBTd0xwME44WWE2SlExVGQzdDMtdkxrWjUzNW02ZjFFdEhyOG85MTZYbUViZGlPSTJMZWl1N1FmMUhSMTBzRTVwY2RmMG5pVy1lXzJtZlVYeTBocUhDNkFOV00?oc=5\n\nFull episode: https://open.spotify.com/episode/6ZGn0UU9bet53uT4HVxQ9u\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Financial Times, ING Think.\n\n#Shorts #ECB #InterestRates #Eurozone #Economy"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-19T17:15:00+00:00"
+    },
+    {
+      "id": "reel_3",
+      "kind": "reel",
+      "story": 3,
+      "time": "17:30",
+      "assets": [
+        "story3_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇪🇺 EU Opens All Accession Clusters for Ukraine and Moldova\n\nBrussels officially opened the final negotiating clusters for Ukraine and Moldova, covering agriculture, green policy, and connectivity. Opening accession chapters is an uplifting diplomatic ritual; actually closing thirty-three chapters against protectionist farming lobbies is where the real fight begins.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Council, European Union, European Western Balkans.\n\n#Ukraine #Moldova #EUExpansion #EuropeanUnion #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇪🇺 EU Opens All Accession Clusters for Ukraine and Moldova\n\nBrussels officially opened the final negotiating clusters for Ukraine and Moldova, covering agriculture, green policy, and connectivity. Opening accession chapters is an uplifting diplomatic ritual; actually closing thirty-three chapters against protectionist farming lobbies is where the real fight begins.\n\n🎧 Full episode: https://open.spotify.com/episode/6ZGn0UU9bet53uT4HVxQ9u\n\nAI-generated newscast about real news. Sources: Council, European Union, European Western Balkans.",
+        "tiktok": "Ukraine and Moldova just got all six EU accession clusters officially opened. Full episode: link in bio. AI-generated newscast about real news. Sources: Council, European Union, European Western Balkans. #Ukraine #Moldova #EUExpansion #EuropeanUnion #EuroOnTheRocks",
+        "youtube_title": "EU Formally Opens All Accession Clusters for Ukraine and Moldova #Shorts",
+        "youtube_description": "The European Union formally opened the final two accession clusters for Kyiv and Chisinau after farm dispute safeguards were settled.\n\nFull episode: https://open.spotify.com/episode/6ZGn0UU9bet53uT4HVxQ9u\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Council, European Union, European Western Balkans.\n\n#Shorts #Ukraine #Moldova #EUExpansion #EuropeanUnion"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-19T20:30:00+00:00"
+    }
+  ],
+  "files": {
+    "carousel_00_cover": "carousel_00_cover.png",
+    "carousel_01": "carousel_01_eu.png",
+    "card_1": "story1_card_vertical.png",
+    "quote_1": "story1_quote_square.png",
+    "headline_1": "story1_headline_square.png",
+    "carousel_02": "carousel_02_cyprus.png",
+    "card_2": "story2_card_vertical.png",
+    "quote_2": "story2_quote_square.png",
+    "headline_2": "story2_headline_square.png",
+    "carousel_03": "carousel_03_eu.png",
+    "card_3": "story3_card_vertical.png",
+    "quote_3": "story3_quote_square.png",
+    "headline_3": "story3_headline_square.png",
+    "carousel_04": "carousel_04_markets.png",
+    "card_4": "story4_card_vertical.png",
+    "quote_4": "story4_quote_square.png",
+    "headline_4": "story4_headline_square.png",
+    "carousel_99_cta": "carousel_99_cta.png",
+    "reel_1": "story1_audiogram.mp4",
+    "reel_2": "story2_audiogram.mp4",
+    "reel_3": "story3_audiogram.mp4",
+    "headline_video_4": "story4_headline_video.mp4"
+  },
+  "hosted": true,
+  "drive_folder": "https://drive.google.com/drive/folders/1BFk33AnPhAwEqoSS8BTc3159PKQjrAqV"
+}
