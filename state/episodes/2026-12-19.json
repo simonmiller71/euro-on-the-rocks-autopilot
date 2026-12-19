@@ -230,16 +230,23 @@
       },
       "platforms": {
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "error",
+          "attempts": 1,
+          "error": "reel upload: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
         },
         "facebook": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 1,
+          "id": "1932733661417253",
+          "at": "2026-12-19T12:06:41.186752+00:00",
+          "link": "https://www.facebook.com/1932733661417253"
         },
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 1,
+          "id": "ViqXt4AOVHY",
+          "at": "2026-12-19T12:06:41.186752+00:00",
+          "link": "https://youtube.com/shorts/ViqXt4AOVHY"
         },
         "tiktok": {
           "status": "disabled"
