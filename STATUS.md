@@ -11,7 +11,7 @@ Pack: https://drive.google.com/drive/folders/1K3MhnC0i6JPatlx2Zy8tbVWNgHMaGXbU
 | 2026-12-20T12:00 | reel_1 | done ([view](https://www.instagram.com/reel/DhK2vGFxFtr/)) | done ([view](https://www.facebook.com/3018785405164400)) | done ([view](https://youtube.com/shorts/fjAwDZiqRgk)) | disabled |
 | 2026-12-20T13:45 | carousel | done ([view](https://www.instagram.com/p/DhLDoKgIGZD/)) | done ([view](https://www.facebook.com/1537853982738883_122115505743562549)) | - | - |
 | 2026-12-20T15:00 | reel_2 | done: reel upload: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError" | done ([view](https://www.facebook.com/1492362496295949)) | done ([view](https://youtube.com/shorts/wEFMa-l3bjc)) | disabled |
-| 2026-12-20T17:15 | headline_4 | pending | pending | pending | disabled |
+| 2026-12-20T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/DhLczBkueSc/)) | done ([view](https://www.facebook.com/1537161991662799)) | done ([view](https://youtube.com/shorts/FzhuP4-cTKU)) | disabled |
 | 2026-12-20T20:30 | reel_3 | pending | pending | pending | disabled |
 
 ## 2026-12-19 · Seven Vetoes After Midnight
