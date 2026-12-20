@@ -2,6 +2,18 @@
 
 Updated automatically after every run.
 
+## 2026-12-20 · Almost One Policeman Per Protester
+
+Pack: https://drive.google.com/drive/folders/1K3MhnC0i6JPatlx2Zy8tbVWNgHMaGXbU
+
+| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
+|---|---|---|---|---|---|
+| 2026-12-20T12:00 | reel_1 | pending | pending | pending | disabled |
+| 2026-12-20T13:45 | carousel | pending | pending | - | - |
+| 2026-12-20T15:00 | reel_2 | pending | pending | pending | disabled |
+| 2026-12-20T17:15 | headline_4 | pending | pending | pending | disabled |
+| 2026-12-20T20:30 | reel_3 | pending | pending | pending | disabled |
+
 ## 2026-12-19 · Seven Vetoes After Midnight
 
 Pack: https://drive.google.com/drive/folders/1BFk33AnPhAwEqoSS8BTc3159PKQjrAqV
@@ -73,15 +85,3 @@ Pack: https://drive.google.com/drive/folders/1bHphs-CEic7UiQcbFPeDxVMZJucL396p
 | 2026-12-14T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/Dg7wTWfPLMx/)) | done ([view](https://www.facebook.com/3057856301253214)) | done ([view](https://youtube.com/shorts/w5Egq9baHSk)) | disabled |
 | 2026-12-14T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/Dg7-EFLNINg/)) | done ([view](https://www.facebook.com/1180975401186448)) | done ([view](https://youtube.com/shorts/4_N6kvdul-4)) | disabled |
 | 2026-12-14T20:30 | reel_3 | done ([view](https://www.instagram.com/reel/Dg8VCN6KxTg/)) | done ([view](https://www.facebook.com/1509258354480075)) | done ([view](https://youtube.com/shorts/vgI2Gb-A57A)) | disabled |
-
-## 2026-12-13 · Forty Cities, Five Vetoes
-
-Pack: https://drive.google.com/drive/folders/18RRx5bXj5MbgbVPner1d1LaJ2Yy9i2FN
-
-| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
-|---|---|---|---|---|---|
-| 2026-12-13T12:00 | reel_1 | held (fact-check unavailable) | held (fact-check unavailable) | held (fact-check unavailable) | disabled |
-| 2026-12-13T13:45 | carousel | held (fact-check unavailable) | held (fact-check unavailable) | - | - |
-| 2026-12-13T15:00 | reel_2 | held (fact-check unavailable) | held (fact-check unavailable) | held (fact-check unavailable) | disabled |
-| 2026-12-13T17:15 | quote_4 | held (fact-check unavailable) | held (fact-check unavailable) | skipped (video only) | disabled |
-| 2026-12-13T20:30 | reel_3 | held (fact-check unavailable) | held (fact-check unavailable) | held (fact-check unavailable) | disabled |

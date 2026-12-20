@@ -1,0 +1,435 @@
+{
+  "day": "2026-12-20",
+  "title": "Almost One Policeman Per Protester",
+  "spotify_url": "https://open.spotify.com/episode/2Y4HAJ7sGsOAEUFkHe72km",
+  "plan_source": "gemini",
+  "factcheck_status": "ok",
+  "factcheck_problems": [],
+  "stories": [
+    {
+      "country": "France",
+      "flag": "🇫🇷",
+      "kicker": "FRANCE",
+      "headline": "France deploys seventy thousand police officers against seventy three thousand protesters",
+      "dek": "France deployed almost one police officer for every protester on the last shopping Saturday before Christmas.",
+      "stats": [
+        {
+          "value": "70,000",
+          "label": "police officers"
+        },
+        {
+          "value": "73,000",
+          "label": "protesters"
+        },
+        {
+          "value": "49.3",
+          "label": "constitution article"
+        }
+      ],
+      "quote_sentences": [
+        2,
+        2
+      ],
+      "clip_sentences": [
+        6,
+        8
+      ],
+      "outlets": [
+        "The Guardian",
+        "The Connexion",
+        "Euronews.com"
+      ],
+      "hashtags": [
+        "#France",
+        "#Paris",
+        "#Protests"
+      ],
+      "blurb": "France spent the last Saturday before Christmas demonstrating that its streets are no longer on speaking terms with the government. The Interior Ministry deployed seventy thousand police and gendarmes against seventy-three thousand protesters. It is a bold move to call a mission accomplished after needing water cannons to protect department stores.",
+      "tiktok_line": "France deployed one police officer for almost every single protester.",
+      "youtube_title": "France Deploys 70,000 Police For Christmas Protesters",
+      "id": 1,
+      "quote": "France put almost one police officer on the street for every protester.",
+      "clip_text": "Start with France, because France always insists on going first. On Saturday, the Interior Ministry counted about seventy three thousand protesters across the country, five thousand five hundred of them in Paris. Against them stood seventy thousand police officers and gendarmes, deployed to protect the busiest shopping day of the Christmas season.",
+      "press": {
+        "title": "Police and courts crack down on France’s pre-Christmas protests",
+        "outlet": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY2REWWUwMkdPZWxqcjhJbWtrc0FibXYyamlpQUotTVNJSEtMcC1GUWx3cHF4UmlTbkhXQXpobDVUcDB2Tk9OM2g1MzVjdEdGUFpVazYtVVVjTjRiMzhyRm45TGtsdEZnNWVsdl9Jc2RrTl83eU1zX2MtczdSUVNHRGlwNnVzekU4ZEV1Q1R5bk1OLUVIdWdmQmpVdXU2YzBpM3dHcXRB?oc=5",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "country": "Kosovo",
+      "flag": "🇽🇰",
+      "kicker": "KOSOVO",
+      "headline": "Kosovo budget debate produces a slap and a restraining order",
+      "dek": "A budget debate in Kosovo led to a former prime minister slapping a lawmaker and getting a restraining order.",
+      "stats": [
+        {
+          "value": "5m",
+          "label": "parliament distance"
+        },
+        {
+          "value": "10m",
+          "label": "public distance"
+        },
+        {
+          "value": "63-7",
+          "label": "budget vote"
+        }
+      ],
+      "quote_sentences": [
+        50,
+        50
+      ],
+      "clip_sentences": [
+        44,
+        48
+      ],
+      "outlets": [
+        "Arab News",
+        "dukagjini.com",
+        "Nacionale"
+      ],
+      "hashtags": [
+        "#Kosovo",
+        "#Pristina",
+        "#Balkans"
+      ],
+      "blurb": "Kosovo's budget debate on Thursday produced parliamentary theatre that made the French look restrained. Former prime minister Ramush Haradinaj slapped a governing party lawmaker, earning himself a detention and eventually a court order specifying how close he can stand to his colleague. Parliament eventually approved the budget by sixty-three votes to seven.",
+      "tiktok_line": "Kosovo's budget debate ended with a slap and a restraining order.",
+      "youtube_title": "Kosovo Budget Debate Ends In Slap And Restraining Order",
+      "id": 2,
+      "quote": "Late on Thursday evening, a court in Pristina lifted the detention and freed Haradinaj, imposing instead a one month order that he stay at least five metres from Zyba inside parliament and ten metres from him in other public places.",
+      "clip_text": "And then there is Kosovo, where the budget debate on Thursday produced the sort of parliamentary theatre that makes the French look restrained. During debate on next year budget, an opposition lawmaker threw water towards Prime Minister Albin Kurti. Former prime minister Ramush Haradinaj then slapped a governing party lawmaker, Salih Zyba. The speaker called police into the chamber and expelled Haradinaj. Prosecutors ordered him detained for forty eight hours on suspicion of assault.",
+      "press": null
+    },
+    {
+      "country": "Albania",
+      "flag": "🇦🇱",
+      "kicker": "ALBANIA",
+      "headline": "Tirana marks two hundred and three days of anti government protests",
+      "dek": "Protesters in Tirana threw Molotov cocktails at the ruling party headquarters on day two hundred and three.",
+      "stats": [
+        {
+          "value": "203",
+          "label": "days of protest"
+        }
+      ],
+      "quote_sentences": [
+        35,
+        35
+      ],
+      "clip_sentences": [
+        34,
+        36
+      ],
+      "outlets": [
+        "Euronews.com",
+        "Українські Національні Новини (УНН)",
+        "New Age BD"
+      ],
+      "hashtags": [
+        "#Albania",
+        "#Tirana",
+        "#EdiRama"
+      ],
+      "blurb": "Albania reached day two hundred and three of telling its prime minister to go home. Masked protesters gathered in Skanderbeg Square and threw Molotov cocktails at the ruling Socialist Party headquarters. Prime Minister Edi Rama insists his departure would endanger the nation's EU path, while protesters argue the rule of law requires accountability.",
+      "tiktok_line": "Albania reaches day two hundred and three of telling its prime minister to leave.",
+      "youtube_title": "Albania Marks 203 Days Of Anti-Government Protests In Tirana",
+      "id": 3,
+      "quote": "Saturday was the two hundred and third consecutive day of anti government demonstrations in Tirana.",
+      "clip_text": "Albania, meanwhile, is not even in the club yet, and it is already showing the members how a protest is done. Saturday was the two hundred and third consecutive day of anti government demonstrations in Tirana. Protesters gathered in Skanderbeg Square and marched to the prime minister's office, demanding that Edi Rama resign and make way for a transitional government.",
+      "press": {
+        "title": "Mass unrest erupts in Albania’s capital – protesters set fire to the headquarters of the ruling party",
+        "outlet": "Українські Національні Новини (УНН)",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR0N1amh3LXM0dW4zaWxxMEtKV3FwbjNZZllDd0E3Y01RWGtCYThxblVoRHE5MTZfZkhGZzJfbnBTemZYZVNNYlhHaHNWbkpxQWtOTGJpd0RVU194ZUZnRXZzdGx3YXN5bmI5M25yY3BWZWVYcVJncC1mMTM5M1lsbU9PcDByV3doR3ZwVUZ2cTdQdV8tQVA1WFdBdkdfNkM3TmRFTy1CS1NVLXJSbkpWVWlpNEQyd25keTJkT25B0gG8AUFVX3lxTE56QnRQZTB0VXRTNWQ5QmFZWmJjOE9CYWRWZW9wZ3RHNlNndWhucnpSYzM5bXEyRWNLUGRyUjNiTVY0WXhpazhVUjRaWkJzTWdoS0o2emJYYUZRc2FGcFppa0NnN2VZVVhNeGxqeHh2a0U2QVlkMXdmRVFTa0M1TWlRSVZaei1oTkRSdnJoV1VlMzRwT2l2N1RQRTNuc3ctcW1DczU0d1FNNGJ5RGllcmI1NHVLWVBDRTF2cHdZ?oc=5",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "country": "Bulgaria",
+      "flag": "🇧🇬",
+      "kicker": "BULGARIA",
+      "headline": "Bulgarian firefighters march against plans to abolish vacant posts",
+      "dek": "Firefighters protested in Sofia against a plan to abolish nearly two thousand vacant interior ministry posts.",
+      "stats": [
+        {
+          "value": "1,928",
+          "label": "posts slated for abolition"
+        },
+        {
+          "value": "273",
+          "label": "fire service posts"
+        }
+      ],
+      "quote_sentences": [
+        28,
+        29
+      ],
+      "clip_sentences": [
+        25,
+        26
+      ],
+      "outlets": [],
+      "hashtags": [
+        "#Bulgaria",
+        "#Sofia",
+        "#Firefighters"
+      ],
+      "blurb": "Bulgarian firefighters and rescue workers marched on Sofia to protest plans to abolish nearly two thousand interior ministry posts. While the ministry argues the posts are vacant and no one will lose a job, unions point out that a vacant post is the only legal doorway to hire new crew members.",
+      "tiktok_line": "Bulgarian firefighters protest against plans to cut vacant ministry posts.",
+      "youtube_title": "Bulgarian Firefighters Protest Ministry Staffing Cuts In Sofia",
+      "id": 4,
+      "quote": "The union replies that a vacant post is not a useless post. It is the only legal doorway through which a new firefighter can be hired, and filling one takes about a year of competition and training.",
+      "clip_text": "Now to Bulgaria, a smaller country with a smaller budget and, this weekend, a very precise grievance. Firefighters and rescue workers from across Bulgaria protested in Sofia on Saturday against a plan to abolish one thousand nine hundred and twenty eight posts in the Interior Ministry system, two hundred and seventy three of them in the fire and civil protection service.",
+      "press": {
+        "title": "Firefighters to protest against the planned elimination of 1,928 positions ᐉ News from Fakti.bg - Bulgaria",
+        "outlet": "Fakti.bg",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLTUzbzRmd2dVNFlEZy1WVXBXYWZraFhJSVB2aDFvY29iY3c2NVV6RGQwNGNrRTB2cXJDZTdzTjZOdmkyTUxXdjZYajY4R1VVMklSRDZZallDU3A2QlZzRkNiNnNCRzBwLW9Ba05TU1oyb2NqdGxrbUZ0Mm9ZQlVjb0xmMjJ4dHpKbFZmZDZ6SHh6VFAzdGVoUlRJcWRtVXhnQ0Mtek9iZHQwOWY2WmNj?oc=5",
+        "date": "2026-12-19"
+      }
+    }
+  ],
+  "clips": {
+    "1": {
+      "file": "story1_audiogram.mp4",
+      "start": 47.75,
+      "end": 69.09,
+      "seconds": 21.3,
+      "aligned": false
+    },
+    "2": {
+      "file": "story2_audiogram.mp4",
+      "start": 400.62,
+      "end": 430.86,
+      "seconds": 30.2,
+      "aligned": false
+    },
+    "3": {
+      "file": "story3_audiogram.mp4",
+      "start": 311.59,
+      "end": 336.57,
+      "seconds": 25.0,
+      "aligned": false
+    },
+    "headline_4": {
+      "file": "story4_headline_video.mp4",
+      "start": 255.75,
+      "end": 271.02,
+      "seconds": 15.3,
+      "aligned": false
+    }
+  },
+  "posts": [
+    {
+      "id": "reel_1",
+      "kind": "reel",
+      "story": 1,
+      "time": "09:00",
+      "assets": [
+        "story1_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇫🇷 France deploys seventy thousand police officers against seventy three thousand protesters\n\nFrance spent the last Saturday before Christmas demonstrating that its streets are no longer on speaking terms with the government. The Interior Ministry deployed seventy thousand police and gendarmes against seventy-three thousand protesters. It is a bold move to call a mission accomplished after needing water cannons to protect department stores.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: The Guardian, The Connexion, Euronews.com.\n\n#France #Paris #Protests #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇫🇷 France deploys seventy thousand police officers against seventy three thousand protesters\n\nFrance spent the last Saturday before Christmas demonstrating that its streets are no longer on speaking terms with the government. The Interior Ministry deployed seventy thousand police and gendarmes against seventy-three thousand protesters. It is a bold move to call a mission accomplished after needing water cannons to protect department stores.\n\n🎧 Full episode: https://open.spotify.com/episode/2Y4HAJ7sGsOAEUFkHe72km\n\nAI-generated newscast about real news. Sources: The Guardian, The Connexion, Euronews.com.",
+        "tiktok": "France deployed one police officer for almost every single protester. Full episode: link in bio. AI-generated newscast about real news. Sources: The Guardian, The Connexion, Euronews.com. #France #Paris #Protests #EuroOnTheRocks #Europe",
+        "youtube_title": "France Deploys 70,000 Police For Christmas Protesters #Shorts",
+        "youtube_description": "France deployed almost one police officer for every protester on the last shopping Saturday before Christmas.\n\nFull episode: https://open.spotify.com/episode/2Y4HAJ7sGsOAEUFkHe72km\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: The Guardian, The Connexion, Euronews.com.\n\n#Shorts #France #Paris #Protests #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-20T12:00:00+00:00"
+    },
+    {
+      "id": "carousel",
+      "kind": "carousel",
+      "story": null,
+      "time": "10:45",
+      "assets": [
+        "carousel_00_cover.png",
+        "carousel_01_france.png",
+        "carousel_02_kosovo.png",
+        "carousel_03_albania.png",
+        "carousel_04_bulgaria.png",
+        "carousel_99_cta.png"
+      ],
+      "caption": {
+        "instagram": "Europe spent Saturday demonstrating that its streets and governments are no longer speaking. ⬅️ Swipe for today in Europe.\n\n1. 🇫🇷 France deploys seventy thousand police officers against seventy three thousand protesters\n2. 🇽🇰 Kosovo budget debate produces a slap and a restraining order\n3. 🇦🇱 Tirana marks two hundred and three days of anti government protests\n4. 🇧🇬 Bulgarian firefighters march against plans to abolish vacant posts\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Arab News, Euronews.com, Nacionale, New Age BD, The Connexion, The Guardian, dukagjini.com, Українські Національні Новини (УНН).\n\n#France #Paris #Kosovo #Pristina #Albania #Tirana #Bulgaria #Sofia #EuroOnTheRocks #Europe",
+        "facebook": "Almost One Policeman Per Protester: Paris riots. Kosovo slaps. Albania burns. Europe works.\n\n🇫🇷 France deployed almost one police officer for every protester on the last shopping Saturday before Christmas.\n🇽🇰 A budget debate in Kosovo led to a former prime minister slapping a lawmaker and getting a restraining order.\n🇦🇱 Protesters in Tirana threw Molotov cocktails at the ruling party headquarters on day two hundred and three.\n🇧🇬 Firefighters protested in Sofia against a plan to abolish nearly two thousand vacant interior ministry posts.\n\n🎧 Listen: https://open.spotify.com/episode/2Y4HAJ7sGsOAEUFkHe72km\n\nAI-generated newscast about real news. Sources: Arab News, Euronews.com, Nacionale, New Age BD, The Connexion, The Guardian, dukagjini.com, Українські Національні Новини (УНН)."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-20T13:45:00+00:00"
+    },
+    {
+      "id": "reel_2",
+      "kind": "reel",
+      "story": 2,
+      "time": "12:00",
+      "assets": [
+        "story2_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇽🇰 Kosovo budget debate produces a slap and a restraining order\n\nKosovo's budget debate on Thursday produced parliamentary theatre that made the French look restrained. Former prime minister Ramush Haradinaj slapped a governing party lawmaker, earning himself a detention and eventually a court order specifying how close he can stand to his colleague. Parliament eventually approved the budget by sixty-three votes to seven.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Arab News, dukagjini.com, Nacionale.\n\n#Kosovo #Pristina #Balkans #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇽🇰 Kosovo budget debate produces a slap and a restraining order\n\nKosovo's budget debate on Thursday produced parliamentary theatre that made the French look restrained. Former prime minister Ramush Haradinaj slapped a governing party lawmaker, earning himself a detention and eventually a court order specifying how close he can stand to his colleague. Parliament eventually approved the budget by sixty-three votes to seven.\n\n🎧 Full episode: https://open.spotify.com/episode/2Y4HAJ7sGsOAEUFkHe72km\n\nAI-generated newscast about real news. Sources: Arab News, dukagjini.com, Nacionale.",
+        "tiktok": "Kosovo's budget debate ended with a slap and a restraining order. Full episode: link in bio. AI-generated newscast about real news. Sources: Arab News, dukagjini.com, Nacionale. #Kosovo #Pristina #Balkans #EuroOnTheRocks #Europe",
+        "youtube_title": "Kosovo Budget Debate Ends In Slap And Restraining Order #Shorts",
+        "youtube_description": "A budget debate in Kosovo led to a former prime minister slapping a lawmaker and getting a restraining order.\n\nFull episode: https://open.spotify.com/episode/2Y4HAJ7sGsOAEUFkHe72km\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Arab News, dukagjini.com, Nacionale.\n\n#Shorts #Kosovo #Pristina #Balkans #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-20T15:00:00+00:00"
+    },
+    {
+      "id": "headline_4",
+      "kind": "video",
+      "story": 4,
+      "time": "14:15",
+      "assets": [
+        "story4_headline_video.mp4"
+      ],
+      "caption": {
+        "instagram": "🇧🇬 Bulgarian firefighters protest against plans to cut vacant ministry posts.\n\nFirefighters protested in Sofia against a plan to abolish nearly two thousand vacant interior ministry posts.\n\n🎧 Full episode on Spotify, link in bio.\n\nHeadline: Fakti.bg. AI-generated newscast about real news.\n\n#Bulgaria #Sofia #Firefighters #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇧🇬 Bulgarian firefighters protest against plans to cut vacant ministry posts.\n\n“Firefighters to protest against the planned elimination of 1,928 positions ᐉ News from Fakti.bg - Bulgaria” (Fakti.bg): https://news.google.com/rss/articles/CBMirwFBVV95cUxOLTUzbzRmd2dVNFlEZy1WVXBXYWZraFhJSVB2aDFvY29iY3c2NVV6RGQwNGNrRTB2cXJDZTdzTjZOdmkyTUxXdjZYajY4R1VVMklSRDZZallDU3A2QlZzRkNiNnNCRzBwLW9Ba05TU1oyb2NqdGxrbUZ0Mm9ZQlVjb0xmMjJ4dHpKbFZmZDZ6SHh6VFAzdGVoUlRJcWRtVXhnQ0Mtek9iZHQwOWY2WmNj?oc=5\n\nFirefighters protested in Sofia against a plan to abolish nearly two thousand vacant interior ministry posts.\n\n🎧 https://open.spotify.com/episode/2Y4HAJ7sGsOAEUFkHe72km\n\nAI-generated newscast about real news.",
+        "tiktok": "Bulgarian firefighters protest against plans to cut vacant ministry posts. Headline: Fakti.bg. Full episode: link in bio. AI-generated newscast about real news. #Bulgaria #Sofia #Firefighters #EuroOnTheRocks #Europe",
+        "youtube_title": "Bulgarian firefighters protest against plans to cut vacant ministry posts. #Shorts",
+        "youtube_description": "Firefighters protested in Sofia against a plan to abolish nearly two thousand vacant interior ministry posts.\n\nHeadline shown: “Firefighters to protest against the planned elimination of 1,928 positions ᐉ News from Fakti.bg - Bulgaria” (Fakti.bg) https://news.google.com/rss/articles/CBMirwFBVV95cUxOLTUzbzRmd2dVNFlEZy1WVXBXYWZraFhJSVB2aDFvY29iY3c2NVV6RGQwNGNrRTB2cXJDZTdzTjZOdmkyTUxXdjZYajY4R1VVMklSRDZZallDU3A2QlZzRkNiNnNCRzBwLW9Ba05TU1oyb2NqdGxrbUZ0Mm9ZQlVjb0xmMjJ4dHpKbFZmZDZ6SHh6VFAzdGVoUlRJcWRtVXhnQ0Mtek9iZHQwOWY2WmNj?oc=5\n\nFull episode: https://open.spotify.com/episode/2Y4HAJ7sGsOAEUFkHe72km\n\nEuro on the Rocks is an AI-generated daily newscast about real European news.\n\n#Shorts #Bulgaria #Sofia #Firefighters #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-20T17:15:00+00:00"
+    },
+    {
+      "id": "reel_3",
+      "kind": "reel",
+      "story": 3,
+      "time": "17:30",
+      "assets": [
+        "story3_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇦🇱 Tirana marks two hundred and three days of anti government protests\n\nAlbania reached day two hundred and three of telling its prime minister to go home. Masked protesters gathered in Skanderbeg Square and threw Molotov cocktails at the ruling Socialist Party headquarters. Prime Minister Edi Rama insists his departure would endanger the nation's EU path, while protesters argue the rule of law requires accountability.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Euronews.com, Українські Національні Новини (УНН), New Age BD.\n\n#Albania #Tirana #EdiRama #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇦🇱 Tirana marks two hundred and three days of anti government protests\n\nAlbania reached day two hundred and three of telling its prime minister to go home. Masked protesters gathered in Skanderbeg Square and threw Molotov cocktails at the ruling Socialist Party headquarters. Prime Minister Edi Rama insists his departure would endanger the nation's EU path, while protesters argue the rule of law requires accountability.\n\n🎧 Full episode: https://open.spotify.com/episode/2Y4HAJ7sGsOAEUFkHe72km\n\nAI-generated newscast about real news. Sources: Euronews.com, Українські Національні Новини (УНН), New Age BD.",
+        "tiktok": "Albania reaches day two hundred and three of telling its prime minister to leave. Full episode: link in bio. AI-generated newscast about real news. Sources: Euronews.com, Українські Національні Новини (УНН), New Age BD. #Albania #Tirana #EdiRama #EuroOnTheRocks #Europe",
+        "youtube_title": "Albania Marks 203 Days Of Anti-Government Protests In Tirana #Shorts",
+        "youtube_description": "Protesters in Tirana threw Molotov cocktails at the ruling party headquarters on day two hundred and three.\n\nFull episode: https://open.spotify.com/episode/2Y4HAJ7sGsOAEUFkHe72km\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Euronews.com, Українські Національні Новини (УНН), New Age BD.\n\n#Shorts #Albania #Tirana #EdiRama #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-20T20:30:00+00:00"
+    }
+  ],
+  "files": {
+    "carousel_00_cover": "carousel_00_cover.png",
+    "carousel_01": "carousel_01_france.png",
+    "card_1": "story1_card_vertical.png",
+    "quote_1": "story1_quote_square.png",
+    "headline_1": "story1_headline_square.png",
+    "carousel_02": "carousel_02_kosovo.png",
+    "card_2": "story2_card_vertical.png",
+    "quote_2": "story2_quote_square.png",
+    "carousel_03": "carousel_03_albania.png",
+    "card_3": "story3_card_vertical.png",
+    "quote_3": "story3_quote_square.png",
+    "headline_3": "story3_headline_square.png",
+    "carousel_04": "carousel_04_bulgaria.png",
+    "card_4": "story4_card_vertical.png",
+    "quote_4": "story4_quote_square.png",
+    "headline_4": "story4_headline_square.png",
+    "carousel_99_cta": "carousel_99_cta.png",
+    "reel_1": "story1_audiogram.mp4",
+    "reel_2": "story2_audiogram.mp4",
+    "reel_3": "story3_audiogram.mp4",
+    "headline_video_4": "story4_headline_video.mp4"
+  },
+  "hosted": true,
+  "drive_folder": "https://drive.google.com/drive/folders/1K3MhnC0i6JPatlx2Zy8tbVWNgHMaGXbU"
+}
