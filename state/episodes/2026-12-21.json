@@ -232,16 +232,25 @@
       },
       "platforms": {
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 1,
+          "id": "17921217222557338",
+          "at": "2026-12-21T12:01:27.942167+00:00",
+          "link": "https://www.instagram.com/reel/DhNbi4qOkw4/"
         },
         "facebook": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 1,
+          "id": "2287997021761375",
+          "at": "2026-12-21T12:01:27.942167+00:00",
+          "link": "https://www.facebook.com/2287997021761375"
         },
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 1,
+          "id": "5RwcXLD11zY",
+          "at": "2026-12-21T12:01:27.942167+00:00",
+          "link": "https://youtube.com/shorts/5RwcXLD11zY"
         },
         "tiktok": {
           "status": "disabled"
