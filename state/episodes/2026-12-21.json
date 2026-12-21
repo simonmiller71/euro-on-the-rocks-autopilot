@@ -1,0 +1,428 @@
+{
+  "day": "2026-12-21",
+  "title": "The Overnight Deal Nobody Saw",
+  "spotify_url": "https://open.spotify.com/episode/1wCrh2SmKxHKGKfBBDI2jq",
+  "plan_source": "gemini",
+  "factcheck_status": "ok",
+  "factcheck_problems": [
+    {
+      "claim": "Montenegro foreign minister Xavier Bettel said he was pleased his country could serve as an example.",
+      "quote": "Foreign minister Xavier Bettel said he was pleased his country could serve as an example",
+      "verdict": "wrong",
+      "correction": "Xavier Bettel is a Luxembourgish official, not Montenegro's foreign minister.",
+      "story": "Montenegro Luxembourg",
+      "outlets": [],
+      "evidence": []
+    }
+  ],
+  "stories": [
+    {
+      "country": "France, Germany and Italy",
+      "flag": "🇪🇺",
+      "kicker": "EU",
+      "headline": "Big three capitals write car deal and forget twenty four others",
+      "dek": "Paris, Berlin and Rome drafted a joint automotive text behind closed doors, dropping compromises and angering twenty-four member states.",
+      "stats": [
+        {
+          "value": "24",
+          "label": "governments objected"
+        },
+        {
+          "value": "2035",
+          "label": "emissions target year"
+        }
+      ],
+      "quote_sentences": [
+        13,
+        13
+      ],
+      "clip_sentences": [
+        13,
+        15
+      ],
+      "outlets": [
+        "Tech Policy Press",
+        "Eolas Magazine",
+        "The Journal"
+      ],
+      "hashtags": [
+        "#EU",
+        "#Brussels",
+        "#Automotive"
+      ],
+      "blurb": "Advisers to France, Germany and Italy cooked up a joint automotive text between Thursday and Friday, as if the rest of the continent merely waited for instructions. The rest had not. Twenty-four governments objected after being left out of the room entirely.",
+      "tiktok_line": "Big three capitals wrote a car deal and forgot to tell twenty-four others.",
+      "youtube_title": "The Over-Night Car Deal Nobody Saw Coming",
+      "id": 1,
+      "quote": "So advisers to the three leaders cooked up a joint text between Thursday and Friday, as if the rest of the continent had merely been waiting for instructions.",
+      "clip_text": "So advisers to the three leaders cooked up a joint text between Thursday and Friday, as if the rest of the continent had merely been waiting for instructions. The rest had not. About twenty four governments objected, not least because neither the Irish presidency nor the other member states had seen the proposal in advance.",
+      "press": null
+    },
+    {
+      "country": "Spain",
+      "flag": "🇪🇸",
+      "kicker": "SPAIN",
+      "headline": "Barcelona airport security and transport workers launch Christmas strikes",
+      "dek": "Security staff at Barcelona El Prat began a strike at midnight, joining transport walkouts managed by mandatory minimum service decrees.",
+      "stats": [
+        {
+          "value": "90%",
+          "label": "minimum service required"
+        },
+        {
+          "value": "Jan 7",
+          "label": "strike end date"
+        }
+      ],
+      "quote_sentences": [
+        52,
+        52
+      ],
+      "clip_sentences": [
+        50,
+        52
+      ],
+      "outlets": [],
+      "hashtags": [
+        "#Spain",
+        "#Barcelona",
+        "#Strikes"
+      ],
+      "blurb": "Security staff at Barcelona El Prat began a strike running to January seventh after mediation ended without a deal. The government requires a ninety percent minimum service, a very Spanish way of saying the strike is real but queues will be managed by decree.",
+      "tiktok_line": "Every country keeps its own Christmas, and its own picket line.",
+      "youtube_title": "Christmas Strikes Hit Spanish Airports and Transport",
+      "id": 2,
+      "quote": "The government requires ninety percent minimum service, a very Spanish way of saying the strike is real but queues will be managed by decree.",
+      "clip_text": "From the council chamber to the departure hall. Security staff at Barcelona El Prat began a strike at midnight, running to the seventh of January, after mediation ended without a deal. The government requires ninety percent minimum service, a very Spanish way of saying the strike is real but queues will be managed by decree.",
+      "press": {
+        "title": "Christmas airport warning as strikes threaten delays across Spain",
+        "outlet": "Euro Weekly News",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUHVHNTNDNEVHd3BnOE5aM0IwdUJxNmNjQXFIUmZWNGlESVA2dGJtc2g5SXNSVVNPOUdnUEFjN05IU3d4QnBSYUxYcDdRUlhhTFdxNnV2cFItTnB0X3V3Q2FOdVN4T01GZ2kwS2JjYkpCUDhIMVluVk1CekpBcndEbVJESkxkVkN6d0NhYWs3T21WZXpNblltUFM5N3ZwMW9MRjNRcXVPR3VDYzU1?oc=5",
+        "date": "2026-12-21"
+      }
+    },
+    {
+      "country": "Montenegro",
+      "flag": "🇲🇪",
+      "kicker": "MONTENEGRO",
+      "headline": "Montenegro explores voting pact with Luxembourg to bypass veto curbs",
+      "dek": "Founders want new members to curb their vetoes, so Podgorica explored aligning votes with Luxembourg without formally surrendering its powers.",
+      "stats": [
+        {
+          "value": "2028",
+          "label": "target membership year"
+        }
+      ],
+      "quote_sentences": [
+        38,
+        38
+      ],
+      "clip_sentences": [
+        37,
+        40
+      ],
+      "outlets": [],
+      "hashtags": [
+        "#Montenegro",
+        "#Luxembourg",
+        "#EUEnlargement"
+      ],
+      "blurb": "France, Germany and the Netherlands want new members to curb their vetoes for a decade to avoid another Viktor Orban. Podgorica answered with Balkan ingenuity, exploring a pact to align votes with Luxembourg while keeping its veto.",
+      "tiktok_line": "Small countries may join, but the founders prefer them to sit quietly.",
+      "youtube_title": "Montenegro's Clever Trick to Keep Its Veto",
+      "id": 3,
+      "quote": "Small countries may join, but the founders would prefer them to sit quietly for a decade.",
+      "clip_text": "The unstated message is simpler. Small countries may join, but the founders would prefer them to sit quietly for a decade. Podgorica answered with Balkan ingenuity. Its diplomats are exploring a pact with Luxembourg under which Montenegro would align its votes with Luxembourg on foreign policy and enlargement, without formally surrendering its veto.",
+      "press": null
+    },
+    {
+      "country": "Ukraine",
+      "flag": "🇺🇦",
+      "kicker": "UKRAINE",
+      "headline": "Ukraine expects nearly ten billion euros as new air defense arrives",
+      "dek": "President Zelenskyy announced incoming Union tranches as another German IRIS-T air defense system arrived amid ongoing energy strikes.",
+      "stats": [
+        {
+          "value": "9.85B€",
+          "label": "expected Union tranches"
+        },
+        {
+          "value": "180",
+          "label": "energy hits in a week"
+        }
+      ],
+      "quote_sentences": [
+        74,
+        74
+      ],
+      "clip_sentences": [
+        64,
+        66
+      ],
+      "outlets": [
+        "Українська правда",
+        "Radio Free Europe/Radio Liberty",
+        "Ukrainske Informatsiyno Agentstvo",
+        "The Kyiv Independent"
+      ],
+      "hashtags": [
+        "#Ukraine",
+        "#Zelenskyy",
+        "#AirDefense"
+      ],
+      "blurb": "President Volodymyr Zelenskyy said Ukraine expects nearly ten billion euros in Union tranches this week, alongside a newly arrived German IRIS-T air defense system. Meanwhile, Hungary, Slovakia, Czechia and Bulgaria continue to haggle over military and civilian funding.",
+      "tiktok_line": "Europe invented many things, but a fractional member state is its finest creation.",
+      "youtube_title": "Ukraine Expects Billions As New Air Defense Arrives",
+      "id": 4,
+      "quote": "Europe has invented many things, but a fractional member state may be its finest bureaucratic creation.",
+      "clip_text": "Ukraine next, where money moves faster than politics. President Volodymyr Zelenskyy said on Sunday that Ukraine expects nine point eight five billion euros in Union tranches as early as this week. More than eight billion would be for defence, enough, he said, to fully fund the defence budget for this year, with another one point four five billion in macro financial assistance.",
+      "press": {
+        "title": "New German IRIS-T air defense system arrives in Ukraine, Zelensky says",
+        "outlet": "The Kyiv Independent",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNG1wdVV0bkExY2xzQUxHSXdkcU5VdjBBdVVhNlhTeTNtWWlDVi1qLUJyQmVYVmhoZHU4UU83WFhuM2N1Tk9USDFaZ1Bfd0hDd0hwMmRUNEdVaGxnZzd4S3BWdjN3WlRSeDhxdXkwVERiQlpDSnBLV0xKTkNPejl2UmZpejJtZjh0Z1VqYURSNENCOFZfdEFFR2lpQTZVekJwaV9JX1BSYw?oc=5",
+        "date": "2026-12-20"
+      }
+    }
+  ],
+  "clips": {
+    "1": {
+      "file": "story1_audiogram.mp4",
+      "start": 66.02,
+      "end": 87.68,
+      "seconds": 21.7,
+      "aligned": false
+    },
+    "2": {
+      "file": "story2_audiogram.mp4",
+      "start": 302.51,
+      "end": 324.17,
+      "seconds": 21.7,
+      "aligned": false
+    },
+    "3": {
+      "file": "story3_audiogram.mp4",
+      "start": 219.41,
+      "end": 240.29,
+      "seconds": 20.9,
+      "aligned": false
+    },
+    "headline_4": {
+      "file": "story4_headline_video.mp4",
+      "start": 443.48,
+      "end": 449.99,
+      "seconds": 6.5,
+      "aligned": false
+    }
+  },
+  "posts": [
+    {
+      "id": "reel_1",
+      "kind": "reel",
+      "story": 1,
+      "time": "09:00",
+      "assets": [
+        "story1_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇪🇺 Big three capitals write car deal and forget twenty four others\n\nAdvisers to France, Germany and Italy cooked up a joint automotive text between Thursday and Friday, as if the rest of the continent merely waited for instructions. The rest had not. Twenty-four governments objected after being left out of the room entirely.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Tech Policy Press, Eolas Magazine, The Journal.\n\n#EU #Brussels #Automotive #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇪🇺 Big three capitals write car deal and forget twenty four others\n\nAdvisers to France, Germany and Italy cooked up a joint automotive text between Thursday and Friday, as if the rest of the continent merely waited for instructions. The rest had not. Twenty-four governments objected after being left out of the room entirely.\n\n🎧 Full episode: https://open.spotify.com/episode/1wCrh2SmKxHKGKfBBDI2jq\n\nAI-generated newscast about real news. Sources: Tech Policy Press, Eolas Magazine, The Journal.",
+        "tiktok": "Big three capitals wrote a car deal and forgot to tell twenty-four others. Full episode: link in bio. AI-generated newscast about real news. Sources: Tech Policy Press, Eolas Magazine, The Journal. #EU #Brussels #Automotive #EuroOnTheRocks #Europe",
+        "youtube_title": "The Over-Night Car Deal Nobody Saw Coming #Shorts",
+        "youtube_description": "Paris, Berlin and Rome drafted a joint automotive text behind closed doors, dropping compromises and angering twenty-four member states.\n\nFull episode: https://open.spotify.com/episode/1wCrh2SmKxHKGKfBBDI2jq\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Tech Policy Press, Eolas Magazine, The Journal.\n\n#Shorts #EU #Brussels #Automotive #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-21T12:00:00+00:00"
+    },
+    {
+      "id": "carousel",
+      "kind": "carousel",
+      "story": null,
+      "time": "10:45",
+      "assets": [
+        "carousel_00_cover.png",
+        "carousel_01_eu.png",
+        "carousel_02_spain.png",
+        "carousel_03_montenegro.png",
+        "carousel_04_ukraine.png",
+        "carousel_99_cta.png"
+      ],
+      "caption": {
+        "instagram": "Four stories on how Europe spends its weekend writing secret deals and facing strikes. ⬅️ Swipe for today in Europe.\n\n1. 🇪🇺 Big three capitals write car deal and forget twenty four others\n2. 🇪🇸 Barcelona airport security and transport workers launch Christmas strikes\n3. 🇲🇪 Montenegro explores voting pact with Luxembourg to bypass veto curbs\n4. 🇺🇦 Ukraine expects nearly ten billion euros as new air defense arrives\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Eolas Magazine, Radio Free Europe/Radio Liberty, Tech Policy Press, The Journal, The Kyiv Independent, Ukrainske Informatsiyno Agentstvo, Українська правда.\n\n#EU #Brussels #Spain #Barcelona #Montenegro #Luxembourg #Ukraine #Zelenskyy #EuroOnTheRocks #Europe",
+        "facebook": "The Overnight Deal Nobody Saw: Cars, strikes, and half a country over a loan.\n\n🇪🇺 Paris, Berlin and Rome drafted a joint automotive text behind closed doors, dropping compromises and angering twenty-four member states.\n🇪🇸 Security staff at Barcelona El Prat began a strike at midnight, joining transport walkouts managed by mandatory minimum service decrees.\n🇲🇪 Founders want new members to curb their vetoes, so Podgorica explored aligning votes with Luxembourg without formally surrendering its powers.\n🇺🇦 President Zelenskyy announced incoming Union tranches as another German IRIS-T air defense system arrived amid ongoing energy strikes.\n\n🎧 Listen: https://open.spotify.com/episode/1wCrh2SmKxHKGKfBBDI2jq\n\nAI-generated newscast about real news. Sources: Eolas Magazine, Radio Free Europe/Radio Liberty, Tech Policy Press, The Journal, The Kyiv Independent, Ukrainske Informatsiyno Agentstvo, Українська правда."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-21T13:45:00+00:00"
+    },
+    {
+      "id": "reel_2",
+      "kind": "reel",
+      "story": 2,
+      "time": "12:00",
+      "assets": [
+        "story2_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇪🇸 Barcelona airport security and transport workers launch Christmas strikes\n\nSecurity staff at Barcelona El Prat began a strike running to January seventh after mediation ended without a deal. The government requires a ninety percent minimum service, a very Spanish way of saying the strike is real but queues will be managed by decree.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news.\n\n#Spain #Barcelona #Strikes #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇪🇸 Barcelona airport security and transport workers launch Christmas strikes\n\nSecurity staff at Barcelona El Prat began a strike running to January seventh after mediation ended without a deal. The government requires a ninety percent minimum service, a very Spanish way of saying the strike is real but queues will be managed by decree.\n\n🎧 Full episode: https://open.spotify.com/episode/1wCrh2SmKxHKGKfBBDI2jq\n\nAI-generated newscast about real news.",
+        "tiktok": "Every country keeps its own Christmas, and its own picket line. Full episode: link in bio. AI-generated newscast about real news. #Spain #Barcelona #Strikes #EuroOnTheRocks #Europe",
+        "youtube_title": "Christmas Strikes Hit Spanish Airports and Transport #Shorts",
+        "youtube_description": "Security staff at Barcelona El Prat began a strike at midnight, joining transport walkouts managed by mandatory minimum service decrees.\n\nFull episode: https://open.spotify.com/episode/1wCrh2SmKxHKGKfBBDI2jq\n\nEuro on the Rocks is an AI-generated daily newscast about real European news.\n\n#Shorts #Spain #Barcelona #Strikes #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-21T15:00:00+00:00"
+    },
+    {
+      "id": "headline_4",
+      "kind": "video",
+      "story": 4,
+      "time": "14:15",
+      "assets": [
+        "story4_headline_video.mp4"
+      ],
+      "caption": {
+        "instagram": "🇺🇦 Europe invented many things, but a fractional member state is its finest creation.\n\nPresident Zelenskyy announced incoming Union tranches as another German IRIS-T air defense system arrived amid ongoing energy strikes.\n\n🎧 Full episode on Spotify, link in bio.\n\nHeadline: The Kyiv Independent. AI-generated newscast about real news. Sources: Українська правда, Radio Free Europe/Radio Liberty, Ukrainske Informatsiyno Agentstvo, The Kyiv Independent.\n\n#Ukraine #Zelenskyy #AirDefense #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇺🇦 Europe invented many things, but a fractional member state is its finest creation.\n\n“New German IRIS-T air defense system arrives in Ukraine, Zelensky says” (The Kyiv Independent): https://news.google.com/rss/articles/CBMipwFBVV95cUxPNG1wdVV0bkExY2xzQUxHSXdkcU5VdjBBdVVhNlhTeTNtWWlDVi1qLUJyQmVYVmhoZHU4UU83WFhuM2N1Tk9USDFaZ1Bfd0hDd0hwMmRUNEdVaGxnZzd4S3BWdjN3WlRSeDhxdXkwVERiQlpDSnBLV0xKTkNPejl2UmZpejJtZjh0Z1VqYURSNENCOFZfdEFFR2lpQTZVekJwaV9JX1BSYw?oc=5\n\nPresident Zelenskyy announced incoming Union tranches as another German IRIS-T air defense system arrived amid ongoing energy strikes.\n\n🎧 https://open.spotify.com/episode/1wCrh2SmKxHKGKfBBDI2jq\n\nAI-generated newscast about real news. Sources: Українська правда, Radio Free Europe/Radio Liberty, Ukrainske Informatsiyno Agentstvo, The Kyiv Independent.",
+        "tiktok": "Europe invented many things, but a fractional member state is its finest creation. Headline: The Kyiv Independent. Full episode: link in bio. AI-generated newscast about real news. Sources: Українська правда, Radio Free Europe/Radio Liberty, Ukrainske Informatsiyno Agentstvo, The Kyiv Independent. #Ukraine #Zelenskyy #AirDefense #EuroOnTheRocks #Europe",
+        "youtube_title": "Europe invented many things, but a fractional member state is its finest creation. #Shorts",
+        "youtube_description": "President Zelenskyy announced incoming Union tranches as another German IRIS-T air defense system arrived amid ongoing energy strikes.\n\nHeadline shown: “New German IRIS-T air defense system arrives in Ukraine, Zelensky says” (The Kyiv Independent) https://news.google.com/rss/articles/CBMipwFBVV95cUxPNG1wdVV0bkExY2xzQUxHSXdkcU5VdjBBdVVhNlhTeTNtWWlDVi1qLUJyQmVYVmhoZHU4UU83WFhuM2N1Tk9USDFaZ1Bfd0hDd0hwMmRUNEdVaGxnZzd4S3BWdjN3WlRSeDhxdXkwVERiQlpDSnBLV0xKTkNPejl2UmZpejJtZjh0Z1VqYURSNENCOFZfdEFFR2lpQTZVekJwaV9JX1BSYw?oc=5\n\nFull episode: https://open.spotify.com/episode/1wCrh2SmKxHKGKfBBDI2jq\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Українська правда, Radio Free Europe/Radio Liberty, Ukrainske Informatsiyno Agentstvo, The Kyiv Independent.\n\n#Shorts #Ukraine #Zelenskyy #AirDefense #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-21T17:15:00+00:00"
+    },
+    {
+      "id": "reel_3",
+      "kind": "reel",
+      "story": 3,
+      "time": "17:30",
+      "assets": [
+        "story3_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇲🇪 Montenegro explores voting pact with Luxembourg to bypass veto curbs\n\nFrance, Germany and the Netherlands want new members to curb their vetoes for a decade to avoid another Viktor Orban. Podgorica answered with Balkan ingenuity, exploring a pact to align votes with Luxembourg while keeping its veto.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news.\n\n#Montenegro #Luxembourg #EUEnlargement #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇲🇪 Montenegro explores voting pact with Luxembourg to bypass veto curbs\n\nFrance, Germany and the Netherlands want new members to curb their vetoes for a decade to avoid another Viktor Orban. Podgorica answered with Balkan ingenuity, exploring a pact to align votes with Luxembourg while keeping its veto.\n\n🎧 Full episode: https://open.spotify.com/episode/1wCrh2SmKxHKGKfBBDI2jq\n\nAI-generated newscast about real news.",
+        "tiktok": "Small countries may join, but the founders prefer them to sit quietly. Full episode: link in bio. AI-generated newscast about real news. #Montenegro #Luxembourg #EUEnlargement #EuroOnTheRocks #Europe",
+        "youtube_title": "Montenegro's Clever Trick to Keep Its Veto #Shorts",
+        "youtube_description": "Founders want new members to curb their vetoes, so Podgorica explored aligning votes with Luxembourg without formally surrendering its powers.\n\nFull episode: https://open.spotify.com/episode/1wCrh2SmKxHKGKfBBDI2jq\n\nEuro on the Rocks is an AI-generated daily newscast about real European news.\n\n#Shorts #Montenegro #Luxembourg #EUEnlargement #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-21T20:30:00+00:00"
+    }
+  ],
+  "files": {
+    "carousel_00_cover": "carousel_00_cover.png",
+    "carousel_01": "carousel_01_eu.png",
+    "card_1": "story1_card_vertical.png",
+    "quote_1": "story1_quote_square.png",
+    "carousel_02": "carousel_02_spain.png",
+    "card_2": "story2_card_vertical.png",
+    "quote_2": "story2_quote_square.png",
+    "headline_2": "story2_headline_square.png",
+    "carousel_03": "carousel_03_montenegro.png",
+    "card_3": "story3_card_vertical.png",
+    "quote_3": "story3_quote_square.png",
+    "carousel_04": "carousel_04_ukraine.png",
+    "card_4": "story4_card_vertical.png",
+    "quote_4": "story4_quote_square.png",
+    "headline_4": "story4_headline_square.png",
+    "carousel_99_cta": "carousel_99_cta.png",
+    "reel_1": "story1_audiogram.mp4",
+    "reel_2": "story2_audiogram.mp4",
+    "reel_3": "story3_audiogram.mp4",
+    "headline_video_4": "story4_headline_video.mp4"
+  },
+  "hosted": true,
+  "drive_folder": "https://drive.google.com/drive/folders/1HkD-wO0p189tQxWwu001VUypndgzetGH"
+}
