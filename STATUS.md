@@ -2,6 +2,18 @@
 
 Updated automatically after every run.
 
+## 2026-12-22 · Lithuania Inherits the Car Crash
+
+Pack: https://drive.google.com/drive/folders/1Q_GB_2CtzlE3f5KyMlIT2o4_JDu80zUh
+
+| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
+|---|---|---|---|---|---|
+| 2026-12-22T12:00 | reel_1 | pending | pending | pending | disabled |
+| 2026-12-22T13:45 | carousel | pending | pending | - | - |
+| 2026-12-22T15:00 | reel_2 | pending | pending | pending | disabled |
+| 2026-12-22T17:15 | headline_4 | pending | pending | pending | disabled |
+| 2026-12-22T20:30 | reel_3 | pending | pending | pending | disabled |
+
 ## 2026-12-21 · The Overnight Deal Nobody Saw
 
 Pack: https://drive.google.com/drive/folders/1HkD-wO0p189tQxWwu001VUypndgzetGH
@@ -73,15 +85,3 @@ Pack: https://drive.google.com/drive/folders/1YMsScNUN8bXaCNzKvOkkJuDQOIYPzzSq
 | 2026-12-16T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/DhA5dH0JSKc/)) | done ([view](https://www.facebook.com/30072104812407776)) | done ([view](https://youtube.com/shorts/DActkH6pVfw)) | disabled |
 | 2026-12-16T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/DhBJcFvz_hI/)) | done ([view](https://www.facebook.com/1702324631281122)) | done ([view](https://youtube.com/shorts/TwUykhLBOdw)) | disabled |
 | 2026-12-16T20:30 | reel_3 | done ([view](https://www.instagram.com/reel/DhBeE3zRuLd/)) | done ([view](https://www.facebook.com/1068586949605223)) | done ([view](https://youtube.com/shorts/9pJF-MhwyJo)) | disabled |
-
-## 2026-12-15 · The Farm Gate Stays Shut
-
-Pack: https://drive.google.com/drive/folders/1FiLCZcxpacX1PLDv9jT4K2rq7wQqhQV7
-
-| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
-|---|---|---|---|---|---|
-| 2026-12-15T12:00 | reel_1 | done ([view](https://www.instagram.com/reel/Dg-AswnBbVQ/)) | done ([view](https://www.facebook.com/1179182248326471)) | done ([view](https://youtube.com/shorts/v_VKcAAQSyE)) | disabled |
-| 2026-12-15T13:45 | carousel | done ([view](https://www.instagram.com/p/Dg-MNxZjuKZ/)) | done ([view](https://www.facebook.com/1537853982738883_122113551273562549)) | - | - |
-| 2026-12-15T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/Dg-UD-1pneN/)) | done ([view](https://www.facebook.com/2653690988466323)) | done ([view](https://youtube.com/shorts/NpV3P5MdBAs)) | disabled |
-| 2026-12-15T17:15 | headline_1 | done ([view](https://www.instagram.com/reel/Dg-kHrlg1nS/)) | done ([view](https://www.facebook.com/1522049696470300)) | done ([view](https://youtube.com/shorts/YqyuQpyldpc)) | disabled |
-| 2026-12-15T20:30 | reel_3 | done ([view](https://www.instagram.com/reel/Dg-7B4rszD5/)) | done ([view](https://www.facebook.com/1489024145985274)) | done ([view](https://youtube.com/shorts/9xE6X77XYFI)) | disabled |

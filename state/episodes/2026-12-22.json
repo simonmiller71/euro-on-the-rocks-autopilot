@@ -1,0 +1,444 @@
+{
+  "day": "2026-12-22",
+  "title": "Lithuania Inherits the Car Crash",
+  "spotify_url": "https://open.spotify.com/episode/0mtN6XqNIDrsgSUwBaQwpg",
+  "plan_source": "gemini",
+  "factcheck_status": "ok",
+  "factcheck_problems": [],
+  "stories": [
+    {
+      "country": "EU",
+      "flag": "🇪🇺",
+      "kicker": "EU",
+      "headline": "EU car emissions deadlock passed to Lithuania",
+      "dek": "EU ambassadors failed to reach a compromise on revised car CO2 standards under the Irish presidency, leaving the file to Lithuania.",
+      "stats": [
+        {
+          "value": "2035",
+          "label": "combustion engine target"
+        },
+        {
+          "value": "90%",
+          "label": "emissions cut in draft"
+        }
+      ],
+      "quote_sentences": [
+        25,
+        25
+      ],
+      "clip_sentences": [
+        22,
+        25
+      ],
+      "outlets": [
+        "Anadolu Ajansı",
+        "Agence Europe"
+      ],
+      "hashtags": [
+        "#EU",
+        "#Automotive",
+        "#Lithuania",
+        "#GreenDeal"
+      ],
+      "blurb": "EU deputy ambassadors failed to agree on revised car CO2 standards and Made in Europe subsidies before the holidays. The Irish presidency could not broker a deal between competing national interests, passing the gridlocked file to incoming Lithuania. Vilnius now holds the coats while Paris, Berlin and Rome keep rowing.",
+      "tiktok_line": "EU ambassadors failed to agree on cars, so Lithuania inherits the mess.",
+      "youtube_title": "Lithuania Inherits the EU's Auto Deadlock",
+      "id": 1,
+      "quote": "The big three could not agree, the other twenty four would not be bounced, and Vilnius holds the coats while Paris, Berlin and Rome row on.",
+      "clip_text": "Nobody was defending an abstract European interest. Each delegation defended a factory, a farm belt, or an election. So the file passes to Lithuania, fewer than three million people, chairing from January, next meeting expected on the thirteenth. The big three could not agree, the other twenty four would not be bounced, and Vilnius holds the coats while Paris, Berlin and Rome row on.",
+      "press": {
+        "title": "EU auto, industry deals stall as Irish Presidency ends",
+        "outlet": "Anadolu Ajansı",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTDNxLUIyQVRWaWhjZ3Y4MUdBZF9fUm1QVHVCWG9wNXJDZHJsRHRyUks1cWhDaVFNemNUN3NVdzhCWXJOenluN1NiWkV1MWVUMzdUcGJXbmFSWlpISGtPM1I3Ti1tNU8zSVVxYUdNYW9lMkpXWllKX3RSbXFOcHl0RjNzWVJwdEh0MXlnWlpmR3dlSHJ0b091Uw?oc=5",
+        "date": "2026-12-21"
+      }
+    },
+    {
+      "country": "Albania",
+      "flag": "🇦🇱",
+      "kicker": "ALBANIA",
+      "headline": "Washington lawmakers demand diplomatic pressure on Tirana",
+      "dek": "US lawmakers urged Marco Rubio to address Albanian governance, calling for transitional government talks and sanctions.",
+      "stats": [
+        {
+          "value": "6",
+          "label": "EU chapters closed"
+        },
+        {
+          "value": "33",
+          "label": "total negotiation chapters"
+        }
+      ],
+      "quote_sentences": [
+        53,
+        54
+      ],
+      "clip_sentences": [
+        51,
+        55
+      ],
+      "outlets": [
+        "Periskopi",
+        "Gazeta Express",
+        "Quiver Quantitative",
+        "Exit - Explain Albania"
+      ],
+      "hashtags": [
+        "#Albania",
+        "#EdiRama",
+        "#USForeignPolicy",
+        "#Balkans"
+      ],
+      "blurb": "Three US congressmen have urged Secretary of State Marco Rubio to step up engagement in Albania, floating a neutral transitional government to ensure fair elections. While Brussels quietly negotiates accession chapters, Washington lawmakers are threatening entry restrictions on corrupt officials. Edi Rama might find Capitol Hill rather harder to ignore.",
+      "tiktok_line": "US lawmakers want Marco Rubio to intervene in Albania while Brussels counts chapters.",
+      "youtube_title": "Washington Demands Action on Albania's Crisis",
+      "id": 2,
+      "quote": "The Union offers chapters. Washington offers consequences.",
+      "clip_text": "A letter is not a policy, and the State Department has adopted none of this. But Albania is a Union candidate with six of thirty three chapters provisionally closed, and the loudest call for a transitional government is coming from Capitol Hill, not Brussels. The Union offers chapters. Washington offers consequences. Mr Rama, who rejects calls to resign, will have noticed.",
+      "press": null
+    },
+    {
+      "country": "Hungary",
+      "flag": "🇭🇺",
+      "kicker": "HUNGARY",
+      "headline": "Brussels set to disburse ten billion euros in recovery funds",
+      "dek": "The EU is scheduled to transfer 10 billion euros in post-pandemic recovery funds to Hungary after clearing nearly all milestones.",
+      "stats": [
+        {
+          "value": "€10B",
+          "label": "recovery funds"
+        },
+        {
+          "value": "126/127",
+          "label": "milestones met"
+        }
+      ],
+      "quote_sentences": [
+        61,
+        62
+      ],
+      "clip_sentences": [
+        61,
+        63
+      ],
+      "outlets": [
+        "TVP World",
+        "BBJ - Budapest Business Journal",
+        "The Eastern Herald"
+      ],
+      "hashtags": [
+        "#Hungary",
+        "#EuropeanUnion",
+        "#RecoveryFund",
+        "#Budapest"
+      ],
+      "blurb": "The European Union is set to disburse ten billion euros in post-pandemic recovery funds to Hungary just in time for the holidays. The European Commission confirmed Budapest satisfied 126 of 127 reform milestones, unfreezing billions in grants and preferential loans. Santa wears Brussels blue this year.",
+      "tiktok_line": "Brussels is set to release ten billion euros in recovery funds to Hungary.",
+      "youtube_title": "EU Prepares €10 Billion Payout to Hungary",
+      "id": 3,
+      "quote": "Hungary, meanwhile, is watching the calendar for a different reason. Tomorrow, the twenty third of December, the European Union is due to transfer ten billion euros in recovery funds, money frozen under the previous government.",
+      "clip_text": "Hungary, meanwhile, is watching the calendar for a different reason. Tomorrow, the twenty third of December, the European Union is due to transfer ten billion euros in recovery funds, money frozen under the previous government. Roughly six and a half billion is grants and three and a half billion is preferential loans, earmarked for transport, education, healthcare, digital infrastructure, energy efficiency and water.",
+      "press": {
+        "title": "Hungary Says €10 Billion in Frozen EU Recovery Funds Will Arrive on Dec. 23",
+        "outlet": "The Eastern Herald",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN0I0aVEwMG9SYlBYT3FOaEtCWjd3QXhVX2RBRkR6WVg5VmRyOUo2Qnk4X0szdXMzUGE3bWZRY0hQd256amRYVHlLVm16MHdnbmdOOC1SLU53RzF5MEdfT19PbFhlTVZRNk02MElFY0JsdnRHaHhJMnlGTjJfbFdUUW40Zmo0Vkl4VXROenRNdWZfd1AyUkJBSkhKVVBzMi1qU0lQbUtZbTk5UHRSOEh5YWZn?oc=5",
+        "date": "2026-12-17"
+      }
+    },
+    {
+      "country": "Markets",
+      "flag": "📈",
+      "kicker": "MARKETS",
+      "headline": "Gas prices drop on LNG imports but winter reserves stay thin",
+      "dek": "Dutch natural gas dropped five percent to sixty-eight euros per megawatt-hour, but European storage sits at fifty-six percent.",
+      "stats": [
+        {
+          "value": "56%",
+          "label": "EU gas storage level"
+        },
+        {
+          "value": "€68/MWh",
+          "label": "Dutch gas benchmark"
+        },
+        {
+          "value": "2.75%",
+          "label": "ECB benchmark rate"
+        }
+      ],
+      "quote_sentences": [
+        73,
+        74
+      ],
+      "clip_sentences": [
+        70,
+        74
+      ],
+      "outlets": [
+        "Crude Oil Prices Today | OilPrice.com",
+        "Anadolu Ajansı",
+        "CNBC",
+        "ING THINK"
+      ],
+      "hashtags": [
+        "#Energy",
+        "#NaturalGas",
+        "#Economy",
+        "#ECB"
+      ],
+      "blurb": "European benchmark gas fell five percent to under sixty-eight euros per megawatt-hour thanks to record LNG shipments arriving at port. But with overall EU storage hovering around fifty-six percent and Germany below forty-five percent, reserves remain uncomfortably thin. If January turns freezing, national solidarity will face an immediate stress test.",
+      "tiktok_line": "Gas prices are down, but European winter reserves look dangerously uneven.",
+      "youtube_title": "Gas Storage Thin as European Winter Looms",
+      "id": 4,
+      "quote": "One continent, one winter, wildly different cupboards. If January turns cold, the sharing argument will be conducted in national interest, as every argument today has been.",
+      "clip_text": "But storage is thin. European sites were about fifty six percent full on Sunday, Germany below forty five percent before winter proper. Slovakia sits near thirty five percent, Portugal above ninety. One continent, one winter, wildly different cupboards. If January turns cold, the sharing argument will be conducted in national interest, as every argument today has been.",
+      "press": {
+        "title": "European natural gas prices plunge over 7% as LNG supplies surge",
+        "outlet": "Anadolu Ajansı",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdXhFbHhfMG91QVp3c3dUSkJGNEFieUFfT1dSR0JsbWI3YzlHOHVObjZseURCSF95WnhnMWJBT0xoNnZvbmlsV3dhVWZxS3kwN0hyQW5KeV9hN0JmazZZMjhhSXVYcFRmTEhTMEJpa2xlR1dyUGVVR0tLbm9SUGUwYzhyQVdXMjU3V0U4RGw4YnU4U2t3dGp1dDlhUFdfMkU1c0xxMVd1aw?oc=5",
+        "date": "2026-12-21"
+      }
+    }
+  ],
+  "clips": {
+    "1": {
+      "file": "story1_audiogram.mp4",
+      "start": 164.76,
+      "end": 193.25,
+      "seconds": 28.5,
+      "aligned": false
+    },
+    "2": {
+      "file": "story2_audiogram.mp4",
+      "start": 350.66,
+      "end": 377.83,
+      "seconds": 27.2,
+      "aligned": false
+    },
+    "3": {
+      "file": "story3_audiogram.mp4",
+      "start": 422.91,
+      "end": 450.96,
+      "seconds": 28.1,
+      "aligned": false
+    },
+    "headline_4": {
+      "file": "story4_headline_video.mp4",
+      "start": 533.92,
+      "end": 545.68,
+      "seconds": 11.8,
+      "aligned": false
+    }
+  },
+  "posts": [
+    {
+      "id": "reel_1",
+      "kind": "reel",
+      "story": 1,
+      "time": "09:00",
+      "assets": [
+        "story1_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇪🇺 EU car emissions deadlock passed to Lithuania\n\nEU deputy ambassadors failed to agree on revised car CO2 standards and Made in Europe subsidies before the holidays. The Irish presidency could not broker a deal between competing national interests, passing the gridlocked file to incoming Lithuania. Vilnius now holds the coats while Paris, Berlin and Rome keep rowing.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Anadolu Ajansı, Agence Europe.\n\n#EU #Automotive #Lithuania #GreenDeal #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇪🇺 EU car emissions deadlock passed to Lithuania\n\nEU deputy ambassadors failed to agree on revised car CO2 standards and Made in Europe subsidies before the holidays. The Irish presidency could not broker a deal between competing national interests, passing the gridlocked file to incoming Lithuania. Vilnius now holds the coats while Paris, Berlin and Rome keep rowing.\n\n🎧 Full episode: https://open.spotify.com/episode/0mtN6XqNIDrsgSUwBaQwpg\n\nAI-generated newscast about real news. Sources: Anadolu Ajansı, Agence Europe.",
+        "tiktok": "EU ambassadors failed to agree on cars, so Lithuania inherits the mess. Full episode: link in bio. AI-generated newscast about real news. Sources: Anadolu Ajansı, Agence Europe. #EU #Automotive #Lithuania #GreenDeal #EuroOnTheRocks",
+        "youtube_title": "Lithuania Inherits the EU's Auto Deadlock #Shorts",
+        "youtube_description": "EU ambassadors failed to reach a compromise on revised car CO2 standards under the Irish presidency, leaving the file to Lithuania.\n\nFull episode: https://open.spotify.com/episode/0mtN6XqNIDrsgSUwBaQwpg\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Anadolu Ajansı, Agence Europe.\n\n#Shorts #EU #Automotive #Lithuania #GreenDeal"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-22T12:00:00+00:00"
+    },
+    {
+      "id": "carousel",
+      "kind": "carousel",
+      "story": null,
+      "time": "10:45",
+      "assets": [
+        "carousel_00_cover.png",
+        "carousel_01_eu.png",
+        "carousel_02_albania.png",
+        "carousel_03_hungary.png",
+        "carousel_04_markets.png",
+        "carousel_99_cta.png"
+      ],
+      "caption": {
+        "instagram": "Tuesday's European briefing: stalled car rules, US pressure on Tirana, and Hungary's billions. ⬅️ Swipe for today in Europe.\n\n1. 🇪🇺 EU car emissions deadlock passed to Lithuania\n2. 🇦🇱 Washington lawmakers demand diplomatic pressure on Tirana\n3. 🇭🇺 Brussels set to disburse ten billion euros in recovery funds\n4. 📈 Gas prices drop on LNG imports but winter reserves stay thin\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Agence Europe, Anadolu Ajansı, BBJ - Budapest Business Journal, CNBC, Crude Oil Prices Today | OilPrice.com, Exit - Explain Albania, Gazeta Express, ING THINK, Periskopi, Quiver Quantitative, TVP World, The Eastern Herald.\n\n#EU #Automotive #Albania #EdiRama #Hungary #EuropeanUnion #Energy #NaturalGas #EuroOnTheRocks #Europe",
+        "facebook": "Lithuania Inherits the Car Crash: Cars deadlocked. Washington eyes Albania. Budapest gets billions.\n\n🇪🇺 EU ambassadors failed to reach a compromise on revised car CO2 standards under the Irish presidency, leaving the file to Lithuania.\n🇦🇱 US lawmakers urged Marco Rubio to address Albanian governance, calling for transitional government talks and sanctions.\n🇭🇺 The EU is scheduled to transfer 10 billion euros in post-pandemic recovery funds to Hungary after clearing nearly all milestones.\n📈 Dutch natural gas dropped five percent to sixty-eight euros per megawatt-hour, but European storage sits at fifty-six percent.\n\n🎧 Listen: https://open.spotify.com/episode/0mtN6XqNIDrsgSUwBaQwpg\n\nAI-generated newscast about real news. Sources: Agence Europe, Anadolu Ajansı, BBJ - Budapest Business Journal, CNBC, Crude Oil Prices Today | OilPrice.com, Exit - Explain Albania, Gazeta Express, ING THINK, Periskopi, Quiver Quantitative, TVP World, The Eastern Herald."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-22T13:45:00+00:00"
+    },
+    {
+      "id": "reel_2",
+      "kind": "reel",
+      "story": 2,
+      "time": "12:00",
+      "assets": [
+        "story2_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇦🇱 Washington lawmakers demand diplomatic pressure on Tirana\n\nThree US congressmen have urged Secretary of State Marco Rubio to step up engagement in Albania, floating a neutral transitional government to ensure fair elections. While Brussels quietly negotiates accession chapters, Washington lawmakers are threatening entry restrictions on corrupt officials. Edi Rama might find Capitol Hill rather harder to ignore.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Periskopi, Gazeta Express, Quiver Quantitative, Exit - Explain Albania.\n\n#Albania #EdiRama #USForeignPolicy #Balkans #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇦🇱 Washington lawmakers demand diplomatic pressure on Tirana\n\nThree US congressmen have urged Secretary of State Marco Rubio to step up engagement in Albania, floating a neutral transitional government to ensure fair elections. While Brussels quietly negotiates accession chapters, Washington lawmakers are threatening entry restrictions on corrupt officials. Edi Rama might find Capitol Hill rather harder to ignore.\n\n🎧 Full episode: https://open.spotify.com/episode/0mtN6XqNIDrsgSUwBaQwpg\n\nAI-generated newscast about real news. Sources: Periskopi, Gazeta Express, Quiver Quantitative, Exit - Explain Albania.",
+        "tiktok": "US lawmakers want Marco Rubio to intervene in Albania while Brussels counts chapters. Full episode: link in bio. AI-generated newscast about real news. Sources: Periskopi, Gazeta Express, Quiver Quantitative, Exit - Explain Albania. #Albania #EdiRama #USForeignPolicy #Balkans #EuroOnTheRocks",
+        "youtube_title": "Washington Demands Action on Albania's Crisis #Shorts",
+        "youtube_description": "US lawmakers urged Marco Rubio to address Albanian governance, calling for transitional government talks and sanctions.\n\nFull episode: https://open.spotify.com/episode/0mtN6XqNIDrsgSUwBaQwpg\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Periskopi, Gazeta Express, Quiver Quantitative, Exit - Explain Albania.\n\n#Shorts #Albania #EdiRama #USForeignPolicy #Balkans"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-22T15:00:00+00:00"
+    },
+    {
+      "id": "headline_4",
+      "kind": "video",
+      "story": 4,
+      "time": "14:15",
+      "assets": [
+        "story4_headline_video.mp4"
+      ],
+      "caption": {
+        "instagram": "📈 Gas prices are down, but European winter reserves look dangerously uneven.\n\nDutch natural gas dropped five percent to sixty-eight euros per megawatt-hour, but European storage sits at fifty-six percent.\n\n🎧 Full episode on Spotify, link in bio.\n\nHeadline: Anadolu Ajansı. AI-generated newscast about real news. Sources: Crude Oil Prices Today | OilPrice.com, Anadolu Ajansı, CNBC, ING THINK.\n\n#Energy #NaturalGas #Economy #ECB #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "📈 Gas prices are down, but European winter reserves look dangerously uneven.\n\n“European natural gas prices plunge over 7% as LNG supplies surge” (Anadolu Ajansı): https://news.google.com/rss/articles/CBMipwFBVV95cUxPdXhFbHhfMG91QVp3c3dUSkJGNEFieUFfT1dSR0JsbWI3YzlHOHVObjZseURCSF95WnhnMWJBT0xoNnZvbmlsV3dhVWZxS3kwN0hyQW5KeV9hN0JmazZZMjhhSXVYcFRmTEhTMEJpa2xlR1dyUGVVR0tLbm9SUGUwYzhyQVdXMjU3V0U4RGw4YnU4U2t3dGp1dDlhUFdfMkU1c0xxMVd1aw?oc=5\n\nDutch natural gas dropped five percent to sixty-eight euros per megawatt-hour, but European storage sits at fifty-six percent.\n\n🎧 https://open.spotify.com/episode/0mtN6XqNIDrsgSUwBaQwpg\n\nAI-generated newscast about real news. Sources: Crude Oil Prices Today | OilPrice.com, Anadolu Ajansı, CNBC, ING THINK.",
+        "tiktok": "Gas prices are down, but European winter reserves look dangerously uneven. Headline: Anadolu Ajansı. Full episode: link in bio. AI-generated newscast about real news. Sources: Crude Oil Prices Today | OilPrice.com, Anadolu Ajansı, CNBC, ING THINK. #Energy #NaturalGas #Economy #ECB #EuroOnTheRocks",
+        "youtube_title": "Gas prices are down, but European winter reserves look dangerously uneven. #Shorts",
+        "youtube_description": "Dutch natural gas dropped five percent to sixty-eight euros per megawatt-hour, but European storage sits at fifty-six percent.\n\nHeadline shown: “European natural gas prices plunge over 7% as LNG supplies surge” (Anadolu Ajansı) https://news.google.com/rss/articles/CBMipwFBVV95cUxPdXhFbHhfMG91QVp3c3dUSkJGNEFieUFfT1dSR0JsbWI3YzlHOHVObjZseURCSF95WnhnMWJBT0xoNnZvbmlsV3dhVWZxS3kwN0hyQW5KeV9hN0JmazZZMjhhSXVYcFRmTEhTMEJpa2xlR1dyUGVVR0tLbm9SUGUwYzhyQVdXMjU3V0U4RGw4YnU4U2t3dGp1dDlhUFdfMkU1c0xxMVd1aw?oc=5\n\nFull episode: https://open.spotify.com/episode/0mtN6XqNIDrsgSUwBaQwpg\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Crude Oil Prices Today | OilPrice.com, Anadolu Ajansı, CNBC, ING THINK.\n\n#Shorts #Energy #NaturalGas #Economy #ECB"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-22T17:15:00+00:00"
+    },
+    {
+      "id": "reel_3",
+      "kind": "reel",
+      "story": 3,
+      "time": "17:30",
+      "assets": [
+        "story3_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇭🇺 Brussels set to disburse ten billion euros in recovery funds\n\nThe European Union is set to disburse ten billion euros in post-pandemic recovery funds to Hungary just in time for the holidays. The European Commission confirmed Budapest satisfied 126 of 127 reform milestones, unfreezing billions in grants and preferential loans. Santa wears Brussels blue this year.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: TVP World, BBJ - Budapest Business Journal, The Eastern Herald.\n\n#Hungary #EuropeanUnion #RecoveryFund #Budapest #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇭🇺 Brussels set to disburse ten billion euros in recovery funds\n\nThe European Union is set to disburse ten billion euros in post-pandemic recovery funds to Hungary just in time for the holidays. The European Commission confirmed Budapest satisfied 126 of 127 reform milestones, unfreezing billions in grants and preferential loans. Santa wears Brussels blue this year.\n\n🎧 Full episode: https://open.spotify.com/episode/0mtN6XqNIDrsgSUwBaQwpg\n\nAI-generated newscast about real news. Sources: TVP World, BBJ - Budapest Business Journal, The Eastern Herald.",
+        "tiktok": "Brussels is set to release ten billion euros in recovery funds to Hungary. Full episode: link in bio. AI-generated newscast about real news. Sources: TVP World, BBJ - Budapest Business Journal, The Eastern Herald. #Hungary #EuropeanUnion #RecoveryFund #Budapest #EuroOnTheRocks",
+        "youtube_title": "EU Prepares €10 Billion Payout to Hungary #Shorts",
+        "youtube_description": "The EU is scheduled to transfer 10 billion euros in post-pandemic recovery funds to Hungary after clearing nearly all milestones.\n\nFull episode: https://open.spotify.com/episode/0mtN6XqNIDrsgSUwBaQwpg\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: TVP World, BBJ - Budapest Business Journal, The Eastern Herald.\n\n#Shorts #Hungary #EuropeanUnion #RecoveryFund #Budapest"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-22T20:30:00+00:00"
+    }
+  ],
+  "files": {
+    "carousel_00_cover": "carousel_00_cover.png",
+    "carousel_01": "carousel_01_eu.png",
+    "card_1": "story1_card_vertical.png",
+    "quote_1": "story1_quote_square.png",
+    "headline_1": "story1_headline_square.png",
+    "carousel_02": "carousel_02_albania.png",
+    "card_2": "story2_card_vertical.png",
+    "quote_2": "story2_quote_square.png",
+    "carousel_03": "carousel_03_hungary.png",
+    "card_3": "story3_card_vertical.png",
+    "quote_3": "story3_quote_square.png",
+    "headline_3": "story3_headline_square.png",
+    "carousel_04": "carousel_04_markets.png",
+    "card_4": "story4_card_vertical.png",
+    "quote_4": "story4_quote_square.png",
+    "headline_4": "story4_headline_square.png",
+    "carousel_99_cta": "carousel_99_cta.png",
+    "reel_1": "story1_audiogram.mp4",
+    "reel_2": "story2_audiogram.mp4",
+    "reel_3": "story3_audiogram.mp4",
+    "headline_video_4": "story4_headline_video.mp4"
+  },
+  "hosted": true,
+  "drive_folder": "https://drive.google.com/drive/folders/1Q_GB_2CtzlE3f5KyMlIT2o4_JDu80zUh"
+}
