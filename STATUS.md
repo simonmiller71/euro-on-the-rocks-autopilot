@@ -12,7 +12,7 @@ Pack: https://drive.google.com/drive/folders/1Q_GB_2CtzlE3f5KyMlIT2o4_JDu80zUh
 | 2026-12-22T13:45 | carousel | done ([view](https://www.instagram.com/p/DhQONoxHWWS/)) | done ([view](https://www.facebook.com/1537853982738883_122116299855562549)) | - | - |
 | 2026-12-22T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/DhQXHFpwkSO/)) | done ([view](https://www.facebook.com/3510061089173380)) | done ([view](https://youtube.com/shorts/YdH2z22ZbZo)) | disabled |
 | 2026-12-22T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/DhQk2RUzQNy/)) | done ([view](https://www.facebook.com/1057641616614655)) | done ([view](https://youtube.com/shorts/8vRnU-EKR14)) | disabled |
-| 2026-12-22T20:30 | reel_3 | error: reel upload: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError" | done ([view](https://www.facebook.com/1874441877206816)) | done ([view](https://youtube.com/shorts/9As8fkOcU5M)) | disabled |
+| 2026-12-22T20:30 | reel_3 | done: reel upload: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError" | done ([view](https://www.facebook.com/1874441877206816)) | done ([view](https://youtube.com/shorts/9As8fkOcU5M)) | disabled |
 
 ## 2026-12-21 · The Overnight Deal Nobody Saw
 
