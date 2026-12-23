@@ -11,7 +11,7 @@ Pack: https://drive.google.com/drive/folders/1Hue0g98GCL5NTBxQLgOxTDqaNmQB8Vvl
 | 2026-12-23T12:00 | reel_1 | done ([view](https://www.instagram.com/reel/DhSmuj0TcXf/)) | done ([view](https://www.facebook.com/1920267562623402)) | done ([view](https://youtube.com/shorts/ZPVG2B9tK4s)) | disabled |
 | 2026-12-23T13:45 | carousel | done ([view](https://www.instagram.com/p/DhSyOYIFi_-/)) | done ([view](https://www.facebook.com/1537853982738883_122116659297562549)) | - | - |
 | 2026-12-23T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/DhS54RwuIzL/)) | done ([view](https://www.facebook.com/1807352640338179)) | done ([view](https://youtube.com/shorts/LetgMOVgyDU)) | disabled |
-| 2026-12-23T17:15 | headline_4 | pending | pending | pending | disabled |
+| 2026-12-23T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/DhTJ_XkAnE9/)) | done ([view](https://www.facebook.com/1728727375629198)) | done ([view](https://youtube.com/shorts/L5zsuIkp72Y)) | disabled |
 | 2026-12-23T20:30 | reel_3 | pending | pending | pending | disabled |
 
 ## 2026-12-22 · Lithuania Inherits the Car Crash
