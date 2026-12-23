@@ -2,6 +2,18 @@
 
 Updated automatically after every run.
 
+## 2026-12-23 · Four Thousand Empty Chairs
+
+Pack: https://drive.google.com/drive/folders/1Hue0g98GCL5NTBxQLgOxTDqaNmQB8Vvl
+
+| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
+|---|---|---|---|---|---|
+| 2026-12-23T12:00 | reel_1 | pending | pending | pending | disabled |
+| 2026-12-23T13:45 | carousel | pending | pending | - | - |
+| 2026-12-23T15:00 | reel_2 | pending | pending | pending | disabled |
+| 2026-12-23T17:15 | headline_4 | pending | pending | pending | disabled |
+| 2026-12-23T20:30 | reel_3 | pending | pending | pending | disabled |
+
 ## 2026-12-22 · Lithuania Inherits the Car Crash
 
 Pack: https://drive.google.com/drive/folders/1Q_GB_2CtzlE3f5KyMlIT2o4_JDu80zUh
@@ -73,15 +85,3 @@ Pack: https://drive.google.com/drive/folders/1xdJklVPdoHMZCkcPb3LODk03NRValX0I
 | 2026-12-17T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/DhDd2-htgTY/)) | done ([view](https://www.facebook.com/1917826476051400)) | done ([view](https://youtube.com/shorts/q5ydq3_eNlw)) | disabled |
 | 2026-12-17T17:15 | headline_1 | done ([view](https://www.instagram.com/reel/DhDt7oDAw4-/)) | done ([view](https://www.facebook.com/1167299119520162)) | done ([view](https://youtube.com/shorts/rihs9r-HX-E)) | disabled |
 | 2026-12-17T20:30 | reel_3 | done ([view](https://www.instagram.com/reel/DhECkptAAl7/)) | done ([view](https://www.facebook.com/1405680061512176)) | done ([view](https://youtube.com/shorts/2iqF72w3l0k)) | disabled |
-
-## 2026-12-16 · Two Holdouts and a Handshake
-
-Pack: https://drive.google.com/drive/folders/1YMsScNUN8bXaCNzKvOkkJuDQOIYPzzSq
-
-| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
-|---|---|---|---|---|---|
-| 2026-12-16T12:00 | reel_1 | done: reel upload: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError" | done ([view](https://www.facebook.com/1489304939224374)) | done ([view](https://youtube.com/shorts/BPvPXwjpebU)) | disabled |
-| 2026-12-16T13:45 | carousel | done ([view](https://www.instagram.com/p/DhAwSPZkT0k/)) | done ([view](https://www.facebook.com/1537853982738883_122113954569562549)) | - | - |
-| 2026-12-16T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/DhA5dH0JSKc/)) | done ([view](https://www.facebook.com/30072104812407776)) | done ([view](https://youtube.com/shorts/DActkH6pVfw)) | disabled |
-| 2026-12-16T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/DhBJcFvz_hI/)) | done ([view](https://www.facebook.com/1702324631281122)) | done ([view](https://youtube.com/shorts/TwUykhLBOdw)) | disabled |
-| 2026-12-16T20:30 | reel_3 | done ([view](https://www.instagram.com/reel/DhBeE3zRuLd/)) | done ([view](https://www.facebook.com/1068586949605223)) | done ([view](https://youtube.com/shorts/9pJF-MhwyJo)) | disabled |

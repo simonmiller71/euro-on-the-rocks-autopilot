@@ -1,0 +1,500 @@
+{
+  "day": "2026-12-23",
+  "title": "Four Thousand Empty Chairs",
+  "spotify_url": "https://open.spotify.com/episode/1x4QMMiQRUIqpYNkj3TGUx",
+  "plan_source": "gemini",
+  "factcheck_status": "ok",
+  "factcheck_problems": [
+    {
+      "claim": "Port workers at piers two and three of the Piraeus container terminal held a 24-hour warning strike on Tuesday, December 22, 2026.",
+      "quote": "On Tuesday, port workers at piers two and three of the Piraeus container terminal held a twenty four hour warning strike.",
+      "verdict": "wrong",
+      "correction": "The port strike mentioned in the reports actually occurred at Iraq's Basra ports rather than Piraeus, or the snippet discusses a different location.",
+      "story": "Greece strike",
+      "outlets": [
+        "gCaptain"
+      ],
+      "evidence": [
+        {
+          "title": "Two Oil Tankers Struck By Drone At Iraq’s Basra Ports",
+          "outlet": "gCaptain",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaTFZEQ3BmclJKanRGdE5idkZIZUdqOExRcmVMNjhFcGVlNHN3VHBHbGJjZTcxTWF0ek5lVjVZalEzOWR5ellabkhmaFZqaWd2cHZCSWVxSmhPdVlFaUVHOGtmU25uV0pCMTR5RW9jQ1pRNGFIakdZNWVLNzBVb0E?oc=5",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "claim": "President Nicusor Dan stated that the drones striking near Romanian territorial waters were Russian.",
+      "quote": "President Nicusor Dan says there is no doubt the drones were Russian",
+      "verdict": "wrong",
+      "correction": "President Nicusor Dan's name is not explicitly mentioned in the headlines for this specific claim, though Romania's president made the statement.",
+      "story": "Romania drones",
+      "outlets": [
+        "AFP.com",
+        "The Independent",
+        "The Guardian",
+        "France 24",
+        "Ship & Bunker"
+      ],
+      "evidence": [
+        {
+          "title": "Romania accuses Russia over Black Sea drone attacks on ships",
+          "outlet": "AFP.com",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ0Zhd1MxRGk3OFZVYlYwemVCSWpKeUhpSnR5eldWZ29KdnM5OHFEdUdvYld1WjFaYTFhZkF6LTVWVUhud0lZWDJlaXVjNFExZm9xd2ZpQjdTN3FYWHNrOE00Q2xneEhYa2F4YUl3YUg1YlpSTmNJZTRfeGRwOWI2OWVHV3lrbUU?oc=5",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Romanian president says Russia to blame for Black Sea drone attack after three ships struck",
+          "outlet": "The Independent",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQazROWFRoYnFaZi1NandGX1Bna2hqZWk5SFNGZGplUGJkeU9QMUQzZmhUY0FTTjE0aG9oZjFQbXo5M21YZThNZ3pKVTJNcnU1MmJIZThWSF8xeW5MWmZqbXZtYXJicnpMN0s5bkM4U2VMS202cGUzWFJyNXlCNGk0Um52Z0huOE5ELTBEaDdmS1gwYV9sZWFXMGNnd1NMMVpnMEZ4cXF2QTYwY0VOZFZWUW1VeUlURkJINVE?oc=5",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea",
+          "outlet": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa1otVVZfaHV2cVpHdjNlRm1OVHh4TGZMd1VPNDFBMDhVV2NsOEp6cUlsQTBTSGtOeUdCV1Q3MUk3eDdFaG1UQnF3NEM4X0M5S09HY1RYdlZWeWtianpJUkp1WHZOR1YxT1VlZUQ5ZW1BUHRLZ21lYzI5VUhSaGlGX1NKaXdKemxfd3UzWVl1Y0x2U0ZPUmtYR3JCbkc4STROOFJZdndic0oxQ25vX0RSNXpOZmw5emNFTkpjVVNfSlcyTDFZdVRiLUVNR2hGVGhQUGhMSV9CTQ?oc=5",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters",
+          "outlet": "France 24",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTXJTMmZSdGxvdTJqWVFOYUEtOVo3SW0wbVlwUU13OEpWTVNFNVlZc0huZWNXcTVPcWQzQTN2al9MZmJoVGRxdHJLaGpMN24xbXpZa3UyVTkyYVNxMWRoWktmMVBQWnp6WlZnODlWQ0J4eUlYRDljbnVSSWF2YlR5ektGaVBLRXF2U2swM0FyTVBsbml2VUVCdDA4Q1JwS3JSVzZoajA3Ylpfak5McUZZMTZGTmROR00wUVZEbW1mSl92UQ?oc=5",
+          "date": "2026-12-19"
+        }
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "country": "Ukraine",
+      "flag": "🇺🇦",
+      "kicker": "UKRAINE",
+      "headline": "Ukraine banks ten billion euros while missiles strike Kyiv",
+      "dek": "The European Commission disbursed nearly ten billion euros to Ukraine on Tuesday before Russian ballistic missiles struck Kyiv.",
+      "stats": [
+        {
+          "value": "10B €",
+          "label": "disbursed to Kyiv"
+        },
+        {
+          "value": "48 hrs",
+          "label": "truce slice length"
+        }
+      ],
+      "quote_sentences": [
+        49,
+        49
+      ],
+      "clip_sentences": [
+        48,
+        49
+      ],
+      "outlets": [
+        "https://defence-industry-space.ec.europa.eu/",
+        "EUbusiness.com",
+        "The Kyiv Independent",
+        "UNITED24 Media"
+      ],
+      "hashtags": [
+        "#Ukraine",
+        "#Kyiv",
+        "#EuropeanUnion"
+      ],
+      "blurb": "The European Commission disbursed nearly ten billion euros to Ukraine for defense and state operations. Hours later, Russian ballistic missiles struck Kyiv and Zaporizhzhia on the eve of a fractured holiday truce. Even ceasefires are negotiated in slices.",
+      "tiktok_line": "Ten billion euros in the morning, buried dead by nightfall.",
+      "youtube_title": "Ukraine Banks Billions While Missiles Strike Kyiv",
+      "id": 1,
+      "quote": "The Commission disbursed nearly ten billion euros, eight point three seven billion for defence and one point four five billion to keep the Ukrainian state running, the final instalments of the year under the ninety billion euro support loan.",
+      "clip_text": "Ukraine received almost the same figure on Tuesday, and the contrast could hardly be sharper. The Commission disbursed nearly ten billion euros, eight point three seven billion for defence and one point four five billion to keep the Ukrainian state running, the final instalments of the year under the ninety billion euro support loan.",
+      "press": {
+        "title": "Commission disburses nearly €10 billion to Ukraine under the €90 billion Ukraine Support Loan",
+        "outlet": "https://defence-industry-space.ec.europa.eu/",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMmFhTDF0QkRpUGkxUjI0VEdZRkp4SVJGS2FUSHBQcm1KVkI3WFF6MFF0Y1hGX3daVzBic0phQ0QyR0h0cEJ0cklaMFB0WklsUTIwNVpxMWhrbjZmNE1tS1BtQkJ0OTZYa1NmX3ZGZXp2REJ2RFZnQktwOUtndVcwcXQyYXNMcEdkTjFrczRBSWtPVndIaUJtTWpFSWNFaG1WeWpvMTM2UkFyMEpUWFRYY0dacncwSGYyODF5UDNKSTctSWhXUm5Ock5fdE5YQm13dXRjTldwNUduT1ZnMDhDRDRR?oc=5",
+        "date": "2026-12-22"
+      }
+    },
+    {
+      "country": "Hungary",
+      "flag": "🇭🇺",
+      "kicker": "HUNGARY",
+      "headline": "Hungary collects ten billion euros and a magazine cover",
+      "dek": "The EU transfers ten billion euros to Hungary as The Economist names it country of the year.",
+      "stats": [
+        {
+          "value": "10B €",
+          "label": "EU recovery transfer"
+        },
+        {
+          "value": "126",
+          "label": "milestones met"
+        }
+      ],
+      "quote_sentences": [
+        46,
+        47
+      ],
+      "clip_sentences": [
+        43,
+        44
+      ],
+      "outlets": [
+        "TVP World",
+        "Telex",
+        "BBJ - Budapest Business Journal",
+        "The Economist"
+      ],
+      "hashtags": [
+        "#Hungary",
+        "#Budapest",
+        "#EUfunds"
+      ],
+      "blurb": "Hungary is receiving ten billion euros from the EU recovery fund after fulfilling its milestones. To top it off, The Economist has named it country of the year. Proof that the fastest route to a transfer is making your signature the one everyone waits for.",
+      "tiktok_line": "Ten billion euros and a magazine cover for Hungary.",
+      "youtube_title": "Hungary Collects Billions and Country of the Year",
+      "id": 2,
+      "quote": "And in a flourish no novelist would dare, The Economist has named Hungary its country of the year for twenty twenty six, with caveats. Hungary wants the money for trains, schools, hospitals and energy efficiency, and Hungary has learned, as every small country in this bloc eventually learns, that the fastest route to a transfer is to make your signature the one everybody is waiting for.",
+      "clip_text": "Hungary, by contrast, has already looked at the books and found ten billion euros with its name on them. Today is the day the European Union is due to transfer that sum from the recovery fund, roughly six and a half billion in grants and three and a half billion in preferential loans, after the Commission found one hundred and twenty six of one hundred and twenty seven milestones satisfactorily fulfilled.",
+      "press": {
+        "title": "The Economist’s Country of the Year for 2026",
+        "outlet": "The Economist",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNODJ1aGhuVVNPNW4tdjFlNm0tMVdkdFNlWnpSOFhYT3dKU25lSjRDd1Rzb095bG0tLTJkRjAteDBQdGdtanBVdC1ia3hBQWJUR3VrX2JzSFIyejI0TlZqRlU0RmNhMnVQU1pnNGlIdTBkNjd2M3NWN0JwT09kNVlGUXk3UVlCSjRDWUFKV3psNmVKQQ?oc=5",
+        "date": "2026-12-17"
+      }
+    },
+    {
+      "country": "Lithuania",
+      "flag": "🇱🇹",
+      "kicker": "LITHUANIA",
+      "headline": "Lithuania takes the EU presidency amid empty chair protests",
+      "dek": "Lithuania assumes the Council presidency while facing a shortage of police officers at home.",
+      "stats": [
+        {
+          "value": "4,000",
+          "label": "vacant posts"
+        },
+        {
+          "value": "35.1M €",
+          "label": "salary boost"
+        }
+      ],
+      "quote_sentences": [
+        8,
+        8
+      ],
+      "clip_sentences": [
+        4,
+        5
+      ],
+      "outlets": [
+        "EU Perspectives",
+        "Delfi",
+        "LRT",
+        "Agence Europe"
+      ],
+      "hashtags": [
+        "#Lithuania",
+        "#Vilnius",
+        "#EU2027"
+      ],
+      "blurb": "Lithuania is set to inherit the rotating presidency of the Council of the European Union. At home, statutory officers are protesting thousands of vacant posts with empty chairs outside government buildings. Security on the border comes first.",
+      "tiktok_line": "Four thousand empty chairs while taking over Europe.",
+      "youtube_title": "Lithuania Assumes EU Presidency Amid Police Protests",
+      "id": 3,
+      "quote": "In November they placed four hundred empty chairs outside the government building to make the point, which is the sort of visual aid a history teacher can only admire.",
+      "clip_text": "Lithuania also wants, rather urgently, some police officers to sit in the chairs at home. On Tuesday, as the Seimas considered the state budget for next year, statutory officers gathered in Independence Square in Vilnius under a slogan that translates roughly as threats are growing and the number of officers is falling.",
+      "press": {
+        "title": "Car CO2 emissions – without agreement, file passes to incoming Lithuanian Presidency of EU Council",
+        "outlet": "Agence Europe",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZktYeF9jSFU1V2N4cXp3TEVqOXQ4MFFlNkY1LVJ4QjFmNVA3dlVBcGhqQlQ1bVFTZkNjV1VYUF9IUWdZT0VVTllGU2Q5ZHY2WHAzSllUa0VTTTFwZWlQa3pxZmxIZnFqLUFZclJaTFVuX3NrS3hJXzFWN1AzN0pCOWRFemozZDNzTEltb3RoWGVkS3ViZGNVUEEtcHVCR2VmRzR3d094dUhlakR4SHJmQ2dZUTJvSF9yTWUySjRnOUg0dUt1bEJqVXU4blBTQ09sSWREakRvNV81a1ZjSFRuNQ?oc=5",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "country": "Romania",
+      "flag": "🇷🇴",
+      "kicker": "ROMANIA",
+      "headline": "Romania shoots down drones over Danube trade routes",
+      "dek": "Romanian fighter jets scrambled repeatedly after drone strikes near its territorial waters.",
+      "stats": [
+        {
+          "value": "3B $",
+          "label": "airbase expansion"
+        }
+      ],
+      "quote_sentences": [
+        34,
+        35
+      ],
+      "clip_sentences": [
+        23,
+        25
+      ],
+      "outlets": [
+        "The Kyiv Independent",
+        "BBC",
+        "AFP.com",
+        "The Guardian"
+      ],
+      "hashtags": [
+        "#Romania",
+        "#BlackSea",
+        "#Danube"
+      ],
+      "blurb": "Commercial vessels near Romanian waters have been struck by drones, prompting an F-16 to score a knockdown. Every capital on the Black Sea wants protection, contracts, and credit. That is simply how nations behave when drones arrive.",
+      "tiktok_line": "F-16 fighter jets shooting down drones over the Danube.",
+      "youtube_title": "Romania Shoots Down Drones Protecting Danube Trade",
+      "id": 4,
+      "quote": "That is not a criticism. That is simply how nations behave when the drones start arriving.",
+      "clip_text": "Romania, meanwhile, is having the least festive December on the continent. In the past few days three commercial vessels have been struck by drones close to or inside Romanian territorial waters, all of them heading for ports on the Danube near the Sulina canal. Romanian and allied fighter jets were scrambled repeatedly on Friday, and a Romanian F sixteen shot down one drone on Saturday.",
+      "press": {
+        "title": "Romanian F-16 pilots shoot down drone over Black Sea",
+        "outlet": "The Kyiv Independent",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONWdiSll5N3N5YmpUYnBma1pXeWJ5X0Y4bUVDR1h6XzRMUUlTanJJNTJqNEtEVjNrXy1MYlVJbkVOMFpkZTdjd0c4dTBLUUJ5Ny1FdUkzZTNDa1A5Z2dxc0x6eWV6OGF0V01LRWgwcW1uSFllLVdHOEdNTEZmUFBBSGZBU3RDS0t2?oc=5",
+        "date": "2026-12-19"
+      }
+    }
+  ],
+  "clips": {
+    "1": {
+      "file": "story1_audiogram.mp4",
+      "start": 393.21,
+      "end": 412.99,
+      "seconds": 19.8,
+      "aligned": false
+    },
+    "2": {
+      "file": "story2_audiogram.mp4",
+      "start": 338.74,
+      "end": 364.65,
+      "seconds": 25.9,
+      "aligned": false
+    },
+    "3": {
+      "file": "story3_audiogram.mp4",
+      "start": 31.38,
+      "end": 50.44,
+      "seconds": 19.1,
+      "aligned": false
+    },
+    "headline_4": {
+      "file": "story4_headline_video.mp4",
+      "start": 276.69,
+      "end": 282.76,
+      "seconds": 6.1,
+      "aligned": false
+    }
+  },
+  "posts": [
+    {
+      "id": "reel_1",
+      "kind": "reel",
+      "story": 1,
+      "time": "09:00",
+      "assets": [
+        "story1_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇺🇦 Ukraine banks ten billion euros while missiles strike Kyiv\n\nThe European Commission disbursed nearly ten billion euros to Ukraine for defense and state operations. Hours later, Russian ballistic missiles struck Kyiv and Zaporizhzhia on the eve of a fractured holiday truce. Even ceasefires are negotiated in slices.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: https://defence-industry-space.ec.europa.eu/, EUbusiness.com, The Kyiv Independent, UNITED24 Media.\n\n#Ukraine #Kyiv #EuropeanUnion #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇺🇦 Ukraine banks ten billion euros while missiles strike Kyiv\n\nThe European Commission disbursed nearly ten billion euros to Ukraine for defense and state operations. Hours later, Russian ballistic missiles struck Kyiv and Zaporizhzhia on the eve of a fractured holiday truce. Even ceasefires are negotiated in slices.\n\n🎧 Full episode: https://open.spotify.com/episode/1x4QMMiQRUIqpYNkj3TGUx\n\nAI-generated newscast about real news. Sources: https://defence-industry-space.ec.europa.eu/, EUbusiness.com, The Kyiv Independent, UNITED24 Media.",
+        "tiktok": "Ten billion euros in the morning, buried dead by nightfall. Full episode: link in bio. AI-generated newscast about real news. Sources: https://defence-industry-space.ec.europa.eu/, EUbusiness.com, The Kyiv Independent, UNITED24 Media. #Ukraine #Kyiv #EuropeanUnion #EuroOnTheRocks #Europe",
+        "youtube_title": "Ukraine Banks Billions While Missiles Strike Kyiv #Shorts",
+        "youtube_description": "The European Commission disbursed nearly ten billion euros to Ukraine on Tuesday before Russian ballistic missiles struck Kyiv.\n\nFull episode: https://open.spotify.com/episode/1x4QMMiQRUIqpYNkj3TGUx\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: https://defence-industry-space.ec.europa.eu/, EUbusiness.com, The Kyiv Independent, UNITED24 Media.\n\n#Shorts #Ukraine #Kyiv #EuropeanUnion #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-23T12:00:00+00:00"
+    },
+    {
+      "id": "carousel",
+      "kind": "carousel",
+      "story": null,
+      "time": "10:45",
+      "assets": [
+        "carousel_00_cover.png",
+        "carousel_01_ukraine.png",
+        "carousel_02_hungary.png",
+        "carousel_03_lithuania.png",
+        "carousel_04_romania.png",
+        "carousel_99_cta.png"
+      ],
+      "caption": {
+        "instagram": "Four stories from a continent shopping with one hand and arguing with the other. ⬅️ Swipe for today in Europe.\n\n1. 🇺🇦 Ukraine banks ten billion euros while missiles strike Kyiv\n2. 🇭🇺 Hungary collects ten billion euros and a magazine cover\n3. 🇱🇹 Lithuania takes the EU presidency amid empty chair protests\n4. 🇷🇴 Romania shoots down drones over Danube trade routes\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: AFP.com, Agence Europe, BBC, BBJ - Budapest Business Journal, Delfi, EU Perspectives, EUbusiness.com, LRT, TVP World, Telex, The Economist, The Guardian, The Kyiv Independent, UNITED24 Media, https://defence-industry-space.ec.europa.eu/.\n\n#Ukraine #Kyiv #Hungary #Budapest #Lithuania #Vilnius #Romania #BlackSea #EuroOnTheRocks #Europe",
+        "facebook": "Four Thousand Empty Chairs: Ukraine banks millions, Hungary collects billions, Lithuania counts empty chairs.\n\n🇺🇦 The European Commission disbursed nearly ten billion euros to Ukraine on Tuesday before Russian ballistic missiles struck Kyiv.\n🇭🇺 The EU transfers ten billion euros to Hungary as The Economist names it country of the year.\n🇱🇹 Lithuania assumes the Council presidency while facing a shortage of police officers at home.\n🇷🇴 Romanian fighter jets scrambled repeatedly after drone strikes near its territorial waters.\n\n🎧 Listen: https://open.spotify.com/episode/1x4QMMiQRUIqpYNkj3TGUx\n\nAI-generated newscast about real news. Sources: AFP.com, Agence Europe, BBC, BBJ - Budapest Business Journal, Delfi, EU Perspectives, EUbusiness.com, LRT, TVP World, Telex, The Economist, The Guardian, The Kyiv Independent, UNITED24 Media, https://defence-industry-space.ec.europa.eu/."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-23T13:45:00+00:00"
+    },
+    {
+      "id": "reel_2",
+      "kind": "reel",
+      "story": 2,
+      "time": "12:00",
+      "assets": [
+        "story2_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇭🇺 Hungary collects ten billion euros and a magazine cover\n\nHungary is receiving ten billion euros from the EU recovery fund after fulfilling its milestones. To top it off, The Economist has named it country of the year. Proof that the fastest route to a transfer is making your signature the one everyone waits for.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: TVP World, Telex, BBJ - Budapest Business Journal, The Economist.\n\n#Hungary #Budapest #EUfunds #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇭🇺 Hungary collects ten billion euros and a magazine cover\n\nHungary is receiving ten billion euros from the EU recovery fund after fulfilling its milestones. To top it off, The Economist has named it country of the year. Proof that the fastest route to a transfer is making your signature the one everyone waits for.\n\n🎧 Full episode: https://open.spotify.com/episode/1x4QMMiQRUIqpYNkj3TGUx\n\nAI-generated newscast about real news. Sources: TVP World, Telex, BBJ - Budapest Business Journal, The Economist.",
+        "tiktok": "Ten billion euros and a magazine cover for Hungary. Full episode: link in bio. AI-generated newscast about real news. Sources: TVP World, Telex, BBJ - Budapest Business Journal, The Economist. #Hungary #Budapest #EUfunds #EuroOnTheRocks #Europe",
+        "youtube_title": "Hungary Collects Billions and Country of the Year #Shorts",
+        "youtube_description": "The EU transfers ten billion euros to Hungary as The Economist names it country of the year.\n\nFull episode: https://open.spotify.com/episode/1x4QMMiQRUIqpYNkj3TGUx\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: TVP World, Telex, BBJ - Budapest Business Journal, The Economist.\n\n#Shorts #Hungary #Budapest #EUfunds #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-23T15:00:00+00:00"
+    },
+    {
+      "id": "headline_4",
+      "kind": "video",
+      "story": 4,
+      "time": "14:15",
+      "assets": [
+        "story4_headline_video.mp4"
+      ],
+      "caption": {
+        "instagram": "🇷🇴 F-16 fighter jets shooting down drones over the Danube.\n\nRomanian fighter jets scrambled repeatedly after drone strikes near its territorial waters.\n\n🎧 Full episode on Spotify, link in bio.\n\nHeadline: The Kyiv Independent. AI-generated newscast about real news. Sources: The Kyiv Independent, BBC, AFP.com, The Guardian.\n\n#Romania #BlackSea #Danube #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇷🇴 F-16 fighter jets shooting down drones over the Danube.\n\n“Romanian F-16 pilots shoot down drone over Black Sea” (The Kyiv Independent): https://news.google.com/rss/articles/CBMiiAFBVV95cUxONWdiSll5N3N5YmpUYnBma1pXeWJ5X0Y4bUVDR1h6XzRMUUlTanJJNTJqNEtEVjNrXy1MYlVJbkVOMFpkZTdjd0c4dTBLUUJ5Ny1FdUkzZTNDa1A5Z2dxc0x6eWV6OGF0V01LRWgwcW1uSFllLVdHOEdNTEZmUFBBSGZBU3RDS0t2?oc=5\n\nRomanian fighter jets scrambled repeatedly after drone strikes near its territorial waters.\n\n🎧 https://open.spotify.com/episode/1x4QMMiQRUIqpYNkj3TGUx\n\nAI-generated newscast about real news. Sources: The Kyiv Independent, BBC, AFP.com, The Guardian.",
+        "tiktok": "F-16 fighter jets shooting down drones over the Danube. Headline: The Kyiv Independent. Full episode: link in bio. AI-generated newscast about real news. Sources: The Kyiv Independent, BBC, AFP.com, The Guardian. #Romania #BlackSea #Danube #EuroOnTheRocks #Europe",
+        "youtube_title": "F-16 fighter jets shooting down drones over the Danube. #Shorts",
+        "youtube_description": "Romanian fighter jets scrambled repeatedly after drone strikes near its territorial waters.\n\nHeadline shown: “Romanian F-16 pilots shoot down drone over Black Sea” (The Kyiv Independent) https://news.google.com/rss/articles/CBMiiAFBVV95cUxONWdiSll5N3N5YmpUYnBma1pXeWJ5X0Y4bUVDR1h6XzRMUUlTanJJNTJqNEtEVjNrXy1MYlVJbkVOMFpkZTdjd0c4dTBLUUJ5Ny1FdUkzZTNDa1A5Z2dxc0x6eWV6OGF0V01LRWgwcW1uSFllLVdHOEdNTEZmUFBBSGZBU3RDS0t2?oc=5\n\nFull episode: https://open.spotify.com/episode/1x4QMMiQRUIqpYNkj3TGUx\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: The Kyiv Independent, BBC, AFP.com, The Guardian.\n\n#Shorts #Romania #BlackSea #Danube #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-23T17:15:00+00:00"
+    },
+    {
+      "id": "reel_3",
+      "kind": "reel",
+      "story": 3,
+      "time": "17:30",
+      "assets": [
+        "story3_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇱🇹 Lithuania takes the EU presidency amid empty chair protests\n\nLithuania is set to inherit the rotating presidency of the Council of the European Union. At home, statutory officers are protesting thousands of vacant posts with empty chairs outside government buildings. Security on the border comes first.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: EU Perspectives, Delfi, LRT, Agence Europe.\n\n#Lithuania #Vilnius #EU2027 #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇱🇹 Lithuania takes the EU presidency amid empty chair protests\n\nLithuania is set to inherit the rotating presidency of the Council of the European Union. At home, statutory officers are protesting thousands of vacant posts with empty chairs outside government buildings. Security on the border comes first.\n\n🎧 Full episode: https://open.spotify.com/episode/1x4QMMiQRUIqpYNkj3TGUx\n\nAI-generated newscast about real news. Sources: EU Perspectives, Delfi, LRT, Agence Europe.",
+        "tiktok": "Four thousand empty chairs while taking over Europe. Full episode: link in bio. AI-generated newscast about real news. Sources: EU Perspectives, Delfi, LRT, Agence Europe. #Lithuania #Vilnius #EU2027 #EuroOnTheRocks #Europe",
+        "youtube_title": "Lithuania Assumes EU Presidency Amid Police Protests #Shorts",
+        "youtube_description": "Lithuania assumes the Council presidency while facing a shortage of police officers at home.\n\nFull episode: https://open.spotify.com/episode/1x4QMMiQRUIqpYNkj3TGUx\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: EU Perspectives, Delfi, LRT, Agence Europe.\n\n#Shorts #Lithuania #Vilnius #EU2027 #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-23T20:30:00+00:00"
+    }
+  ],
+  "files": {
+    "carousel_00_cover": "carousel_00_cover.png",
+    "carousel_01": "carousel_01_ukraine.png",
+    "card_1": "story1_card_vertical.png",
+    "quote_1": "story1_quote_square.png",
+    "headline_1": "story1_headline_square.png",
+    "carousel_02": "carousel_02_hungary.png",
+    "card_2": "story2_card_vertical.png",
+    "quote_2": "story2_quote_square.png",
+    "headline_2": "story2_headline_square.png",
+    "carousel_03": "carousel_03_lithuania.png",
+    "card_3": "story3_card_vertical.png",
+    "quote_3": "story3_quote_square.png",
+    "headline_3": "story3_headline_square.png",
+    "carousel_04": "carousel_04_romania.png",
+    "card_4": "story4_card_vertical.png",
+    "quote_4": "story4_quote_square.png",
+    "headline_4": "story4_headline_square.png",
+    "carousel_99_cta": "carousel_99_cta.png",
+    "reel_1": "story1_audiogram.mp4",
+    "reel_2": "story2_audiogram.mp4",
+    "reel_3": "story3_audiogram.mp4",
+    "headline_video_4": "story4_headline_video.mp4"
+  },
+  "hosted": true,
+  "drive_folder": "https://drive.google.com/drive/folders/1Hue0g98GCL5NTBxQLgOxTDqaNmQB8Vvl"
+}
