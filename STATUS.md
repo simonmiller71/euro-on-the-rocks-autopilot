@@ -12,7 +12,7 @@ Pack: https://drive.google.com/drive/folders/1eElRdyd8BE8OBKGWLhq3WRnE8SxJ-DSB
 | 2026-12-24T13:45 | carousel | done ([view](https://www.instagram.com/p/DhVV5OOCX9L/)) | done ([view](https://www.facebook.com/1537853982738883_122116978017562549)) | - | - |
 | 2026-12-24T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/DhVfBCZBJr2/)) | done ([view](https://www.facebook.com/1869006110957041)) | done ([view](https://youtube.com/shorts/jtt7uFWQN_M)) | disabled |
 | 2026-12-24T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/DhVvC9zR462/)) | done ([view](https://www.facebook.com/1644399660323603)) | done ([view](https://youtube.com/shorts/2aHrC49Ol18)) | disabled |
-| 2026-12-24T20:30 | reel_3 | pending | pending | pending | disabled |
+| 2026-12-24T20:30 | reel_3 | done ([view](https://www.instagram.com/reel/DhWE30-BkRy/)) | done ([view](https://www.facebook.com/2682063778973300)) | done ([view](https://youtube.com/shorts/1kesShzHIvc)) | disabled |
 
 ## 2026-12-23 · Four Thousand Empty Chairs
 
