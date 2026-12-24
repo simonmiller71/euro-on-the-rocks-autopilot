@@ -2,6 +2,18 @@
 
 Updated automatically after every run.
 
+## 2026-12-24 · Eleven Keys, One Locked Door
+
+Pack: https://drive.google.com/drive/folders/1eElRdyd8BE8OBKGWLhq3WRnE8SxJ-DSB
+
+| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
+|---|---|---|---|---|---|
+| 2026-12-24T12:00 | reel_1 | pending | pending | pending | disabled |
+| 2026-12-24T13:45 | carousel | pending | pending | - | - |
+| 2026-12-24T15:00 | reel_2 | pending | pending | pending | disabled |
+| 2026-12-24T17:15 | headline_4 | pending | pending | pending | disabled |
+| 2026-12-24T20:30 | reel_3 | pending | pending | pending | disabled |
+
 ## 2026-12-23 · Four Thousand Empty Chairs
 
 Pack: https://drive.google.com/drive/folders/1Hue0g98GCL5NTBxQLgOxTDqaNmQB8Vvl
@@ -73,15 +85,3 @@ Pack: https://drive.google.com/drive/folders/18GyVBbPkxIJzwNPTMX0Y6_3bjiEFkyVb
 | 2026-12-18T15:00 | reel_2 | held (fact-check unavailable) | held (fact-check unavailable) | held (fact-check unavailable) | disabled |
 | 2026-12-18T17:15 | quote_4 | held (fact-check unavailable) | held (fact-check unavailable) | skipped (video only) | disabled |
 | 2026-12-18T20:30 | reel_3 | held (fact-check unavailable) | held (fact-check unavailable) | held (fact-check unavailable) | disabled |
-
-## 2026-12-17 · Fifty Nine Minutes and a Kingfisher
-
-Pack: https://drive.google.com/drive/folders/1xdJklVPdoHMZCkcPb3LODk03NRValX0I
-
-| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
-|---|---|---|---|---|---|
-| 2026-12-17T12:00 | reel_1 | done ([view](https://www.instagram.com/reel/DhDKdSOhRHB/)) | done ([view](https://www.facebook.com/2660627881073584)) | done ([view](https://youtube.com/shorts/oCazOS95aPc)) | disabled |
-| 2026-12-17T13:45 | carousel | done ([view](https://www.instagram.com/p/DhDUvyJj-7q/)) | done ([view](https://www.facebook.com/1537853982738883_122114356035562549)) | - | - |
-| 2026-12-17T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/DhDd2-htgTY/)) | done ([view](https://www.facebook.com/1917826476051400)) | done ([view](https://youtube.com/shorts/q5ydq3_eNlw)) | disabled |
-| 2026-12-17T17:15 | headline_1 | done ([view](https://www.instagram.com/reel/DhDt7oDAw4-/)) | done ([view](https://www.facebook.com/1167299119520162)) | done ([view](https://youtube.com/shorts/rihs9r-HX-E)) | disabled |
-| 2026-12-17T20:30 | reel_3 | done ([view](https://www.instagram.com/reel/DhECkptAAl7/)) | done ([view](https://www.facebook.com/1405680061512176)) | done ([view](https://youtube.com/shorts/2iqF72w3l0k)) | disabled |

@@ -1,0 +1,455 @@
+{
+  "day": "2026-12-24",
+  "title": "Eleven Keys, One Locked Door",
+  "spotify_url": "https://open.spotify.com/episode/1LcgJYS1PdkCP0fhmwW2Db",
+  "plan_source": "gemini",
+  "factcheck_status": "ok",
+  "factcheck_problems": [
+    {
+      "claim": "Spanish road transport workers initiated a nationwide strike over early retirement rules running through December 24.",
+      "quote": "In Spain, road transport workers began a nationwide strike on Wednesday that runs through today, Christmas Eve, after mediation failed over early retirement rules.",
+      "verdict": "wrong",
+      "correction": "The Spanish road transport strike planned for December 23-24 was called off.",
+      "story": "Spain strike",
+      "outlets": [
+        "Pixidia"
+      ],
+      "evidence": [
+        {
+          "title": "Spain Transport Strike 23-24 December 2026: Called Off",
+          "outlet": "Pixidia",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xUDdKUGlrX1FQdHdLcDROU1ZFRlpWMEFXaWlTZU5zRUFkTzZ1ZXlpSkkyM3I2UUxsWWVYMV9NMVZTYjhQVFp2cUhrd3ZialZyMy1tQTd2VlRJMDNacTNNRGljYXFYbkwzb3VpVnJibHZCQ1Ux?oc=5",
+          "date": "2026-12-24"
+        }
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "country": "Poland",
+      "flag": "🇵🇱",
+      "kicker": "POLAND",
+      "headline": "Poland’s President Vetoes Sanctions Bill Over Pre-Trial Asset Freezes",
+      "dek": "President Karol Nawrocki vetoed legislation intended to stiffen penalties for evading sanctions on Russia, citing civil liberty concerns.",
+      "stats": [],
+      "quote_sentences": [
+        38,
+        39
+      ],
+      "clip_sentences": [
+        34,
+        37
+      ],
+      "outlets": [
+        "POLITICO.eu",
+        "Notes From Poland",
+        "TVP World",
+        "ClashReport"
+      ],
+      "hashtags": [
+        "#Poland",
+        "#KarolNawrocki",
+        "#Sanctions",
+        "#Russia",
+        "#EuroOnTheRocks"
+      ],
+      "blurb": "Polish President Karol Nawrocki has vetoed a government bill meant to stiffen penalties for evading Russian sanctions. Nawrocki argued the draft exceeds European standards by allowing ministers to freeze company assets before any court review. In Warsaw, one person's security measure is another's constitutional overreach.",
+      "tiktok_line": "Poland’s president just vetoed a Russia sanctions bill to protect free speech.",
+      "youtube_title": "Poland's President Vetoes Russia Sanctions Enforcement Bill",
+      "id": 1,
+      "quote": "He calls it a threat to free speech. The government calls it the tool Poland needs against sabotage and disinformation.",
+      "clip_text": "Karol Nawrocki has vetoed the sanctions bill that parliament passed to stiffen penalties for evading sanctions on Russia. His objection is arithmetic. Only thirteen of the bill's ninety five articles, he says, implement European rules. The rest would build a separate Polish system in which the interior minister could freeze a company's assets before a court had looked at the case, with penalties running to twelve years in prison.",
+      "press": {
+        "title": "Poland’s Nawrocki Vetoes Russia Sanctions Bill Over Free Speech",
+        "outlet": "ClashReport",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjM5enpwTUdMdGNCR1lMTkk1UWphTkFkYUF2TmRQcFhDMVpPTUdUcV85cVoydXF5MzlPVFExVFVLaXY2VWF6UW1qWnRwWnNaZm83N0RXNTJUNGZvdGRjcUpFbjhvVTE2NW1zQThlcG9DNHZ3bjBnbzBZMkdjbjl6R2hmVkVleS1WRlFsdVBYd0d5ZXd0bDFERlkxRFRxbGpMZlJMQ244aUxNQWxzanRHZU8xLWZ5djVzTVJF?oc=5",
+        "date": "2026-12-23"
+      }
+    },
+    {
+      "country": "Ireland",
+      "flag": "🇮🇪",
+      "kicker": "IRELAND",
+      "headline": "Irish President Halts Troop Deployment Bill and Calls Supreme Court",
+      "dek": "President Catherine Connolly referred the defence bill reforming the triple lock to the Supreme Court after convening the Council of State.",
+      "stats": [
+        {
+          "value": "Jan 27-28",
+          "label": "Supreme Court hearings"
+        }
+      ],
+      "quote_sentences": [
+        15,
+        16
+      ],
+      "clip_sentences": [
+        16,
+        18
+      ],
+      "outlets": [
+        "BBC",
+        "London Evening Standard",
+        "The Irish Times",
+        "RTE.ie"
+      ],
+      "hashtags": [
+        "#Ireland",
+        "#TripleLock",
+        "#IrishDefence",
+        "#IrishPolitics",
+        "#EuroOnTheRocks"
+      ],
+      "blurb": "Irish President Catherine Connolly has referred the government's defence reform bill to the Supreme Court. The legislation would remove the UN Security Council mandate requirement from Ireland's famous triple lock on overseas troop deployments. Dublin wants the flexibility to act without Russian or Chinese vetoes, but the president wants constitutional certainty.",
+      "tiktok_line": "Ireland’s president just sent the government’s military deployment bill to court.",
+      "youtube_title": "Ireland's President Sends Military Triple Lock Bill to Court",
+      "id": 2,
+      "quote": "Ireland, meanwhile, is having the same argument in a mirror. President Catherine Connolly has refused to simply sign the government's defence bill and has sent its most disputed section to the Supreme Court.",
+      "clip_text": "President Catherine Connolly has refused to simply sign the government's defence bill and has sent its most disputed section to the Supreme Court. The bill would remove the United Nations mandate from Ireland's famous triple lock, the test that requires a government decision, a parliamentary vote and United Nations backing before more than twelve Irish troops deploy abroad. It would also raise the number that can be sent without a parliamentary vote from twelve to fifty.",
+      "press": {
+        "title": "Constitutionality of Triple lock bill to be examined by Irish Supreme Court",
+        "outlet": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91Mkl1cXNnNmtlN29lTlJpTVZ6ajRPeXRVb2dVV0g3U2RyZHlNYXhUYVF1bGwzdm81eDRTbENuNklUV2dJU18tUFBDVlUyWFJFZUxuLVNRR3dHamM?oc=5",
+        "date": "2026-12-23"
+      }
+    },
+    {
+      "country": "Italy",
+      "flag": "🇮🇹",
+      "kicker": "ITALY",
+      "headline": "Italy Passes 2027 Budget and Flatly Denies Sending Jets to Kyiv",
+      "dek": "Rome's lower house approved the 2027 budget following a confidence vote, while the defence ministry denied sending Eurofighters to Ukraine.",
+      "stats": [
+        {
+          "value": "210-139",
+          "label": "Chamber budget vote"
+        },
+        {
+          "value": "€2B",
+          "label": "Kyiv aid package"
+        }
+      ],
+      "quote_sentences": [
+        62,
+        63
+      ],
+      "clip_sentences": [
+        61,
+        63
+      ],
+      "outlets": [
+        "Anadolu Ajansı",
+        "Reuters",
+        "Financial Times",
+        "Українська правда"
+      ],
+      "hashtags": [
+        "#Italy",
+        "#GiorgiaMeloni",
+        "#Eurofighter",
+        "#UkraineAid",
+        "#EuroOnTheRocks"
+      ],
+      "blurb": "Italy's Chamber of Deputies passed the 2027 budget after Giorgia Meloni comfortably won a confidence vote. Meanwhile, Rome's defence ministry firmly rejected reports that twelve Eurofighter jets are destined for Ukraine. Italy wants the credit for helping Kyiv, provided no one asks for the itemised receipt.",
+      "tiktok_line": "Italy passed its budget and firmly denied sending Eurofighter jets to Ukraine.",
+      "youtube_title": "Italy Passes 2027 Budget and Denies Sending Jets to Ukraine",
+      "id": 3,
+      "quote": "Italy wants the credit for helping Kyiv and the secrecy of not saying how. Both, apparently, are non negotiable.",
+      "clip_text": "And Rome's defence ministry has categorically denied reports that twelve Eurofighter jets are inside its latest two billion euro package for Ukraine, warning that disclosing classified contents could bring criminal liability. Italy wants the credit for helping Kyiv and the secrecy of not saying how. Both, apparently, are non negotiable.",
+      "press": {
+        "title": "Italy government wins budget confidence vote after voter-friendly revisions",
+        "outlet": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY3J0MUFqdFU3b1RHaThJQWpfX21nbFV6WnFVc2JMaVNHbnFPUFd3b2VaM19UNVFsVmpIU09pWEMxVjVJTEUtTGdfNFk0SFNNYXZLLWNyUzV0LVdydnZaUDFJZEVHR216Tk5KSE45T3pERThBLTkxbWxoRUhXT01xenhEVHlkWGRtUmhWZlpBNVpyU0V3dEFQSWlGSzhkbHlqOWhMNnhxNEQ5N2xfdWgwNS1ZR1M1OUFr?oc=5",
+        "date": "2026-12-21"
+      }
+    },
+    {
+      "country": "EU",
+      "flag": "📈",
+      "kicker": "MARKETS",
+      "headline": "EU Prepares for Russian LNG Import Ban as Winter Storage Dips",
+      "dek": "The European Union's ban on Russian liquefied natural gas imports takes effect on January 1.",
+      "stats": [
+        {
+          "value": "Jan 1",
+          "label": "Russian LNG ban starts"
+        }
+      ],
+      "quote_sentences": [
+        70,
+        71
+      ],
+      "clip_sentences": [
+        68,
+        71
+      ],
+      "outlets": [
+        "Bloomberg.com",
+        "Atlantic Council",
+        "CSIS",
+        "montelnews"
+      ],
+      "hashtags": [
+        "#Energy",
+        "#LNG",
+        "#EUgas",
+        "#RussianGas",
+        "#EuroOnTheRocks"
+      ],
+      "blurb": "The European Union will officially ban Russian liquefied natural gas imports beginning on New Year's Day. With continental gas storage dropping and regional supply vulnerabilities starkly uneven, the bloc enters the coldest months with identical forecasts and radically different exposure. European solidarity only goes as far as the thermostat.",
+      "tiktok_line": "Europe’s ban on Russian LNG starts on New Year’s Day as gas storage drops.",
+      "youtube_title": "EU Bans Russian LNG Imports as Winter Gas Storage Drops",
+      "id": 4,
+      "quote": "That is not a shared interest. That is twenty seven separate heating bills arriving in the same cold week.",
+      "clip_text": "The ban on Russian liquefied natural gas imports takes effect on the first of January, and Norway's Troll field outage is due to end today. Every capital enters the holidays with a different exposure and the same weather forecast. That is not a shared interest. That is twenty seven separate heating bills arriving in the same cold week.",
+      "press": {
+        "title": "Can the EU avoid New Year’s Russian Natural Gas Hangover?",
+        "outlet": "Kleinman Center for Energy Policy",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcl8tU0NFanJsdXFOY2VlVHd0MTlneEdXZjNWOW10cmlDblp1RUs1aWdSVXhWZVhjVEpuQThCVGIwNm9YMmtBSkgwV2l0SERLRVJ6RV9hN1ZrWjVhOUc0NFZhZGhtMW1ERGtfZkE4Uk5saUF2UjBTODluTmZPUW9ucS1kMjdSb2pLUnlqUmdTbFVFZmE4bXpYVG5oQll3RG92c1FMSHJNS3g?oc=5",
+        "date": "2026-12-17"
+      }
+    }
+  ],
+  "clips": {
+    "1": {
+      "file": "story1_audiogram.mp4",
+      "start": 247.73,
+      "end": 273.83,
+      "seconds": 26.1,
+      "aligned": true
+    },
+    "2": {
+      "file": "story2_audiogram.mp4",
+      "start": 109.38,
+      "end": 137.72,
+      "seconds": 28.3,
+      "aligned": true
+    },
+    "3": {
+      "file": "story3_audiogram.mp4",
+      "start": 429.88,
+      "end": 452.96,
+      "seconds": 23.1,
+      "aligned": true
+    },
+    "headline_4": {
+      "file": "story4_headline_video.mp4",
+      "start": 502.5,
+      "end": 510.16,
+      "seconds": 7.7,
+      "aligned": true
+    }
+  },
+  "posts": [
+    {
+      "id": "reel_1",
+      "kind": "reel",
+      "story": 1,
+      "time": "09:00",
+      "assets": [
+        "story1_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇵🇱 Poland’s President Vetoes Sanctions Bill Over Pre-Trial Asset Freezes\n\nPolish President Karol Nawrocki has vetoed a government bill meant to stiffen penalties for evading Russian sanctions. Nawrocki argued the draft exceeds European standards by allowing ministers to freeze company assets before any court review. In Warsaw, one person's security measure is another's constitutional overreach.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: POLITICO.eu, Notes From Poland, TVP World, ClashReport.\n\n#Poland #KarolNawrocki #Sanctions #Russia #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇵🇱 Poland’s President Vetoes Sanctions Bill Over Pre-Trial Asset Freezes\n\nPolish President Karol Nawrocki has vetoed a government bill meant to stiffen penalties for evading Russian sanctions. Nawrocki argued the draft exceeds European standards by allowing ministers to freeze company assets before any court review. In Warsaw, one person's security measure is another's constitutional overreach.\n\n🎧 Full episode: https://open.spotify.com/episode/1LcgJYS1PdkCP0fhmwW2Db\n\nAI-generated newscast about real news. Sources: POLITICO.eu, Notes From Poland, TVP World, ClashReport.",
+        "tiktok": "Poland’s president just vetoed a Russia sanctions bill to protect free speech. Full episode: link in bio. AI-generated newscast about real news. Sources: POLITICO.eu, Notes From Poland, TVP World, ClashReport. #Poland #KarolNawrocki #Sanctions #Russia #EuroOnTheRocks",
+        "youtube_title": "Poland's President Vetoes Russia Sanctions Enforcement Bill #Shorts",
+        "youtube_description": "President Karol Nawrocki vetoed legislation intended to stiffen penalties for evading sanctions on Russia, citing civil liberty concerns.\n\nFull episode: https://open.spotify.com/episode/1LcgJYS1PdkCP0fhmwW2Db\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: POLITICO.eu, Notes From Poland, TVP World, ClashReport.\n\n#Shorts #Poland #KarolNawrocki #Sanctions #Russia"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-24T12:00:00+00:00"
+    },
+    {
+      "id": "carousel",
+      "kind": "carousel",
+      "story": null,
+      "time": "10:45",
+      "assets": [
+        "carousel_00_cover.png",
+        "carousel_01_poland.png",
+        "carousel_02_ireland.png",
+        "carousel_03_italy.png",
+        "carousel_04_markets.png",
+        "carousel_99_cta.png"
+      ],
+      "caption": {
+        "instagram": "Christmas Eve in Europe brings legal referrals, sanctions vetoes and heating bills. ⬅️ Swipe for today in Europe.\n\n1. 🇵🇱 Poland’s President Vetoes Sanctions Bill Over Pre-Trial Asset Freezes\n2. 🇮🇪 Irish President Halts Troop Deployment Bill and Calls Supreme Court\n3. 🇮🇹 Italy Passes 2027 Budget and Flatly Denies Sending Jets to Kyiv\n4. 📈 EU Prepares for Russian LNG Import Ban as Winter Storage Dips\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Anadolu Ajansı, Atlantic Council, BBC, Bloomberg.com, CSIS, ClashReport, Financial Times, London Evening Standard, Notes From Poland, POLITICO.eu, RTE.ie, Reuters, TVP World, The Irish Times, montelnews, Українська правда.\n\n#Poland #KarolNawrocki #Ireland #TripleLock #Italy #GiorgiaMeloni #Energy #LNG #EuroOnTheRocks #Europe",
+        "facebook": "Eleven Keys, One Locked Door: Warsaw vetoes. Dublin hesitates. Rome denies. Winter bills arrive.\n\n🇵🇱 President Karol Nawrocki vetoed legislation intended to stiffen penalties for evading sanctions on Russia, citing civil liberty concerns.\n🇮🇪 President Catherine Connolly referred the defence bill reforming the triple lock to the Supreme Court after convening the Council of State.\n🇮🇹 Rome's lower house approved the 2027 budget following a confidence vote, while the defence ministry denied sending Eurofighters to Ukraine.\n📈 The European Union's ban on Russian liquefied natural gas imports takes effect on January 1.\n\n🎧 Listen: https://open.spotify.com/episode/1LcgJYS1PdkCP0fhmwW2Db\n\nAI-generated newscast about real news. Sources: Anadolu Ajansı, Atlantic Council, BBC, Bloomberg.com, CSIS, ClashReport, Financial Times, London Evening Standard, Notes From Poland, POLITICO.eu, RTE.ie, Reuters, TVP World, The Irish Times, montelnews, Українська правда."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-24T13:45:00+00:00"
+    },
+    {
+      "id": "reel_2",
+      "kind": "reel",
+      "story": 2,
+      "time": "12:00",
+      "assets": [
+        "story2_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇮🇪 Irish President Halts Troop Deployment Bill and Calls Supreme Court\n\nIrish President Catherine Connolly has referred the government's defence reform bill to the Supreme Court. The legislation would remove the UN Security Council mandate requirement from Ireland's famous triple lock on overseas troop deployments. Dublin wants the flexibility to act without Russian or Chinese vetoes, but the president wants constitutional certainty.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: BBC, London Evening Standard, The Irish Times, RTE.ie.\n\n#Ireland #TripleLock #IrishDefence #IrishPolitics #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇮🇪 Irish President Halts Troop Deployment Bill and Calls Supreme Court\n\nIrish President Catherine Connolly has referred the government's defence reform bill to the Supreme Court. The legislation would remove the UN Security Council mandate requirement from Ireland's famous triple lock on overseas troop deployments. Dublin wants the flexibility to act without Russian or Chinese vetoes, but the president wants constitutional certainty.\n\n🎧 Full episode: https://open.spotify.com/episode/1LcgJYS1PdkCP0fhmwW2Db\n\nAI-generated newscast about real news. Sources: BBC, London Evening Standard, The Irish Times, RTE.ie.",
+        "tiktok": "Ireland’s president just sent the government’s military deployment bill to court. Full episode: link in bio. AI-generated newscast about real news. Sources: BBC, London Evening Standard, The Irish Times, RTE.ie. #Ireland #TripleLock #IrishDefence #IrishPolitics #EuroOnTheRocks",
+        "youtube_title": "Ireland's President Sends Military Triple Lock Bill to Court #Shorts",
+        "youtube_description": "President Catherine Connolly referred the defence bill reforming the triple lock to the Supreme Court after convening the Council of State.\n\nFull episode: https://open.spotify.com/episode/1LcgJYS1PdkCP0fhmwW2Db\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: BBC, London Evening Standard, The Irish Times, RTE.ie.\n\n#Shorts #Ireland #TripleLock #IrishDefence #IrishPolitics"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-24T15:00:00+00:00"
+    },
+    {
+      "id": "headline_4",
+      "kind": "video",
+      "story": 4,
+      "time": "14:15",
+      "assets": [
+        "story4_headline_video.mp4"
+      ],
+      "caption": {
+        "instagram": "📈 Europe’s ban on Russian LNG starts on New Year’s Day as gas storage drops.\n\nThe European Union's ban on Russian liquefied natural gas imports takes effect on January 1.\n\n🎧 Full episode on Spotify, link in bio.\n\nHeadline: Kleinman Center for Energy Policy. AI-generated newscast about real news. Sources: Bloomberg.com, Atlantic Council, CSIS, montelnews.\n\n#Energy #LNG #EUgas #RussianGas #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "📈 Europe’s ban on Russian LNG starts on New Year’s Day as gas storage drops.\n\n“Can the EU avoid New Year’s Russian Natural Gas Hangover?” (Kleinman Center for Energy Policy): https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcl8tU0NFanJsdXFOY2VlVHd0MTlneEdXZjNWOW10cmlDblp1RUs1aWdSVXhWZVhjVEpuQThCVGIwNm9YMmtBSkgwV2l0SERLRVJ6RV9hN1ZrWjVhOUc0NFZhZGhtMW1ERGtfZkE4Uk5saUF2UjBTODluTmZPUW9ucS1kMjdSb2pLUnlqUmdTbFVFZmE4bXpYVG5oQll3RG92c1FMSHJNS3g?oc=5\n\nThe European Union's ban on Russian liquefied natural gas imports takes effect on January 1.\n\n🎧 https://open.spotify.com/episode/1LcgJYS1PdkCP0fhmwW2Db\n\nAI-generated newscast about real news. Sources: Bloomberg.com, Atlantic Council, CSIS, montelnews.",
+        "tiktok": "Europe’s ban on Russian LNG starts on New Year’s Day as gas storage drops. Headline: Kleinman Center for Energy Policy. Full episode: link in bio. AI-generated newscast about real news. Sources: Bloomberg.com, Atlantic Council, CSIS, montelnews. #Energy #LNG #EUgas #RussianGas #EuroOnTheRocks",
+        "youtube_title": "Europe’s ban on Russian LNG starts on New Year’s Day as gas storage drops. #Shorts",
+        "youtube_description": "The European Union's ban on Russian liquefied natural gas imports takes effect on January 1.\n\nHeadline shown: “Can the EU avoid New Year’s Russian Natural Gas Hangover?” (Kleinman Center for Energy Policy) https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcl8tU0NFanJsdXFOY2VlVHd0MTlneEdXZjNWOW10cmlDblp1RUs1aWdSVXhWZVhjVEpuQThCVGIwNm9YMmtBSkgwV2l0SERLRVJ6RV9hN1ZrWjVhOUc0NFZhZGhtMW1ERGtfZkE4Uk5saUF2UjBTODluTmZPUW9ucS1kMjdSb2pLUnlqUmdTbFVFZmE4bXpYVG5oQll3RG92c1FMSHJNS3g?oc=5\n\nFull episode: https://open.spotify.com/episode/1LcgJYS1PdkCP0fhmwW2Db\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Bloomberg.com, Atlantic Council, CSIS, montelnews.\n\n#Shorts #Energy #LNG #EUgas #RussianGas"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-24T17:15:00+00:00"
+    },
+    {
+      "id": "reel_3",
+      "kind": "reel",
+      "story": 3,
+      "time": "17:30",
+      "assets": [
+        "story3_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇮🇹 Italy Passes 2027 Budget and Flatly Denies Sending Jets to Kyiv\n\nItaly's Chamber of Deputies passed the 2027 budget after Giorgia Meloni comfortably won a confidence vote. Meanwhile, Rome's defence ministry firmly rejected reports that twelve Eurofighter jets are destined for Ukraine. Italy wants the credit for helping Kyiv, provided no one asks for the itemised receipt.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Anadolu Ajansı, Reuters, Financial Times, Українська правда.\n\n#Italy #GiorgiaMeloni #Eurofighter #UkraineAid #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇮🇹 Italy Passes 2027 Budget and Flatly Denies Sending Jets to Kyiv\n\nItaly's Chamber of Deputies passed the 2027 budget after Giorgia Meloni comfortably won a confidence vote. Meanwhile, Rome's defence ministry firmly rejected reports that twelve Eurofighter jets are destined for Ukraine. Italy wants the credit for helping Kyiv, provided no one asks for the itemised receipt.\n\n🎧 Full episode: https://open.spotify.com/episode/1LcgJYS1PdkCP0fhmwW2Db\n\nAI-generated newscast about real news. Sources: Anadolu Ajansı, Reuters, Financial Times, Українська правда.",
+        "tiktok": "Italy passed its budget and firmly denied sending Eurofighter jets to Ukraine. Full episode: link in bio. AI-generated newscast about real news. Sources: Anadolu Ajansı, Reuters, Financial Times, Українська правда. #Italy #GiorgiaMeloni #Eurofighter #UkraineAid #EuroOnTheRocks",
+        "youtube_title": "Italy Passes 2027 Budget and Denies Sending Jets to Ukraine #Shorts",
+        "youtube_description": "Rome's lower house approved the 2027 budget following a confidence vote, while the defence ministry denied sending Eurofighters to Ukraine.\n\nFull episode: https://open.spotify.com/episode/1LcgJYS1PdkCP0fhmwW2Db\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Anadolu Ajansı, Reuters, Financial Times, Українська правда.\n\n#Shorts #Italy #GiorgiaMeloni #Eurofighter #UkraineAid"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-24T20:30:00+00:00"
+    }
+  ],
+  "files": {
+    "carousel_00_cover": "carousel_00_cover.png",
+    "carousel_01": "carousel_01_poland.png",
+    "card_1": "story1_card_vertical.png",
+    "quote_1": "story1_quote_square.png",
+    "headline_1": "story1_headline_square.png",
+    "carousel_02": "carousel_02_ireland.png",
+    "card_2": "story2_card_vertical.png",
+    "quote_2": "story2_quote_square.png",
+    "headline_2": "story2_headline_square.png",
+    "carousel_03": "carousel_03_italy.png",
+    "card_3": "story3_card_vertical.png",
+    "quote_3": "story3_quote_square.png",
+    "headline_3": "story3_headline_square.png",
+    "carousel_04": "carousel_04_markets.png",
+    "card_4": "story4_card_vertical.png",
+    "quote_4": "story4_quote_square.png",
+    "headline_4": "story4_headline_square.png",
+    "carousel_99_cta": "carousel_99_cta.png",
+    "reel_1": "story1_audiogram.mp4",
+    "reel_2": "story2_audiogram.mp4",
+    "reel_3": "story3_audiogram.mp4",
+    "headline_video_4": "story4_headline_video.mp4"
+  },
+  "hosted": true,
+  "drive_folder": "https://drive.google.com/drive/folders/1eElRdyd8BE8OBKGWLhq3WRnE8SxJ-DSB"
+}
