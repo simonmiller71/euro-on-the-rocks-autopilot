@@ -2,6 +2,18 @@
 
 Updated automatically after every run.
 
+## 2026-12-25 · One Object Over Finland
+
+Pack: https://drive.google.com/drive/folders/1G96ql8o2K4SaQsoUoJnZ9kh1oyNGxknl
+
+| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
+|---|---|---|---|---|---|
+| 2026-12-25T12:00 | reel_1 | pending | pending | pending | disabled |
+| 2026-12-25T13:45 | carousel | pending | pending | - | - |
+| 2026-12-25T15:00 | reel_2 | pending | pending | pending | disabled |
+| 2026-12-25T17:15 | headline_4 | pending | pending | pending | disabled |
+| 2026-12-25T20:30 | reel_3 | pending | pending | pending | disabled |
+
 ## 2026-12-24 · Eleven Keys, One Locked Door
 
 Pack: https://drive.google.com/drive/folders/1eElRdyd8BE8OBKGWLhq3WRnE8SxJ-DSB
@@ -73,15 +85,3 @@ Pack: https://drive.google.com/drive/folders/1BFk33AnPhAwEqoSS8BTc3159PKQjrAqV
 | 2026-12-19T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/DhInP-mzqr1/)) | done ([view](https://www.facebook.com/1186063210740733)) | done ([view](https://youtube.com/shorts/7dpJmuFz-zk)) | disabled |
 | 2026-12-19T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/DhI3StuPOK-/)) | done ([view](https://www.facebook.com/1715424313269888)) | done ([view](https://youtube.com/shorts/vCeAQPrQolo)) | disabled |
 | 2026-12-19T20:30 | reel_3 | done ([view](https://www.instagram.com/reel/DhJOOQghMPD/)) | done ([view](https://www.facebook.com/1752890829828714)) | done ([view](https://youtube.com/shorts/WkWuQYecm9Y)) | disabled |
-
-## 2026-12-18 · Four Chairs Stay Empty
-
-Pack: https://drive.google.com/drive/folders/18GyVBbPkxIJzwNPTMX0Y6_3bjiEFkyVb
-
-| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
-|---|---|---|---|---|---|
-| 2026-12-18T12:00 | reel_1 | held (fact-check unavailable) | held (fact-check unavailable) | held (fact-check unavailable) | disabled |
-| 2026-12-18T13:45 | carousel | held (fact-check unavailable) | held (fact-check unavailable) | - | - |
-| 2026-12-18T15:00 | reel_2 | held (fact-check unavailable) | held (fact-check unavailable) | held (fact-check unavailable) | disabled |
-| 2026-12-18T17:15 | quote_4 | held (fact-check unavailable) | held (fact-check unavailable) | skipped (video only) | disabled |
-| 2026-12-18T20:30 | reel_3 | held (fact-check unavailable) | held (fact-check unavailable) | held (fact-check unavailable) | disabled |
