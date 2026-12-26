@@ -12,7 +12,7 @@ Pack: https://drive.google.com/drive/folders/1OcEOcc2yHBE1LQsCE5oBXiOGll1mDk2R
 | 2026-12-26T13:45 | carousel | done ([view](https://www.instagram.com/p/DhafqWPJW3c/)) | done ([view](https://www.facebook.com/1537853982738883_122117563959562549)) | - | - |
 | 2026-12-26T15:00 | reel_2 | done: reel upload: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError" | done ([view](https://www.facebook.com/1066257023180680)) | done ([view](https://youtube.com/shorts/6db6kvBxAXs)) | disabled |
 | 2026-12-26T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/Dha40bpz_-D/)) | done ([view](https://www.facebook.com/1899758698011859)) | done ([view](https://youtube.com/shorts/SGjN8SOkYWE)) | disabled |
-| 2026-12-26T20:30 | reel_3 | pending | pending | pending | disabled |
+| 2026-12-26T20:30 | reel_3 | done ([view](https://www.instagram.com/reel/DhbPxCAul1z/)) | done ([view](https://www.facebook.com/2290323204885532)) | done ([view](https://youtube.com/shorts/N3K-YLsg-BM)) | disabled |
 
 ## 2026-12-25 · One Object Over Finland
 
