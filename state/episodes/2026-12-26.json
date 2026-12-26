@@ -1,0 +1,446 @@
+{
+  "day": "2026-12-26",
+  "title": "The Mayor, the Minister and the Bins",
+  "spotify_url": "https://open.spotify.com/episode/5tOe3t5D9o4rK3GUO3vKpk",
+  "plan_source": "gemini",
+  "factcheck_status": "ok",
+  "factcheck_problems": [],
+  "stories": [
+    {
+      "country": "Montenegro",
+      "flag": "🇲🇪",
+      "kicker": "MONTENEGRO",
+      "headline": "A Brussels pupil spends Christmas in detention over forty thousand euros",
+      "dek": "A Montenegrin court ordered up to thirty days detention for a transport minister and mayor in a corruption probe.",
+      "stats": [
+        {
+          "value": "30",
+          "label": "days detention"
+        },
+        {
+          "value": "40k",
+          "label": "euros in budget harm"
+        }
+      ],
+      "quote_sentences": [
+        9,
+        9
+      ],
+      "clip_sentences": [
+        9,
+        13
+      ],
+      "outlets": [
+        "European Western Balkans",
+        "Brussels Signal",
+        "EUalive",
+        "BGNES"
+      ],
+      "hashtags": [
+        "#Montenegro",
+        "#Podgorica",
+        "#Balkans"
+      ],
+      "blure": "Montenegro wants to join the European Union and is usually called the good pupil. This week, the good pupil was sent to the headmaster's office. A court ordered detention for the transport minister and the mayor of Pljevlja in a high-level corruption investigation.",
+      "blurb": "Montenegro wants to join the European Union and is usually called the good pupil. This week, the good pupil was sent to the headmaster's office. A court ordered detention for the transport minister and the mayor of Pljevlja in a high-level corruption investigation over sums that would barely buy a decent lunch in Brussels.",
+      "tiktok_line": "Montenegro's top pupil spends Christmas in detention over pocket change.",
+      "youtube_title": "Montenegrin Minister and Mayor Detained in Corruption Probe",
+      "id": 1,
+      "quote": "The sums would not buy a decent lunch in Brussels.",
+      "clip_text": "The sums would not buy a decent lunch in Brussels. Investigators suspect the mayor harmed the municipal budget by about forty thousand euros. Another part of the case concerns a suspected payment of five thousand euros from the Pljevlja budget to a company, allegedly on a false invoice for transport services. Five thousand euros. In Brussels that is a rounding error with catering.",
+      "press": {
+        "title": "Montenegrin minister Slaven Radunović resigns following arrest on corruption suspicions",
+        "outlet": "European Western Balkans",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcWs3V3RRUC0yWGluNVVKUDQ3YmU0ZlFYa3ZCdnFZVFQ3WlE5dG5mTkQ0UkZNSHJ5MFVkRHJIZnloWDJFY0FlbGFrTFV1RW9LM3ZwV3JWQXFfTk1NWUJwUU5Na3k4NE92bVpyXzZnaG16dVhjTWtPalctaVRKdVd5QlRsc0JuZnFFOFFtTzNhZ2x3c0c3aXhSMS1oYTBST05NUmdoMUVVVXNzV1IxY1VwLXJ6REU4V05JN1AxeV90NTlXZFVUSVJTRm1pRUl6TXc?oc=5",
+        "date": "2026-12-21"
+      }
+    },
+    {
+      "country": "Spain",
+      "flag": "🇪🇸",
+      "kicker": "SPAIN",
+      "headline": "Delivery riders walk out over twenty-six cents a kilometre",
+      "dek": "Spanish home delivery riders began a thirty-three-hour strike at midnight on Christmas Day.",
+      "stats": [
+        {
+          "value": "33",
+          "label": "hours strike"
+        },
+        {
+          "value": "0.26",
+          "label": "euros per km demanded"
+        }
+      ],
+      "quote_sentences": [
+        34,
+        34
+      ],
+      "clip_sentences": [
+        33,
+        35
+      ],
+      "outlets": [
+        "Euronews.com",
+        "Majorca Daily Bulletin",
+        "EU Today",
+        "International Business Times"
+      ],
+      "hashtags": [
+        "#Spain",
+        "#Glovo",
+        "#UberEats"
+      ],
+      "blurb": "Spain legislated, Europe legislated, and the man on the bicycle is still arguing about twenty-six cents. Riders for Glovo, Uber Eats and Just Eat walked out over the price of a kilometre in the sector's first nationwide strike.",
+      "tiktok_line": "Spain's delivery riders are striking for twenty-six cents a kilometre.",
+      "youtube_title": "Spanish Delivery Riders Launch Christmas Strike Over Rates",
+      "id": 2,
+      "quote": "Spain legislated, Europe legislated, and the man on the bicycle is still arguing about twenty six cents.",
+      "clip_text": "The unions say many companies still apply a collective agreement from two thousand and six, years after Spain passed its rider law and Brussels produced its platform work rules. Spain legislated, Europe legislated, and the man on the bicycle is still arguing about twenty six cents. A second thirty three hour stoppage is set from midnight on New Year's Day, so the platforms have a week to decide whether Christmas was a warning or a rehearsal.",
+      "press": {
+        "title": "Spain's food delivery strike hits Glovo, Uber Eats and Just Eat at Christmas, threatens New Year",
+        "outlet": "Euronews.com",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRVlJM0NiV29YLWFVWWxYTXZxZ2RrQmlyWU5XaUVuM2N6Qk82eGJPdTJqRHdncXEyN2NRaU5uR3dzSXpyb1RfWUg5R3IzT01GRDJXLVdJbWlQaThBZzNsNmtPNENTZXZURjFoNWV6N3J1Rjk4M05fOHBDME9PaXI2dTV5SUxRNm9sRzM1QVk1RVhMeEhjV1ljcnBxSVpUUVpRWm14Q1hGS2RGUllkX1FhWHZjQVNHOG9GNTdlcGlmbzV2ZXFB?oc=5",
+        "date": "2026-12-25"
+      }
+    },
+    {
+      "country": "France",
+      "flag": "🇫🇷",
+      "kicker": "FRANCE",
+      "headline": "Paris cancels the opera while regional trains grind to a halt",
+      "dek": "Paris Opera cancelled its Christmas performances due to a staff strike running until December 31.",
+      "stats": [
+        {
+          "value": "13",
+          "label": "trains cut Xmas Eve"
+        },
+        {
+          "value": "10",
+          "label": "trains cut Xmas Day"
+        }
+      ],
+      "quote_sentences": [
+        45,
+        45
+      ],
+      "clip_sentences": [
+        45,
+        47
+      ],
+      "outlets": [
+        "https://moto-perpetuo.com/",
+        "Sortir à Paris",
+        "BroadwayWorld",
+        "EarRelevant"
+      ],
+      "hashtags": [
+        "#France",
+        "#Paris",
+        "#ParisOpera"
+      ],
+      "blurb": "France is never knowingly outdone. The state can move a million people for Christmas but cannot guarantee a train to Nice or a seat at the opera on arrival.",
+      "tiktok_line": "Paris gets grandeur while regional trains get cancelled.",
+      "youtube_title": "Paris Opera Cancels Christmas Shows Amid Staff Strikes",
+      "id": 3,
+      "quote": "The state can move a million people for Christmas but cannot guarantee a train to Nice or a seat at the opera on arrival.",
+      "clip_text": "The state can move a million people for Christmas but cannot guarantee a train to Nice or a seat at the opera on arrival. Paris wants grandeur, the regions want trains that run, and the unions want paying. Now to Ukraine, and I will keep the jokes out of this part.",
+      "press": {
+        "title": "Paris Opera cancels Christmas Eve and Christmas Day performances amid staff strike",
+        "outlet": "EarRelevant",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd2xCUmozWDVRQWV0N01KY0MyVng4OHFDelRnTl9Td0tydExORURTRnhhX0psd1R2QzJXWFZILWF0NndwV053WkRTSkY1aUZUdWs4cnowMExDTldVeHJFZDlUYlIyOElSb2xUZkF4QnV5ZUE2dklrWnRiN2dSS3VUaDk0S1BBa1R4a1c1XzR5amdUZWNTbTV2aU5sRktESkZMcEcxTjdiRGZzV291RkllaEFuTnlDVHZrd2o0?oc=5",
+        "date": "2026-12-24"
+      }
+    },
+    {
+      "country": "Ukraine",
+      "flag": "🇺🇦",
+      "kicker": "UKRAINE",
+      "headline": "Missiles strike Kyiv hours after Christmas ceasefire expires",
+      "dek": "Russian ballistic missiles struck Kyiv shortly after a forty-eight-hour Christmas ceasefire expired.",
+      "stats": [
+        {
+          "value": "11",
+          "label": "people injured"
+        },
+        {
+          "value": "48",
+          "label": "hours ceasefire"
+        }
+      ],
+      "quote_sentences": [
+        55,
+        55
+      ],
+      "clip_sentences": [
+        54,
+        57
+      ],
+      "outlets": [
+        "AFP.com",
+        "The Guardian",
+        "BBC",
+        "Al Jazeera"
+      ],
+      "hashtags": [
+        "#Ukraine",
+        "#Kyiv",
+        "#Ceasefire"
+      ],
+      "blurb": "France, Germany, Italy, Poland and Britain joined the call for one continuous ceasefire. They asked, Moscow declined, and the missiles arrived on schedule.",
+      "tiktok_line": "Missiles hit Kyiv just hours after the Christmas ceasefire ended.",
+      "youtube_title": "Missiles Strike Kyiv as Christmas Ceasefire Expires",
+      "id": 4,
+      "quote": "They asked, Moscow declined, and the missiles arrived on schedule.",
+      "clip_text": "France, Germany, Italy, Poland and Britain had joined the call for one continuous ceasefire. They asked, Moscow declined, and the missiles arrived on schedule. The small states on the eastern edge have drawn their own conclusions and are spending accordingly. Up to seventy seven percent of aircraft over the Baltic states reportedly experienced GPS problems during December, with Lithuania and Estonia seeing the most disruption across four hundred and ten airspace segments.",
+      "press": {
+        "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+        "outlet": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR2xQVTF3aDJuR2VlOG1uLTdMNnEzTDFndG5sVTNaNWdJOXBiZ0k5RzNUdzB4ODZqRXdEa3FoSW1odUp2RFd4cVhSQVotU2szUnFCUzFnZzAtMHpPdmhFRE53MUxBamVST00wRDJYbUJEZlotcEkxQkM3NmRyZ3REN2Z5OTQ0cE5PODBYZkV3RXY4SHZEZzR2NEdkdGtBc0hUUmRz?oc=5",
+        "date": "2026-12-26"
+      }
+    }
+  ],
+  "clips": {
+    "1": {
+      "file": "story1_audiogram.mp4",
+      "start": 75.82,
+      "end": 101.26,
+      "seconds": 25.4,
+      "aligned": false
+    },
+    "2": {
+      "file": "story2_audiogram.mp4",
+      "start": 233.06,
+      "end": 264.08,
+      "seconds": 31.0,
+      "aligned": false
+    },
+    "3": {
+      "file": "story3_audiogram.mp4",
+      "start": 343.6,
+      "end": 364.25,
+      "seconds": 20.7,
+      "aligned": false
+    },
+    "headline_4": {
+      "file": "story4_headline_video.mp4",
+      "start": 409.04,
+      "end": 413.34,
+      "seconds": 4.3,
+      "aligned": false
+    }
+  },
+  "posts": [
+    {
+      "id": "reel_1",
+      "kind": "reel",
+      "story": 1,
+      "time": "09:00",
+      "assets": [
+        "story1_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇲🇪 A Brussels pupil spends Christmas in detention over forty thousand euros\n\nMontenegro wants to join the European Union and is usually called the good pupil. This week, the good pupil was sent to the headmaster's office. A court ordered detention for the transport minister and the mayor of Pljevlja in a high-level corruption investigation over sums that would barely buy a decent lunch in Brussels.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: European Western Balkans, Brussels Signal, EUalive, BGNES.\n\n#Montenegro #Podgorica #Balkans #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇲🇪 A Brussels pupil spends Christmas in detention over forty thousand euros\n\nMontenegro wants to join the European Union and is usually called the good pupil. This week, the good pupil was sent to the headmaster's office. A court ordered detention for the transport minister and the mayor of Pljevlja in a high-level corruption investigation over sums that would barely buy a decent lunch in Brussels.\n\n🎧 Full episode: https://open.spotify.com/episode/5tOe3t5D9o4rK3GUO3vKpk\n\nAI-generated newscast about real news. Sources: European Western Balkans, Brussels Signal, EUalive, BGNES.",
+        "tiktok": "Montenegro's top pupil spends Christmas in detention over pocket change. Full episode: link in bio. AI-generated newscast about real news. Sources: European Western Balkans, Brussels Signal, EUalive, BGNES. #Montenegro #Podgorica #Balkans #EuroOnTheRocks #Europe",
+        "youtube_title": "Montenegrin Minister and Mayor Detained in Corruption Probe #Shorts",
+        "youtube_description": "A Montenegrin court ordered up to thirty days detention for a transport minister and mayor in a corruption probe.\n\nFull episode: https://open.spotify.com/episode/5tOe3t5D9o4rK3GUO3vKpk\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: European Western Balkans, Brussels Signal, EUalive, BGNES.\n\n#Shorts #Montenegro #Podgorica #Balkans #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-26T12:00:00+00:00"
+    },
+    {
+      "id": "carousel",
+      "kind": "carousel",
+      "story": null,
+      "time": "10:45",
+      "assets": [
+        "carousel_00_cover.png",
+        "carousel_01_montenegro.png",
+        "carousel_02_spain.png",
+        "carousel_03_france.png",
+        "carousel_04_ukraine.png",
+        "carousel_99_cta.png"
+      ],
+      "caption": {
+        "instagram": "Europe spent the holidays with strikes, arrests and missed trains. ⬅️ Swipe for today in Europe.\n\n1. 🇲🇪 A Brussels pupil spends Christmas in detention over forty thousand euros\n2. 🇪🇸 Delivery riders walk out over twenty-six cents a kilometre\n3. 🇫🇷 Paris cancels the opera while regional trains grind to a halt\n4. 🇺🇦 Missiles strike Kyiv hours after Christmas ceasefire expires\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: AFP.com, Al Jazeera, BBC, BGNES, BroadwayWorld, Brussels Signal, EU Today, EUalive, EarRelevant, Euronews.com, European Western Balkans, International Business Times, Majorca Daily Bulletin, Sortir à Paris, The Guardian, https://moto-perpetuo.com/.\n\n#Montenegro #Podgorica #Spain #Glovo #France #Paris #Ukraine #Kyiv #EuroOnTheRocks #Europe",
+        "facebook": "The Mayor, the Minister and the Bins: Montenegro arrests. Spain strikes. Paris cancels. Kyiv waits.\n\n🇲🇪 A Montenegrin court ordered up to thirty days detention for a transport minister and mayor in a corruption probe.\n🇪🇸 Spanish home delivery riders began a thirty-three-hour strike at midnight on Christmas Day.\n🇫🇷 Paris Opera cancelled its Christmas performances due to a staff strike running until December 31.\n🇺🇦 Russian ballistic missiles struck Kyiv shortly after a forty-eight-hour Christmas ceasefire expired.\n\n🎧 Listen: https://open.spotify.com/episode/5tOe3t5D9o4rK3GUO3vKpk\n\nAI-generated newscast about real news. Sources: AFP.com, Al Jazeera, BBC, BGNES, BroadwayWorld, Brussels Signal, EU Today, EUalive, EarRelevant, Euronews.com, European Western Balkans, International Business Times, Majorca Daily Bulletin, Sortir à Paris, The Guardian, https://moto-perpetuo.com/."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-26T13:45:00+00:00"
+    },
+    {
+      "id": "reel_2",
+      "kind": "reel",
+      "story": 2,
+      "time": "12:00",
+      "assets": [
+        "story2_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇪🇸 Delivery riders walk out over twenty-six cents a kilometre\n\nSpain legislated, Europe legislated, and the man on the bicycle is still arguing about twenty-six cents. Riders for Glovo, Uber Eats and Just Eat walked out over the price of a kilometre in the sector's first nationwide strike.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Euronews.com, Majorca Daily Bulletin, EU Today, International Business Times.\n\n#Spain #Glovo #UberEats #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇪🇸 Delivery riders walk out over twenty-six cents a kilometre\n\nSpain legislated, Europe legislated, and the man on the bicycle is still arguing about twenty-six cents. Riders for Glovo, Uber Eats and Just Eat walked out over the price of a kilometre in the sector's first nationwide strike.\n\n🎧 Full episode: https://open.spotify.com/episode/5tOe3t5D9o4rK3GUO3vKpk\n\nAI-generated newscast about real news. Sources: Euronews.com, Majorca Daily Bulletin, EU Today, International Business Times.",
+        "tiktok": "Spain's delivery riders are striking for twenty-six cents a kilometre. Full episode: link in bio. AI-generated newscast about real news. Sources: Euronews.com, Majorca Daily Bulletin, EU Today, International Business Times. #Spain #Glovo #UberEats #EuroOnTheRocks #Europe",
+        "youtube_title": "Spanish Delivery Riders Launch Christmas Strike Over Rates #Shorts",
+        "youtube_description": "Spanish home delivery riders began a thirty-three-hour strike at midnight on Christmas Day.\n\nFull episode: https://open.spotify.com/episode/5tOe3t5D9o4rK3GUO3vKpk\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Euronews.com, Majorca Daily Bulletin, EU Today, International Business Times.\n\n#Shorts #Spain #Glovo #UberEats #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-26T15:00:00+00:00"
+    },
+    {
+      "id": "headline_4",
+      "kind": "video",
+      "story": 4,
+      "time": "14:15",
+      "assets": [
+        "story4_headline_video.mp4"
+      ],
+      "caption": {
+        "instagram": "🇺🇦 Missiles hit Kyiv just hours after the Christmas ceasefire ended.\n\nRussian ballistic missiles struck Kyiv shortly after a forty-eight-hour Christmas ceasefire expired.\n\n🎧 Full episode on Spotify, link in bio.\n\nHeadline: The Guardian. AI-generated newscast about real news. Sources: AFP.com, The Guardian, BBC, Al Jazeera.\n\n#Ukraine #Kyiv #Ceasefire #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇺🇦 Missiles hit Kyiv just hours after the Christmas ceasefire ended.\n\n“Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says” (The Guardian): https://news.google.com/rss/articles/CBMiowFBVV95cUxNR2xQVTF3aDJuR2VlOG1uLTdMNnEzTDFndG5sVTNaNWdJOXBiZ0k5RzNUdzB4ODZqRXdEa3FoSW1odUp2RFd4cVhSQVotU2szUnFCUzFnZzAtMHpPdmhFRE53MUxBamVST00wRDJYbUJEZlotcEkxQkM3NmRyZ3REN2Z5OTQ0cE5PODBYZkV3RXY4SHZEZzR2NEdkdGtBc0hUUmRz?oc=5\n\nRussian ballistic missiles struck Kyiv shortly after a forty-eight-hour Christmas ceasefire expired.\n\n🎧 https://open.spotify.com/episode/5tOe3t5D9o4rK3GUO3vKpk\n\nAI-generated newscast about real news. Sources: AFP.com, The Guardian, BBC, Al Jazeera.",
+        "tiktok": "Missiles hit Kyiv just hours after the Christmas ceasefire ended. Headline: The Guardian. Full episode: link in bio. AI-generated newscast about real news. Sources: AFP.com, The Guardian, BBC, Al Jazeera. #Ukraine #Kyiv #Ceasefire #EuroOnTheRocks #Europe",
+        "youtube_title": "Missiles hit Kyiv just hours after the Christmas ceasefire ended. #Shorts",
+        "youtube_description": "Russian ballistic missiles struck Kyiv shortly after a forty-eight-hour Christmas ceasefire expired.\n\nHeadline shown: “Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says” (The Guardian) https://news.google.com/rss/articles/CBMiowFBVV95cUxNR2xQVTF3aDJuR2VlOG1uLTdMNnEzTDFndG5sVTNaNWdJOXBiZ0k5RzNUdzB4ODZqRXdEa3FoSW1odUp2RFd4cVhSQVotU2szUnFCUzFnZzAtMHpPdmhFRE53MUxBamVST00wRDJYbUJEZlotcEkxQkM3NmRyZ3REN2Z5OTQ0cE5PODBYZkV3RXY4SHZEZzR2NEdkdGtBc0hUUmRz?oc=5\n\nFull episode: https://open.spotify.com/episode/5tOe3t5D9o4rK3GUO3vKpk\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: AFP.com, The Guardian, BBC, Al Jazeera.\n\n#Shorts #Ukraine #Kyiv #Ceasefire #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-26T17:15:00+00:00"
+    },
+    {
+      "id": "reel_3",
+      "kind": "reel",
+      "story": 3,
+      "time": "17:30",
+      "assets": [
+        "story3_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇫🇷 Paris cancels the opera while regional trains grind to a halt\n\nFrance is never knowingly outdone. The state can move a million people for Christmas but cannot guarantee a train to Nice or a seat at the opera on arrival.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: https://moto-perpetuo.com/, Sortir à Paris, BroadwayWorld, EarRelevant.\n\n#France #Paris #ParisOpera #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇫🇷 Paris cancels the opera while regional trains grind to a halt\n\nFrance is never knowingly outdone. The state can move a million people for Christmas but cannot guarantee a train to Nice or a seat at the opera on arrival.\n\n🎧 Full episode: https://open.spotify.com/episode/5tOe3t5D9o4rK3GUO3vKpk\n\nAI-generated newscast about real news. Sources: https://moto-perpetuo.com/, Sortir à Paris, BroadwayWorld, EarRelevant.",
+        "tiktok": "Paris gets grandeur while regional trains get cancelled. Full episode: link in bio. AI-generated newscast about real news. Sources: https://moto-perpetuo.com/, Sortir à Paris, BroadwayWorld, EarRelevant. #France #Paris #ParisOpera #EuroOnTheRocks #Europe",
+        "youtube_title": "Paris Opera Cancels Christmas Shows Amid Staff Strikes #Shorts",
+        "youtube_description": "Paris Opera cancelled its Christmas performances due to a staff strike running until December 31.\n\nFull episode: https://open.spotify.com/episode/5tOe3t5D9o4rK3GUO3vKpk\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: https://moto-perpetuo.com/, Sortir à Paris, BroadwayWorld, EarRelevant.\n\n#Shorts #France #Paris #ParisOpera #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-26T20:30:00+00:00"
+    }
+  ],
+  "files": {
+    "carousel_00_cover": "carousel_00_cover.png",
+    "carousel_01": "carousel_01_montenegro.png",
+    "card_1": "story1_card_vertical.png",
+    "quote_1": "story1_quote_square.png",
+    "headline_1": "story1_headline_square.png",
+    "carousel_02": "carousel_02_spain.png",
+    "card_2": "story2_card_vertical.png",
+    "quote_2": "story2_quote_square.png",
+    "headline_2": "story2_headline_square.png",
+    "carousel_03": "carousel_03_france.png",
+    "card_3": "story3_card_vertical.png",
+    "quote_3": "story3_quote_square.png",
+    "headline_3": "story3_headline_square.png",
+    "carousel_04": "carousel_04_ukraine.png",
+    "card_4": "story4_card_vertical.png",
+    "quote_4": "story4_quote_square.png",
+    "headline_4": "story4_headline_square.png",
+    "carousel_99_cta": "carousel_99_cta.png",
+    "reel_1": "story1_audiogram.mp4",
+    "reel_2": "story2_audiogram.mp4",
+    "reel_3": "story3_audiogram.mp4",
+    "headline_video_4": "story4_headline_video.mp4"
+  },
+  "hosted": true,
+  "drive_folder": "https://drive.google.com/drive/folders/1OcEOcc2yHBE1LQsCE5oBXiOGll1mDk2R"
+}
