@@ -335,7 +335,7 @@
       "platforms": {
         "instagram": {
           "status": "error",
-          "attempts": 1,
+          "attempts": 2,
           "error": "reel upload: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
         },
         "facebook": {
