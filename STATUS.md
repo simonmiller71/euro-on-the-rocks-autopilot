@@ -10,7 +10,7 @@ Pack: https://drive.google.com/drive/folders/1OcEOcc2yHBE1LQsCE5oBXiOGll1mDk2R
 |---|---|---|---|---|---|
 | 2026-12-26T12:00 | reel_1 | done ([view](https://www.instagram.com/reel/DhaTk8HRB8q/)) | done ([view](https://www.facebook.com/30877599321826747)) | done ([view](https://youtube.com/shorts/_O8jX9jpxIs)) | disabled |
 | 2026-12-26T13:45 | carousel | done ([view](https://www.instagram.com/p/DhafqWPJW3c/)) | done ([view](https://www.facebook.com/1537853982738883_122117563959562549)) | - | - |
-| 2026-12-26T15:00 | reel_2 | error: reel upload: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError" | done ([view](https://www.facebook.com/1066257023180680)) | done ([view](https://youtube.com/shorts/6db6kvBxAXs)) | disabled |
+| 2026-12-26T15:00 | reel_2 | done: reel upload: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError" | done ([view](https://www.facebook.com/1066257023180680)) | done ([view](https://youtube.com/shorts/6db6kvBxAXs)) | disabled |
 | 2026-12-26T17:15 | headline_4 | pending | pending | pending | disabled |
 | 2026-12-26T20:30 | reel_3 | pending | pending | pending | disabled |
 
