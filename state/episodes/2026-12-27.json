@@ -1,0 +1,401 @@
+{
+  "day": "2026-12-27",
+  "title": "Two and a Half Minutes Over Poland",
+  "spotify_url": "https://open.spotify.com/episode/1eFmOrkEcYQnexfue3WpTx",
+  "plan_source": "gemini",
+  "factcheck_status": "ok",
+  "factcheck_problems": [],
+  "stories": [
+    {
+      "country": "Poland",
+      "flag": "🇵🇱",
+      "kicker": "POLAND",
+      "headline": "Russian Drone Down in Polish Farmland Leaves Warsaw Explaining Airspace Gaps",
+      "dek": "A Russian unmanned aircraft crashed in eastern Poland after a brief two-minute airspace breach near Mietkie Kolonia.",
+      "stats": [],
+      "quote_sentences": [
+        3,
+        3
+      ],
+      "clip_sentences": [
+        7,
+        9
+      ],
+      "outlets": [],
+      "hashtags": [
+        "#Poland",
+        "#NATO",
+        "#Security",
+        "#Europe"
+      ],
+      "blurb": "A Russian drone spent two and a half minutes over Poland before coming down in farmland near the Ukrainian border. Warsaw suspects Ukrainian electronic jamming knocked it off course, leaving NATO territory without injuries or damage. It is about the least dramatic explanation available for having foreign hardware resting in your fields.",
+      "tiktok_line": "A Russian drone spent two minutes over Poland and landed in farmland.",
+      "youtube_title": "A Russian Drone Lands in Poland | Euro on the Rocks",
+      "id": 1,
+      "quote": "Start in Poland, because Warsaw had the sort of Saturday no defence ministry puts on a Christmas card.",
+      "clip_text": "The awkward news is that a member state of the alliance spent its Saturday evening explaining why foreign hardware was resting in its farmland. Warsaw says everything points to Ukrainian electronic jamming having disrupted the drone and pushed it off course. That may well be true, and it is certainly the least dramatic explanation available.",
+      "press": {
+        "title": "Did a Russian drone crash in Poland? Yes, near Hrubieszów; no one was hurt, Polish officials say",
+        "outlet": "Nacionale",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVnVKcFA1YmV2R2dOak5oQlQzSnlkSS1waTE0UXhNeTZHUG5LVUpxRU9KOV93ZFBqZUZVVmg3RzZIWm5CSnRtaER5Tjk2SFAwMDg3aEVMRjl5bk56ZzdtMFRkSGhrVjdNVVRkZGM3RDZDX3Y3ZmpmSEY5VjM4eElJNVFReWZFVmJZMkVoSzhRRjZMYW1QcGFvM1hpcVFIdWo4Wm9qcjZZQUJHcVE?oc=5",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "country": "Portugal",
+      "flag": "🇵🇹",
+      "kicker": "PORTUGAL",
+      "headline": "Portuguese Airport Strikes Protect Holiday Routes to Everywhere Except Spain",
+      "dek": "Ryanair ground staff launched a 48-hour strike across Portugal, with government-mandated minimum services excluding all flights to neighboring Spain.",
+      "stats": [],
+      "quote_sentences": [
+        36,
+        36
+      ],
+      "clip_sentences": [
+        34,
+        37
+      ],
+      "outlets": [],
+      "hashtags": [
+        "#Portugal",
+        "#Ryanair",
+        "#Strikes",
+        "#Aviation"
+      ],
+      "blurb": "Ground handling staff at Portuguese airports kicked off a 48-hour holiday strike over pay and working conditions. Lisbon protected eighty-six minimum service flights to keep islands and capitals connected, but left out routes to Spain entirely. Two countries share an entire peninsula, but stranded cousins will have to figure it out themselves.",
+      "tiktok_line": "Portugal's strike rescue list protected flights to everywhere except Spain.",
+      "youtube_title": "Portugal Strikes Spare Everyone Except Spain | Euro on the Rocks",
+      "id": 2,
+      "quote": "Two neighbouring countries, sharing a peninsula, a holiday season, and presumably a great many stranded cousins, and the official rescue list simply leaves Spain off.",
+      "clip_text": "The protected lists include no route to Spain at all. Think about that for a moment. Two neighbouring countries, sharing a peninsula, a holiday season, and presumably a great many stranded cousins, and the official rescue list simply leaves Spain off. Portugal is protecting Madeira links and selected mainland routes because Portugal answers to Portuguese voters, Portuguese islanders, and Portuguese unions.",
+      "press": {
+        "title": "Ryanair ground handling workers in Portugal begin two-day strike",
+        "outlet": "Portugal Resident",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOXA5ajRpendSQ1dNOGpJemd6VnI1emJlX0pfekhVU2V1anc3YTY0cG01NDFYMWtHRkl2bFR1WEhmUmVGeTJzNDN6emNWeE9kUmdCTmhmNUl1Z1ZQT0dzckpVR0k3czdnTEtER01BM0pMdkE2VHRIVGZzbEhYNjIxU3VrcDRCRUdhTjZjcnp2eGRpRTFVaTl3aUtvYTFBeVE?oc=5",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "country": "Albania",
+      "flag": "🇦🇱",
+      "kicker": "ALBANIA",
+      "headline": "Albanian Parliament Votes to Replace Jailed Mayors Without Revoking Their Pay",
+      "dek": "Lawmakers approved legal changes with 84 votes allowing detained mayors to be replaced in practice while keeping their salary.",
+      "stats": [
+        {
+          "value": "84",
+          "label": "votes in parliament"
+        }
+      ],
+      "quote_sentences": [
+        50,
+        50
+      ],
+      "clip_sentences": [
+        56,
+        58
+      ],
+      "outlets": [
+        "Koha Jone",
+        "Shekulli"
+      ],
+      "hashtags": [
+        "#Albania",
+        "#Tirana",
+        "#Balkans",
+        "#Politics"
+      ],
+      "blurb": "Albanian lawmakers passed legal amendments with 84 votes allowing mayors who are unable to serve, including those under arrest, to be replaced in practice. Tirana's detained mayor Erion Veliaj will keep his salary and mandate while someone else governs the capital. Outside parliament, anti-government demonstrations have quietly passed their two-hundredth day.",
+      "tiktok_line": "Albania passed a law letting jailed mayors keep their salary while replaced.",
+      "youtube_title": "Albania Votes to Replace Jailed Mayors | Euro on the Rocks",
+      "id": 3,
+      "quote": "Albania, which wants a seat at the European table, spent the week showing why the seating plan takes so long.",
+      "clip_text": "The government says a capital city needs a functioning mayor. And outside, the anti government protests reached their two hundred and ninth consecutive day on Christmas Day, with a New Year Eve rally now called in Tirana. Albania wants accession talks to move, the opposition wants Rama gone, the mayor wants his office back, and the protesters want a country that answers them.",
+      "press": {
+        "title": "Parliament approves with 84 votes in favor the law affecting Erion Veliaj. What happens to the Municipality of Tirana",
+        "outlet": "Koha Jone",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZjdkYWoyWmVMZG5TaXJxVk5rUnRTQks4dG9aanRHSGJIOXA5RW9kTnJZRGQ3MDhYWjMzSGVKejlCQzBkdEoyel9sdWRIbEtkQ3FibTV3eVItRnp2Sm1vN3Zlc0JfSk1WX3lCSENLclNhQzdJa1NBMmROZ1Z4VU5FS2dPcDIzUWZ1cDVVQXZNcWNnRTlzZDVvVFJEaw?oc=5",
+        "date": "2026-12-22"
+      }
+    },
+    {
+      "country": "Spain",
+      "flag": "🇪🇸",
+      "kicker": "SPAIN",
+      "headline": "Delivery Riders End Christmas Strike in Spain and Immediately Schedule New Year",
+      "dek": "Food delivery couriers staged a nationwide walkout over pay and conditions, scheduling a second strike round for New Year's Day.",
+      "stats": [],
+      "quote_sentences": [
+        48,
+        49
+      ],
+      "clip_sentences": [
+        47,
+        49
+      ],
+      "outlets": [],
+      "hashtags": [
+        "#Spain",
+        "#GigEconomy",
+        "#LaborStrike",
+        "#DeliveryRiders"
+      ],
+      "blurb": "Couriers for Glovo, Uber Eats, and Just Eat concluded a thirty-three-hour Christmas strike across Spain with high turnout in Catalonia and Almeria. Riders are pushing for standardized kilometer pay and hazard bonuses, with a second walkout planned for New Year's Day. Even as Brussels passes platform directives, the rider's paycheck still depends entirely on local rules.",
+      "tiktok_line": "Delivery riders struck on Christmas and booked New Year for round two.",
+      "youtube_title": "Spanish Delivery Couriers Strike on Christmas | Euro on the Rocks",
+      "id": 4,
+      "quote": "The directive travelled. The pay packet stayed home.",
+      "clip_text": "Brussels wrote a platform work directive and the deadline for member states to put it into national law expired on the second of December, yet pay for a rider in Seville still depends on Spanish rules, Spanish unions, and Spanish subcontractors. The directive travelled. The pay packet stayed home.",
+      "press": {
+        "title": "Spain’s Christmas Delivery Strike Tests Europe’s New Platform Work Rules",
+        "outlet": "EU Today",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYV9mSkFmMEhnN1A0VFhvVmdSTnpOZmNjLTloSDNxUTNSdEJEVF9mYXlaOWw0V1JKQzhmR1F2RFUzdkl5bmlQWmJGMjRJdDZwWmFLSnBrbVNTbkQ5Wk8ycVNhUXd6ZjlBcmI0SXg1dXN3UmRxTTNNclhJU0FOa01sZw?oc=5",
+        "date": "2026-12-25"
+      }
+    }
+  ],
+  "clips": {
+    "1": {
+      "file": "story1_audiogram.mp4",
+      "start": 54.39,
+      "end": 75.75,
+      "seconds": 21.4,
+      "aligned": false
+    },
+    "2": {
+      "file": "story2_audiogram.mp4",
+      "start": 233.64,
+      "end": 257.3,
+      "seconds": 23.7,
+      "aligned": false
+    },
+    "3": {
+      "file": "story3_audiogram.mp4",
+      "start": 404.85,
+      "end": 429.28,
+      "seconds": 24.4,
+      "aligned": false
+    },
+    "headline_4": {
+      "file": "story4_headline_video.mp4",
+      "start": 352.76,
+      "end": 356.12,
+      "seconds": 3.4,
+      "aligned": false
+    }
+  },
+  "posts": [
+    {
+      "id": "reel_1",
+      "kind": "reel",
+      "story": 1,
+      "time": "09:00",
+      "assets": [
+        "story1_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇵🇱 Russian Drone Down in Polish Farmland Leaves Warsaw Explaining Airspace Gaps\n\nA Russian drone spent two and a half minutes over Poland before coming down in farmland near the Ukrainian border. Warsaw suspects Ukrainian electronic jamming knocked it off course, leaving NATO territory without injuries or damage. It is about the least dramatic explanation available for having foreign hardware resting in your fields.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news.\n\n#Poland #NATO #Security #Europe #EuroOnTheRocks #EuropeNews #EUpolitics",
+        "facebook": "🇵🇱 Russian Drone Down in Polish Farmland Leaves Warsaw Explaining Airspace Gaps\n\nA Russian drone spent two and a half minutes over Poland before coming down in farmland near the Ukrainian border. Warsaw suspects Ukrainian electronic jamming knocked it off course, leaving NATO territory without injuries or damage. It is about the least dramatic explanation available for having foreign hardware resting in your fields.\n\n🎧 Full episode: https://open.spotify.com/episode/1eFmOrkEcYQnexfue3WpTx\n\nAI-generated newscast about real news.",
+        "tiktok": "A Russian drone spent two minutes over Poland and landed in farmland. Full episode: link in bio. AI-generated newscast about real news. #Poland #NATO #Security #Europe #EuroOnTheRocks",
+        "youtube_title": "A Russian Drone Lands in Poland | Euro on the Rocks #Shorts",
+        "youtube_description": "A Russian unmanned aircraft crashed in eastern Poland after a brief two-minute airspace breach near Mietkie Kolonia.\n\nFull episode: https://open.spotify.com/episode/1eFmOrkEcYQnexfue3WpTx\n\nEuro on the Rocks is an AI-generated daily newscast about real European news.\n\n#Shorts #Poland #NATO #Security #Europe"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-27T12:00:00+00:00"
+    },
+    {
+      "id": "carousel",
+      "kind": "carousel",
+      "story": null,
+      "time": "10:45",
+      "assets": [
+        "carousel_00_cover.png",
+        "carousel_01_poland.png",
+        "carousel_02_portugal.png",
+        "carousel_03_albania.png",
+        "carousel_04_spain.png",
+        "carousel_99_cta.png"
+      ],
+      "caption": {
+        "instagram": "From airspace scares to airport strikes, here is what Europe woke up to. ⬅️ Swipe for today in Europe.\n\n1. 🇵🇱 Russian Drone Down in Polish Farmland Leaves Warsaw Explaining Airspace Gaps\n2. 🇵🇹 Portuguese Airport Strikes Protect Holiday Routes to Everywhere Except Spain\n3. 🇦🇱 Albanian Parliament Votes to Replace Jailed Mayors Without Revoking Their Pay\n4. 🇪🇸 Delivery Riders End Christmas Strike in Spain and Immediately Schedule New Year\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Koha Jone, Shekulli.\n\n#Poland #NATO #Portugal #Ryanair #Albania #Tirana #Spain #GigEconomy #EuroOnTheRocks #Europe",
+        "facebook": "Two and a Half Minutes Over Poland: Drones over Poland. Holiday airport walkouts. Europe never sleeps.\n\n🇵🇱 A Russian unmanned aircraft crashed in eastern Poland after a brief two-minute airspace breach near Mietkie Kolonia.\n🇵🇹 Ryanair ground staff launched a 48-hour strike across Portugal, with government-mandated minimum services excluding all flights to neighboring Spain.\n🇦🇱 Lawmakers approved legal changes with 84 votes allowing detained mayors to be replaced in practice while keeping their salary.\n🇪🇸 Food delivery couriers staged a nationwide walkout over pay and conditions, scheduling a second strike round for New Year's Day.\n\n🎧 Listen: https://open.spotify.com/episode/1eFmOrkEcYQnexfue3WpTx\n\nAI-generated newscast about real news. Sources: Koha Jone, Shekulli."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-27T13:45:00+00:00"
+    },
+    {
+      "id": "reel_2",
+      "kind": "reel",
+      "story": 2,
+      "time": "12:00",
+      "assets": [
+        "story2_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇵🇹 Portuguese Airport Strikes Protect Holiday Routes to Everywhere Except Spain\n\nGround handling staff at Portuguese airports kicked off a 48-hour holiday strike over pay and working conditions. Lisbon protected eighty-six minimum service flights to keep islands and capitals connected, but left out routes to Spain entirely. Two countries share an entire peninsula, but stranded cousins will have to figure it out themselves.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news.\n\n#Portugal #Ryanair #Strikes #Aviation #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇵🇹 Portuguese Airport Strikes Protect Holiday Routes to Everywhere Except Spain\n\nGround handling staff at Portuguese airports kicked off a 48-hour holiday strike over pay and working conditions. Lisbon protected eighty-six minimum service flights to keep islands and capitals connected, but left out routes to Spain entirely. Two countries share an entire peninsula, but stranded cousins will have to figure it out themselves.\n\n🎧 Full episode: https://open.spotify.com/episode/1eFmOrkEcYQnexfue3WpTx\n\nAI-generated newscast about real news.",
+        "tiktok": "Portugal's strike rescue list protected flights to everywhere except Spain. Full episode: link in bio. AI-generated newscast about real news. #Portugal #Ryanair #Strikes #Aviation #EuroOnTheRocks",
+        "youtube_title": "Portugal Strikes Spare Everyone Except Spain | Euro on the Rocks #Shorts",
+        "youtube_description": "Ryanair ground staff launched a 48-hour strike across Portugal, with government-mandated minimum services excluding all flights to neighboring Spain.\n\nFull episode: https://open.spotify.com/episode/1eFmOrkEcYQnexfue3WpTx\n\nEuro on the Rocks is an AI-generated daily newscast about real European news.\n\n#Shorts #Portugal #Ryanair #Strikes #Aviation"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-27T15:00:00+00:00"
+    },
+    {
+      "id": "headline_4",
+      "kind": "video",
+      "story": 4,
+      "time": "14:15",
+      "assets": [
+        "story4_headline_video.mp4"
+      ],
+      "caption": {
+        "instagram": "🇪🇸 Delivery riders struck on Christmas and booked New Year for round two.\n\nFood delivery couriers staged a nationwide walkout over pay and conditions, scheduling a second strike round for New Year's Day.\n\n🎧 Full episode on Spotify, link in bio.\n\nHeadline: EU Today. AI-generated newscast about real news.\n\n#Spain #GigEconomy #LaborStrike #DeliveryRiders #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇪🇸 Delivery riders struck on Christmas and booked New Year for round two.\n\n“Spain’s Christmas Delivery Strike Tests Europe’s New Platform Work Rules” (EU Today): https://news.google.com/rss/articles/CBMigAFBVV95cUxOYV9mSkFmMEhnN1A0VFhvVmdSTnpOZmNjLTloSDNxUTNSdEJEVF9mYXlaOWw0V1JKQzhmR1F2RFUzdkl5bmlQWmJGMjRJdDZwWmFLSnBrbVNTbkQ5Wk8ycVNhUXd6ZjlBcmI0SXg1dXN3UmRxTTNNclhJU0FOa01sZw?oc=5\n\nFood delivery couriers staged a nationwide walkout over pay and conditions, scheduling a second strike round for New Year's Day.\n\n🎧 https://open.spotify.com/episode/1eFmOrkEcYQnexfue3WpTx\n\nAI-generated newscast about real news.",
+        "tiktok": "Delivery riders struck on Christmas and booked New Year for round two. Headline: EU Today. Full episode: link in bio. AI-generated newscast about real news. #Spain #GigEconomy #LaborStrike #DeliveryRiders #EuroOnTheRocks",
+        "youtube_title": "Delivery riders struck on Christmas and booked New Year for round two. #Shorts",
+        "youtube_description": "Food delivery couriers staged a nationwide walkout over pay and conditions, scheduling a second strike round for New Year's Day.\n\nHeadline shown: “Spain’s Christmas Delivery Strike Tests Europe’s New Platform Work Rules” (EU Today) https://news.google.com/rss/articles/CBMigAFBVV95cUxOYV9mSkFmMEhnN1A0VFhvVmdSTnpOZmNjLTloSDNxUTNSdEJEVF9mYXlaOWw0V1JKQzhmR1F2RFUzdkl5bmlQWmJGMjRJdDZwWmFLSnBrbVNTbkQ5Wk8ycVNhUXd6ZjlBcmI0SXg1dXN3UmRxTTNNclhJU0FOa01sZw?oc=5\n\nFull episode: https://open.spotify.com/episode/1eFmOrkEcYQnexfue3WpTx\n\nEuro on the Rocks is an AI-generated daily newscast about real European news.\n\n#Shorts #Spain #GigEconomy #LaborStrike #DeliveryRiders"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-27T17:15:00+00:00"
+    },
+    {
+      "id": "reel_3",
+      "kind": "reel",
+      "story": 3,
+      "time": "17:30",
+      "assets": [
+        "story3_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇦🇱 Albanian Parliament Votes to Replace Jailed Mayors Without Revoking Their Pay\n\nAlbanian lawmakers passed legal amendments with 84 votes allowing mayors who are unable to serve, including those under arrest, to be replaced in practice. Tirana's detained mayor Erion Veliaj will keep his salary and mandate while someone else governs the capital. Outside parliament, anti-government demonstrations have quietly passed their two-hundredth day.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Koha Jone, Shekulli.\n\n#Albania #Tirana #Balkans #Politics #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇦🇱 Albanian Parliament Votes to Replace Jailed Mayors Without Revoking Their Pay\n\nAlbanian lawmakers passed legal amendments with 84 votes allowing mayors who are unable to serve, including those under arrest, to be replaced in practice. Tirana's detained mayor Erion Veliaj will keep his salary and mandate while someone else governs the capital. Outside parliament, anti-government demonstrations have quietly passed their two-hundredth day.\n\n🎧 Full episode: https://open.spotify.com/episode/1eFmOrkEcYQnexfue3WpTx\n\nAI-generated newscast about real news. Sources: Koha Jone, Shekulli.",
+        "tiktok": "Albania passed a law letting jailed mayors keep their salary while replaced. Full episode: link in bio. AI-generated newscast about real news. Sources: Koha Jone, Shekulli. #Albania #Tirana #Balkans #Politics #EuroOnTheRocks",
+        "youtube_title": "Albania Votes to Replace Jailed Mayors | Euro on the Rocks #Shorts",
+        "youtube_description": "Lawmakers approved legal changes with 84 votes allowing detained mayors to be replaced in practice while keeping their salary.\n\nFull episode: https://open.spotify.com/episode/1eFmOrkEcYQnexfue3WpTx\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Koha Jone, Shekulli.\n\n#Shorts #Albania #Tirana #Balkans #Politics"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-27T20:30:00+00:00"
+    }
+  ],
+  "files": {
+    "carousel_00_cover": "carousel_00_cover.png",
+    "carousel_01": "carousel_01_poland.png",
+    "card_1": "story1_card_vertical.png",
+    "quote_1": "story1_quote_square.png",
+    "headline_1": "story1_headline_square.png",
+    "carousel_02": "carousel_02_portugal.png",
+    "card_2": "story2_card_vertical.png",
+    "quote_2": "story2_quote_square.png",
+    "headline_2": "story2_headline_square.png",
+    "carousel_03": "carousel_03_albania.png",
+    "card_3": "story3_card_vertical.png",
+    "quote_3": "story3_quote_square.png",
+    "headline_3": "story3_headline_square.png",
+    "carousel_04": "carousel_04_spain.png",
+    "card_4": "story4_card_vertical.png",
+    "quote_4": "story4_quote_square.png",
+    "headline_4": "story4_headline_square.png",
+    "carousel_99_cta": "carousel_99_cta.png",
+    "reel_1": "story1_audiogram.mp4",
+    "reel_2": "story2_audiogram.mp4",
+    "reel_3": "story3_audiogram.mp4",
+    "headline_video_4": "story4_headline_video.mp4"
+  },
+  "hosted": true,
+  "drive_folder": "https://drive.google.com/drive/folders/1vVvfgBAuYxufAQmWTPgfxntFMTlHr1Jz"
+}

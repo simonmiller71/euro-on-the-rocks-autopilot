@@ -2,6 +2,18 @@
 
 Updated automatically after every run.
 
+## 2026-12-27 · Two and a Half Minutes Over Poland
+
+Pack: https://drive.google.com/drive/folders/1vVvfgBAuYxufAQmWTPgfxntFMTlHr1Jz
+
+| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
+|---|---|---|---|---|---|
+| 2026-12-27T12:00 | reel_1 | pending | pending | pending | disabled |
+| 2026-12-27T13:45 | carousel | pending | pending | - | - |
+| 2026-12-27T15:00 | reel_2 | pending | pending | pending | disabled |
+| 2026-12-27T17:15 | headline_4 | pending | pending | pending | disabled |
+| 2026-12-27T20:30 | reel_3 | pending | pending | pending | disabled |
+
 ## 2026-12-26 · The Mayor, the Minister and the Bins
 
 Pack: https://drive.google.com/drive/folders/1OcEOcc2yHBE1LQsCE5oBXiOGll1mDk2R
@@ -73,15 +85,3 @@ Pack: https://drive.google.com/drive/folders/1HkD-wO0p189tQxWwu001VUypndgzetGH
 | 2026-12-21T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/DhNwKGWiuNa/)) | done ([view](https://www.facebook.com/1853791162533315)) | done ([view](https://youtube.com/shorts/rU9EXR6-ZOg)) | disabled |
 | 2026-12-21T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/DhN_hBott8i/)) | done ([view](https://www.facebook.com/1881547299665032)) | done ([view](https://youtube.com/shorts/cebfxxjW334)) | disabled |
 | 2026-12-21T20:30 | reel_3 | done ([view](https://www.instagram.com/reel/DhOWbVahRae/)) | done ([view](https://www.facebook.com/1489820562575402)) | done ([view](https://youtube.com/shorts/EBTZQlPcKc8)) | disabled |
-
-## 2026-12-20 · Almost One Policeman Per Protester
-
-Pack: https://drive.google.com/drive/folders/1K3MhnC0i6JPatlx2Zy8tbVWNgHMaGXbU
-
-| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
-|---|---|---|---|---|---|
-| 2026-12-20T12:00 | reel_1 | done ([view](https://www.instagram.com/reel/DhK2vGFxFtr/)) | done ([view](https://www.facebook.com/3018785405164400)) | done ([view](https://youtube.com/shorts/fjAwDZiqRgk)) | disabled |
-| 2026-12-20T13:45 | carousel | done ([view](https://www.instagram.com/p/DhLDoKgIGZD/)) | done ([view](https://www.facebook.com/1537853982738883_122115505743562549)) | - | - |
-| 2026-12-20T15:00 | reel_2 | done: reel upload: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError" | done ([view](https://www.facebook.com/1492362496295949)) | done ([view](https://youtube.com/shorts/wEFMa-l3bjc)) | disabled |
-| 2026-12-20T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/DhLczBkueSc/)) | done ([view](https://www.facebook.com/1537161991662799)) | done ([view](https://youtube.com/shorts/FzhuP4-cTKU)) | disabled |
-| 2026-12-20T20:30 | reel_3 | done ([view](https://www.instagram.com/reel/DhLxbtTsi49/)) | done ([view](https://www.facebook.com/1460925505764907)) | done ([view](https://youtube.com/shorts/45zn_VAlYzU)) | disabled |
