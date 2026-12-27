@@ -11,7 +11,7 @@ Pack: https://drive.google.com/drive/folders/1vVvfgBAuYxufAQmWTPgfxntFMTlHr1Jz
 | 2026-12-27T12:00 | reel_1 | done ([view](https://www.instagram.com/reel/Dhc6Dq1hjNo/)) | done ([view](https://www.facebook.com/1033895505906619)) | done ([view](https://youtube.com/shorts/E4qZ0baueT0)) | disabled |
 | 2026-12-27T13:45 | carousel | done ([view](https://www.instagram.com/p/DhdFjTSjRa6/)) | done ([view](https://www.facebook.com/1537853982738883_122117962347562549)) | - | - |
 | 2026-12-27T15:00 | reel_2 | done: reel upload: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError" | done ([view](https://www.facebook.com/1845832479967254)) | done ([view](https://youtube.com/shorts/49vJCCeIRSA)) | disabled |
-| 2026-12-27T17:15 | headline_4 | pending | pending | pending | disabled |
+| 2026-12-27T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/DhdcxU7hGkQ/)) | done ([view](https://www.facebook.com/1643132200417726)) | done ([view](https://youtube.com/shorts/HEBxddG4y-M)) | disabled |
 | 2026-12-27T20:30 | reel_3 | pending | pending | pending | disabled |
 
 ## 2026-12-26 · The Mayor, the Minister and the Bins
