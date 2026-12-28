@@ -1,0 +1,441 @@
+{
+  "day": "2026-12-28",
+  "title": "Eighty Four Percent of a Third",
+  "spotify_url": "https://open.spotify.com/episode/2k4oqBAVaXAN6W8G6EiSly",
+  "plan_source": "gemini",
+  "factcheck_status": "ok",
+  "factcheck_problems": [],
+  "stories": [
+    {
+      "country": "Finland",
+      "flag": "🇫🇮",
+      "kicker": "FINLAND",
+      "headline": "Finland confirms mystery object downed by Hornet was Russian cruise missile",
+      "dek": "Police confirmed the object shot down over central Finland on December 23 was a Russian Kh-101 cruise missile.",
+      "stats": [],
+      "quote_sentences": [
+        41,
+        41
+      ],
+      "clip_sentences": [
+        38,
+        41
+      ],
+      "outlets": [
+        "BBC",
+        "Sky News",
+        "AFP.com",
+        "The Telegraph"
+      ],
+      "hashtags": [
+        "#Finland",
+        "#Russia",
+        "#NATO",
+        "#Defense",
+        "#Aviation"
+      ],
+      "blurb": "Finnish police confirmed that the object brought down by an F/A-18 Hornet over central Finland was a Russian Kh-101 cruise missile. Investigators are still examining its payload and intended path, while Helsinki balances suspected territorial violations against negligent navigation. Finland shot first and is now reading the serial numbers.",
+      "tiktok_line": "Finland shot down a Russian cruise missile and is reading the receipts.",
+      "youtube_title": "Finland Identifies Russian Kh-101 Missile Shot Down by Hornet",
+      "id": 1,
+      "quote": "Finland shot first, investigated second, and is now reading the electronics like a receipt.",
+      "clip_text": "The Border Guard is examining a suspected territorial violation. The National Bureau of Investigation is examining suspected aggravated endangerment through negligence. President Alexander Stubb has said there are no grounds so far to assume a deliberate act, and the defence minister has raised Russian error while ruling nothing out. Finland shot first, investigated second, and is now reading the electronics like a receipt.",
+      "press": {
+        "title": "Nato vows to boost defences after Russian missile shot down over Finland",
+        "outlet": "The Telegraph",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNEJOU0pQR0tXNEg0VHRUMGpGSFRlaWJrS0pzeXBNdFNnNEF4TUZuUzJBX0FjVTdkWm1PUXVQaGxiSjdTQ2FoeG5XQzJxWkpJOVdSdWlDaVVXZ29VOVpFd2ZTX0xBa3VLTlFxVk43Ujk1UXZXUkZCcWdmd3dQSDhrYzFDRzE1QTNFYWRzN3RDcDdGQlIwai1GVmhWWEpscTNNVi0tM0t0OEVCUQ?oc=5",
+        "date": "2026-12-25"
+      }
+    },
+    {
+      "country": "Serbia",
+      "flag": "🇷🇸",
+      "kicker": "SERBIA",
+      "headline": "Chemistry professor wins eighty-five percent of a third of Serbia",
+      "dek": "Student-backed Radomir Saicic won the presidency outright as a ruling-party boycott sank turnout to 33 percent.",
+      "stats": [
+        {
+          "value": "84.75%",
+          "label": "vote share for Saicic"
+        },
+        {
+          "value": "33%",
+          "label": "voter turnout"
+        }
+      ],
+      "quote_sentences": [
+        13,
+        13
+      ],
+      "clip_sentences": [
+        12,
+        16
+      ],
+      "outlets": [
+        "The Guardian",
+        "BBC",
+        "France 24",
+        "The New Union Post"
+      ],
+      "hashtags": [
+        "#Serbia",
+        "#Belgrade",
+        "#Elections",
+        "#Balkans"
+      ],
+      "blurb": "Radomir Saicic, a chemistry professor backed by the student movement, won nearly 85 percent of the vote in Serbia's presidential race. The catch is that turnout hovered at just 33 percent after Aleksandar Vucic's party boycotted the ballot. It is an outright victory on paper, and an open argument for the winter.",
+      "tiktok_line": "Winning 85% of an election sounds great until you check the turnout.",
+      "youtube_title": "Serbia's Boycotted Landslide: Saicic Wins 85% of a Third",
+      "id": 2,
+      "quote": "So Saicic has eighty five percent of a third of Serbia.",
+      "clip_text": "This time Vucic's party fielded nobody and told supporters to stay home, saying its members face persecution. So Saicic has eighty five percent of a third of Serbia. That is still a win, and October showed the students could beat Vucic when everybody showed up. But the boycott gives the old camp its winter line. Two thirds did not choose this president.",
+      "press": {
+        "title": "Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+        "outlet": "France 24",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdW42bHVTQ3ppVjBKbVA1WEtpVGxWYkU5QkVPS09ZM09qT05kUS0teVN1U2YySEVXakdMeWNPR29YbkM4VkZFa0dRVHk3QkpPUHJ2cWFWZmdaQXBpNktGZVF6bkROT1U5Zk16VFY0bWV5UzViV2Z4dWVsVldXVS1sTkwyMnotS2pmR2lGTzMwU18zT016Q0VfTkRDemNZU0d1dDJKc2c3Q0szM1dCX3hXc0dpWGxyc3k4UjFYNm5ERXRIX21uTkJ3QWRua3FOYkJfWmc?oc=5",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "country": "Portugal",
+      "flag": "🇵🇹",
+      "kicker": "PORTUGAL",
+      "headline": "Holiday getaway meets walkout as airport strikes hit Portugal",
+      "dek": "Ground handlers staged a nationwide strike while easyJet canceled 175 flights ahead of cabin crew walkouts.",
+      "stats": [
+        {
+          "value": "90%",
+          "label": "handler strike turnout"
+        },
+        {
+          "value": "175",
+          "label": "easyJet flights canceled"
+        }
+      ],
+      "quote_sentences": [
+        62,
+        63
+      ],
+      "clip_sentences": [
+        60,
+        63
+      ],
+      "outlets": [
+        "Air Journal",
+        "Aviation Nepal",
+        "Travel Tourister"
+      ],
+      "hashtags": [
+        "#Portugal",
+        "#Ryanair",
+        "#easyJet",
+        "#TravelAlert",
+        "#Aviation"
+      ],
+      "blurb": "Mainland Portuguese airports faced major disruption as Ryanair and Groundlink handlers struck over pay, with minimum service rules shielding island links. With easyJet cabin crew walking out next, 175 flights have already vanished from departure boards. Holiday travelers are getting a sharp lesson in geography.",
+      "tiktok_line": "Holiday travel in Portugal just ran straight into airport walkouts.",
+      "youtube_title": "Airport Strikes Ground Portugal's Holiday Travel Rush",
+      "id": 3,
+      "quote": "Lisbon protects Madeira because islands cannot drive home. The passenger learns geography the hard way.",
+      "clip_text": "The union says Ryanair would not go above two percent pay, against estimated inflation of three point two percent. Then easyJet cabin crew strike from the thirtieth of December to the third of January, and easyJet has already cancelled one hundred and seventy five flights in Portugal. Lisbon protects Madeira because islands cannot drive home. The passenger learns geography the hard way.",
+      "press": {
+        "title": "Strikes in Portugal: 175 easyJet flights already cancelled for New Year’s Eve; Ryanair affected from 27 December",
+        "outlet": "Air Journal",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQejgzYUV5U2ZENnFxUEdPTzE2U1h0QXlrYVBVX0tqOURLZkY0MFI4UzJndHA0WlVseWRWTjgwdzkxeU9vdVVjODk4aXFWNEF4U2VvSXdoNmQwN3FLankxdE1SXzlRUk9PM1AyU2EwaFFBaGhHSjV1akZiWTRWX20yT0tMTkxvbGU1NWU4WVR5QUxKN2xtSlZZSzJNc01Fa0o2ZnBFWFgyTEVWRlc5bUZBUU5iNjQyN2RYYXJXcm9GalFKNmhjbVJ3V2hLZ3VuV2pCOXNDd2V5Y19OcGk3TVlMUnJ4ckljUkpmZ0poYXdXYnpERUJLdFE?oc=5",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "country": "Montenegro",
+      "flag": "🇲🇪",
+      "kicker": "MONTENEGRO",
+      "headline": "Ministerial arrests freeze parliament and put Montenegro's budget on hold",
+      "dek": "Montenegro's parliament halted sittings following the arrests of a transport minister and a mayor.",
+      "stats": [
+        {
+          "value": "47/81",
+          "label": "majority coalition seats"
+        },
+        {
+          "value": "9",
+          "label": "seats held by Mandic's party"
+        }
+      ],
+      "quote_sentences": [
+        30,
+        30
+      ],
+      "clip_sentences": [
+        27,
+        30
+      ],
+      "outlets": [
+        "Balkan Insight",
+        "SeeNews",
+        "vijesti.me",
+        "CdM"
+      ],
+      "hashtags": [
+        "#Montenegro",
+        "#Podgorica",
+        "#Balkans",
+        "#Politics"
+      ],
+      "blurb": "Montenegro's parliament came to an abrupt halt just before voting on next year's budget after special prosecutors arrested two senior ruling-bloc figures. The majority holds 47 seats out of 81, but nine belong to the speaker's party. Remove those, and the governing coalition becomes a dinner party with ambitions.",
+      "tiktok_line": "Montenegro's government just lost its majority arithmetic over corruption arrests.",
+      "youtube_title": "Montenegro's Government Frozen After High-Profile Arrests",
+      "id": 4,
+      "quote": "Take those away and the government has thirty eight, which is not a majority, it is a dinner party with ambitions.",
+      "clip_text": "Notice the arithmetic, because small countries live and die by it. The governing majority has forty seven seats in an eighty one seat parliament. Mandic's party holds nine. Take those away and the government has thirty eight, which is not a majority, it is a dinner party with ambitions.",
+      "press": {
+        "title": "Montenegro Transport Minister and Mayor Arrested in Corruption Probe",
+        "outlet": "Balkan Insight",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1Fic0RMWUFubnNWbUdVejFBRFdKR1l0amxvcXpteFdISkEzeHcxVlJZOWVJU2FUSmk1NjUxTkw4OFo3TWN3T3U4bXZtc1V0U3NrSjg2NTFzWVUtRXo5Z1hIVko5UTgxdXExbUh6d09fanc1SDNsSXc2VElic0hzVlh2dUFTYmZmTUtSbEtTbzVYYXRFMEFkZXBVa2Q5M3B1eGhJNHU0WDJSejBUR2c?oc=5",
+        "date": "2026-12-23"
+      }
+    }
+  ],
+  "clips": {
+    "1": {
+      "file": "story1_audiogram.mp4",
+      "start": 258.67,
+      "end": 284.47,
+      "seconds": 25.8,
+      "aligned": false
+    },
+    "2": {
+      "file": "story2_audiogram.mp4",
+      "start": 85.82,
+      "end": 111.62,
+      "seconds": 25.8,
+      "aligned": false
+    },
+    "3": {
+      "file": "story3_audiogram.mp4",
+      "start": 403.58,
+      "end": 428.98,
+      "seconds": 25.4,
+      "aligned": false
+    },
+    "headline_4": {
+      "file": "story4_headline_video.mp4",
+      "start": 191.47,
+      "end": 200.27,
+      "seconds": 8.8,
+      "aligned": false
+    }
+  },
+  "posts": [
+    {
+      "id": "reel_1",
+      "kind": "reel",
+      "story": 1,
+      "time": "09:00",
+      "assets": [
+        "story1_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇫🇮 Finland confirms mystery object downed by Hornet was Russian cruise missile\n\nFinnish police confirmed that the object brought down by an F/A-18 Hornet over central Finland was a Russian Kh-101 cruise missile. Investigators are still examining its payload and intended path, while Helsinki balances suspected territorial violations against negligent navigation. Finland shot first and is now reading the serial numbers.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: BBC, Sky News, AFP.com, The Telegraph.\n\n#Finland #Russia #NATO #Defense #Aviation #EuroOnTheRocks #Europe #EuropeNews",
+        "facebook": "🇫🇮 Finland confirms mystery object downed by Hornet was Russian cruise missile\n\nFinnish police confirmed that the object brought down by an F/A-18 Hornet over central Finland was a Russian Kh-101 cruise missile. Investigators are still examining its payload and intended path, while Helsinki balances suspected territorial violations against negligent navigation. Finland shot first and is now reading the serial numbers.\n\n🎧 Full episode: https://open.spotify.com/episode/2k4oqBAVaXAN6W8G6EiSly\n\nAI-generated newscast about real news. Sources: BBC, Sky News, AFP.com, The Telegraph.",
+        "tiktok": "Finland shot down a Russian cruise missile and is reading the receipts. Full episode: link in bio. AI-generated newscast about real news. Sources: BBC, Sky News, AFP.com, The Telegraph. #Finland #Russia #NATO #Defense #Aviation",
+        "youtube_title": "Finland Identifies Russian Kh-101 Missile Shot Down by Hornet #Shorts",
+        "youtube_description": "Police confirmed the object shot down over central Finland on December 23 was a Russian Kh-101 cruise missile.\n\nFull episode: https://open.spotify.com/episode/2k4oqBAVaXAN6W8G6EiSly\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: BBC, Sky News, AFP.com, The Telegraph.\n\n#Shorts #Finland #Russia #NATO #Defense"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-28T12:00:00+00:00"
+    },
+    {
+      "id": "carousel",
+      "kind": "carousel",
+      "story": null,
+      "time": "10:45",
+      "assets": [
+        "carousel_00_cover.png",
+        "carousel_01_finland.png",
+        "carousel_02_serbia.png",
+        "carousel_03_portugal.png",
+        "carousel_04_montenegro.png",
+        "carousel_99_cta.png"
+      ],
+      "caption": {
+        "instagram": "From Russian cruise missiles to holiday airport walkouts, Europe's cracks are doing the talking. ⬅️ Swipe for today in Europe.\n\n1. 🇫🇮 Finland confirms mystery object downed by Hornet was Russian cruise missile\n2. 🇷🇸 Chemistry professor wins eighty-five percent of a third of Serbia\n3. 🇵🇹 Holiday getaway meets walkout as airport strikes hit Portugal\n4. 🇲🇪 Ministerial arrests freeze parliament and put Montenegro's budget on hold\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: AFP.com, Air Journal, Aviation Nepal, BBC, Balkan Insight, CdM, France 24, SeeNews, Sky News, The Guardian, The New Union Post, The Telegraph, Travel Tourister, vijesti.me.\n\n#Finland #Russia #Serbia #Belgrade #Portugal #Ryanair #Montenegro #Podgorica #EuroOnTheRocks #Europe",
+        "facebook": "Eighty Four Percent of a Third: Missiles in Finland. Boycotts in Serbia. Holiday airport chaos.\n\n🇫🇮 Police confirmed the object shot down over central Finland on December 23 was a Russian Kh-101 cruise missile.\n🇷🇸 Student-backed Radomir Saicic won the presidency outright as a ruling-party boycott sank turnout to 33 percent.\n🇵🇹 Ground handlers staged a nationwide strike while easyJet canceled 175 flights ahead of cabin crew walkouts.\n🇲🇪 Montenegro's parliament halted sittings following the arrests of a transport minister and a mayor.\n\n🎧 Listen: https://open.spotify.com/episode/2k4oqBAVaXAN6W8G6EiSly\n\nAI-generated newscast about real news. Sources: AFP.com, Air Journal, Aviation Nepal, BBC, Balkan Insight, CdM, France 24, SeeNews, Sky News, The Guardian, The New Union Post, The Telegraph, Travel Tourister, vijesti.me."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-28T13:45:00+00:00"
+    },
+    {
+      "id": "reel_2",
+      "kind": "reel",
+      "story": 2,
+      "time": "12:00",
+      "assets": [
+        "story2_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇷🇸 Chemistry professor wins eighty-five percent of a third of Serbia\n\nRadomir Saicic, a chemistry professor backed by the student movement, won nearly 85 percent of the vote in Serbia's presidential race. The catch is that turnout hovered at just 33 percent after Aleksandar Vucic's party boycotted the ballot. It is an outright victory on paper, and an open argument for the winter.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: The Guardian, BBC, France 24, The New Union Post.\n\n#Serbia #Belgrade #Elections #Balkans #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇷🇸 Chemistry professor wins eighty-five percent of a third of Serbia\n\nRadomir Saicic, a chemistry professor backed by the student movement, won nearly 85 percent of the vote in Serbia's presidential race. The catch is that turnout hovered at just 33 percent after Aleksandar Vucic's party boycotted the ballot. It is an outright victory on paper, and an open argument for the winter.\n\n🎧 Full episode: https://open.spotify.com/episode/2k4oqBAVaXAN6W8G6EiSly\n\nAI-generated newscast about real news. Sources: The Guardian, BBC, France 24, The New Union Post.",
+        "tiktok": "Winning 85% of an election sounds great until you check the turnout. Full episode: link in bio. AI-generated newscast about real news. Sources: The Guardian, BBC, France 24, The New Union Post. #Serbia #Belgrade #Elections #Balkans #EuroOnTheRocks",
+        "youtube_title": "Serbia's Boycotted Landslide: Saicic Wins 85% of a Third #Shorts",
+        "youtube_description": "Student-backed Radomir Saicic won the presidency outright as a ruling-party boycott sank turnout to 33 percent.\n\nFull episode: https://open.spotify.com/episode/2k4oqBAVaXAN6W8G6EiSly\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: The Guardian, BBC, France 24, The New Union Post.\n\n#Shorts #Serbia #Belgrade #Elections #Balkans"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-28T15:00:00+00:00"
+    },
+    {
+      "id": "headline_4",
+      "kind": "video",
+      "story": 4,
+      "time": "14:15",
+      "assets": [
+        "story4_headline_video.mp4"
+      ],
+      "caption": {
+        "instagram": "🇲🇪 Montenegro's government just lost its majority arithmetic over corruption arrests.\n\nMontenegro's parliament halted sittings following the arrests of a transport minister and a mayor.\n\n🎧 Full episode on Spotify, link in bio.\n\nHeadline: Balkan Insight. AI-generated newscast about real news. Sources: Balkan Insight, SeeNews, vijesti.me, CdM.\n\n#Montenegro #Podgorica #Balkans #Politics #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇲🇪 Montenegro's government just lost its majority arithmetic over corruption arrests.\n\n“Montenegro Transport Minister and Mayor Arrested in Corruption Probe” (Balkan Insight): https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1Fic0RMWUFubnNWbUdVejFBRFdKR1l0amxvcXpteFdISkEzeHcxVlJZOWVJU2FUSmk1NjUxTkw4OFo3TWN3T3U4bXZtc1V0U3NrSjg2NTFzWVUtRXo5Z1hIVko5UTgxdXExbUh6d09fanc1SDNsSXc2VElic0hzVlh2dUFTYmZmTUtSbEtTbzVYYXRFMEFkZXBVa2Q5M3B1eGhJNHU0WDJSejBUR2c?oc=5\n\nMontenegro's parliament halted sittings following the arrests of a transport minister and a mayor.\n\n🎧 https://open.spotify.com/episode/2k4oqBAVaXAN6W8G6EiSly\n\nAI-generated newscast about real news. Sources: Balkan Insight, SeeNews, vijesti.me, CdM.",
+        "tiktok": "Montenegro's government just lost its majority arithmetic over corruption arrests. Headline: Balkan Insight. Full episode: link in bio. AI-generated newscast about real news. Sources: Balkan Insight, SeeNews, vijesti.me, CdM. #Montenegro #Podgorica #Balkans #Politics #EuroOnTheRocks",
+        "youtube_title": "Montenegro's government just lost its majority arithmetic over corruption arrests. #Shorts",
+        "youtube_description": "Montenegro's parliament halted sittings following the arrests of a transport minister and a mayor.\n\nHeadline shown: “Montenegro Transport Minister and Mayor Arrested in Corruption Probe” (Balkan Insight) https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1Fic0RMWUFubnNWbUdVejFBRFdKR1l0amxvcXpteFdISkEzeHcxVlJZOWVJU2FUSmk1NjUxTkw4OFo3TWN3T3U4bXZtc1V0U3NrSjg2NTFzWVUtRXo5Z1hIVko5UTgxdXExbUh6d09fanc1SDNsSXc2VElic0hzVlh2dUFTYmZmTUtSbEtTbzVYYXRFMEFkZXBVa2Q5M3B1eGhJNHU0WDJSejBUR2c?oc=5\n\nFull episode: https://open.spotify.com/episode/2k4oqBAVaXAN6W8G6EiSly\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Balkan Insight, SeeNews, vijesti.me, CdM.\n\n#Shorts #Montenegro #Podgorica #Balkans #Politics"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-28T17:15:00+00:00"
+    },
+    {
+      "id": "reel_3",
+      "kind": "reel",
+      "story": 3,
+      "time": "17:30",
+      "assets": [
+        "story3_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇵🇹 Holiday getaway meets walkout as airport strikes hit Portugal\n\nMainland Portuguese airports faced major disruption as Ryanair and Groundlink handlers struck over pay, with minimum service rules shielding island links. With easyJet cabin crew walking out next, 175 flights have already vanished from departure boards. Holiday travelers are getting a sharp lesson in geography.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Air Journal, Aviation Nepal, Travel Tourister.\n\n#Portugal #Ryanair #easyJet #TravelAlert #Aviation #EuroOnTheRocks #Europe #EuropeNews",
+        "facebook": "🇵🇹 Holiday getaway meets walkout as airport strikes hit Portugal\n\nMainland Portuguese airports faced major disruption as Ryanair and Groundlink handlers struck over pay, with minimum service rules shielding island links. With easyJet cabin crew walking out next, 175 flights have already vanished from departure boards. Holiday travelers are getting a sharp lesson in geography.\n\n🎧 Full episode: https://open.spotify.com/episode/2k4oqBAVaXAN6W8G6EiSly\n\nAI-generated newscast about real news. Sources: Air Journal, Aviation Nepal, Travel Tourister.",
+        "tiktok": "Holiday travel in Portugal just ran straight into airport walkouts. Full episode: link in bio. AI-generated newscast about real news. Sources: Air Journal, Aviation Nepal, Travel Tourister. #Portugal #Ryanair #easyJet #TravelAlert #Aviation",
+        "youtube_title": "Airport Strikes Ground Portugal's Holiday Travel Rush #Shorts",
+        "youtube_description": "Ground handlers staged a nationwide strike while easyJet canceled 175 flights ahead of cabin crew walkouts.\n\nFull episode: https://open.spotify.com/episode/2k4oqBAVaXAN6W8G6EiSly\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Air Journal, Aviation Nepal, Travel Tourister.\n\n#Shorts #Portugal #Ryanair #easyJet #TravelAlert"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-28T20:30:00+00:00"
+    }
+  ],
+  "files": {
+    "carousel_00_cover": "carousel_00_cover.png",
+    "carousel_01": "carousel_01_finland.png",
+    "card_1": "story1_card_vertical.png",
+    "quote_1": "story1_quote_square.png",
+    "headline_1": "story1_headline_square.png",
+    "carousel_02": "carousel_02_serbia.png",
+    "card_2": "story2_card_vertical.png",
+    "quote_2": "story2_quote_square.png",
+    "headline_2": "story2_headline_square.png",
+    "carousel_03": "carousel_03_portugal.png",
+    "card_3": "story3_card_vertical.png",
+    "quote_3": "story3_quote_square.png",
+    "headline_3": "story3_headline_square.png",
+    "carousel_04": "carousel_04_montenegro.png",
+    "card_4": "story4_card_vertical.png",
+    "quote_4": "story4_quote_square.png",
+    "headline_4": "story4_headline_square.png",
+    "carousel_99_cta": "carousel_99_cta.png",
+    "reel_1": "story1_audiogram.mp4",
+    "reel_2": "story2_audiogram.mp4",
+    "reel_3": "story3_audiogram.mp4",
+    "headline_video_4": "story4_headline_video.mp4"
+  },
+  "hosted": true,
+  "drive_folder": "https://drive.google.com/drive/folders/1GwQqLtyXWO0KZoZPaqn9fmNvbAai7oFB"
+}

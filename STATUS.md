@@ -2,6 +2,18 @@
 
 Updated automatically after every run.
 
+## 2026-12-28 · Eighty Four Percent of a Third
+
+Pack: https://drive.google.com/drive/folders/1GwQqLtyXWO0KZoZPaqn9fmNvbAai7oFB
+
+| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
+|---|---|---|---|---|---|
+| 2026-12-28T12:00 | reel_1 | pending | pending | pending | disabled |
+| 2026-12-28T13:45 | carousel | pending | pending | - | - |
+| 2026-12-28T15:00 | reel_2 | pending | pending | pending | disabled |
+| 2026-12-28T17:15 | headline_4 | pending | pending | pending | disabled |
+| 2026-12-28T20:30 | reel_3 | pending | pending | pending | disabled |
+
 ## 2026-12-27 · Two and a Half Minutes Over Poland
 
 Pack: https://drive.google.com/drive/folders/1vVvfgBAuYxufAQmWTPgfxntFMTlHr1Jz
@@ -73,15 +85,3 @@ Pack: https://drive.google.com/drive/folders/1Q_GB_2CtzlE3f5KyMlIT2o4_JDu80zUh
 | 2026-12-22T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/DhQXHFpwkSO/)) | done ([view](https://www.facebook.com/3510061089173380)) | done ([view](https://youtube.com/shorts/YdH2z22ZbZo)) | disabled |
 | 2026-12-22T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/DhQk2RUzQNy/)) | done ([view](https://www.facebook.com/1057641616614655)) | done ([view](https://youtube.com/shorts/8vRnU-EKR14)) | disabled |
 | 2026-12-22T20:30 | reel_3 | done: reel upload: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError" | done ([view](https://www.facebook.com/1874441877206816)) | done ([view](https://youtube.com/shorts/9As8fkOcU5M)) | disabled |
-
-## 2026-12-21 · The Overnight Deal Nobody Saw
-
-Pack: https://drive.google.com/drive/folders/1HkD-wO0p189tQxWwu001VUypndgzetGH
-
-| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
-|---|---|---|---|---|---|
-| 2026-12-21T12:00 | reel_1 | done ([view](https://www.instagram.com/reel/DhNbi4qOkw4/)) | done ([view](https://www.facebook.com/2287997021761375)) | done ([view](https://youtube.com/shorts/5RwcXLD11zY)) | disabled |
-| 2026-12-21T13:45 | carousel | done ([view](https://www.instagram.com/p/DhNpaXvGI00/)) | done ([view](https://www.facebook.com/1537853982738883_122115863049562549)) | - | - |
-| 2026-12-21T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/DhNwKGWiuNa/)) | done ([view](https://www.facebook.com/1853791162533315)) | done ([view](https://youtube.com/shorts/rU9EXR6-ZOg)) | disabled |
-| 2026-12-21T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/DhN_hBott8i/)) | done ([view](https://www.facebook.com/1881547299665032)) | done ([view](https://youtube.com/shorts/cebfxxjW334)) | disabled |
-| 2026-12-21T20:30 | reel_3 | done ([view](https://www.instagram.com/reel/DhOWbVahRae/)) | done ([view](https://www.facebook.com/1489820562575402)) | done ([view](https://youtube.com/shorts/EBTZQlPcKc8)) | disabled |
