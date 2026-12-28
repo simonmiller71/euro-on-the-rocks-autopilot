@@ -12,7 +12,7 @@ Pack: https://drive.google.com/drive/folders/1GwQqLtyXWO0KZoZPaqn9fmNvbAai7oFB
 | 2026-12-28T13:45 | carousel | done ([view](https://www.instagram.com/p/DhfpMGVIKFZ/)) | done ([view](https://www.facebook.com/1537853982738883_122118319251562549)) | - | - |
 | 2026-12-28T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/DhfyUcsM_SK/)) | done ([view](https://www.facebook.com/1042926752225878)) | done ([view](https://youtube.com/shorts/7Jm1nlxFvH8)) | disabled |
 | 2026-12-28T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/DhgCboQoOkX/)) | done ([view](https://www.facebook.com/2842870529441109)) | done ([view](https://youtube.com/shorts/cOw3As2Xh-c)) | disabled |
-| 2026-12-28T20:30 | reel_3 | pending | pending | pending | disabled |
+| 2026-12-28T20:30 | reel_3 | done ([view](https://www.instagram.com/reel/DhgZVY1IMsX/)) | done ([view](https://www.facebook.com/2372246693629540)) | done ([view](https://youtube.com/shorts/wOYJpqyMWz4)) | disabled |
 
 ## 2026-12-27 · Two and a Half Minutes Over Poland
 
