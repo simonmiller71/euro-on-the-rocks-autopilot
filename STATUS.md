@@ -8,7 +8,7 @@ Pack: https://drive.google.com/drive/folders/1GwQqLtyXWO0KZoZPaqn9fmNvbAai7oFB
 
 | Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
 |---|---|---|---|---|---|
-| 2026-12-28T12:00 | reel_1 | pending | pending | pending | disabled |
+| 2026-12-28T12:00 | reel_1 | done ([view](https://www.instagram.com/reel/DhfdtIXiNG8/)) | done ([view](https://www.facebook.com/1834370221181044)) | done ([view](https://youtube.com/shorts/cUmIRDyJX9I)) | disabled |
 | 2026-12-28T13:45 | carousel | pending | pending | - | - |
 | 2026-12-28T15:00 | reel_2 | pending | pending | pending | disabled |
 | 2026-12-28T17:15 | headline_4 | pending | pending | pending | disabled |
