@@ -9,7 +9,7 @@ Pack: https://drive.google.com/drive/folders/1mqxmtZEConHUe1Xc1fJ5tJJF3fGWJ8Xe
 | Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
 |---|---|---|---|---|---|
 | 2026-12-30T12:00 | reel_1 | done ([view](https://www.instagram.com/reel/DhkouBPiqcP/)) | done ([view](https://www.facebook.com/2467653203974536)) | done ([view](https://youtube.com/shorts/1ddCnZvLHzg)) | disabled |
-| 2026-12-30T13:45 | carousel | pending | pending | - | - |
+| 2026-12-30T13:45 | carousel | done ([view](https://www.instagram.com/p/Dhk0MrxFJLL/)) | done ([view](https://www.facebook.com/1537853982738883_122119128219562549)) | - | - |
 | 2026-12-30T15:00 | reel_2 | pending | pending | pending | disabled |
 | 2026-12-30T17:15 | headline_4 | pending | pending | pending | disabled |
 | 2026-12-30T20:30 | reel_3 | pending | pending | pending | disabled |
