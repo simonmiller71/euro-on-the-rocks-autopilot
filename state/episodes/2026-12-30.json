@@ -1,0 +1,440 @@
+{
+  "day": "2026-12-30",
+  "title": "One Euro, Six Cents and No Chicken",
+  "spotify_url": "https://open.spotify.com/episode/6DEZKSGcaJftjatMq4vxUq",
+  "plan_source": "gemini",
+  "factcheck_status": "ok",
+  "factcheck_problems": [],
+  "stories": [
+    {
+      "country": "Portugal",
+      "flag": "🇵🇹",
+      "kicker": "PORTUGAL",
+      "headline": "Portugal celebrates New Year on foot as transport strikes hit hard",
+      "dek": "EasyJet cabin crew, metro workers, and train drivers walk out, leaving travelers with long walks home in evening dress.",
+      "stats": [
+        {
+          "value": "5",
+          "label": "days of strikes"
+        },
+        {
+          "value": "175",
+          "label": "flights cancelled"
+        }
+      ],
+      "quote_sentences": [
+        57,
+        58
+      ],
+      "clip_sentences": [
+        52,
+        54
+      ],
+      "outlets": [
+        "Euronews.com",
+        "The Sun",
+        "Portugal Resident",
+        "Air Journal"
+      ],
+      "hashtags": [
+        "#Portugal",
+        "#EasyJet",
+        "#Lisbon",
+        "#Strikes"
+      ],
+      "blurb": "Portugal is ringing in the new year the hard way. EasyJet cabin crew, metro workers in Lisbon and Porto, and national train drivers have all walked off the job. Madeira gets its protected flights, but everyone else gets a bus, a taxi, or a very long walk home in evening dress.",
+      "tiktok_line": "No trains, no flights, just a long walk home in evening dress.",
+      "youtube_title": "Portugal Rings in New Year on Foot Amid Nationwide Transport Strikes",
+      "id": 1,
+      "quote": "Madeira gets its protected flights, because islands must be reached. Everyone else gets a bus, a taxi, or a long walk home in evening dress.",
+      "clip_text": "Portugal provides the street beat. EasyJet cabin crew begin a five day strike today, running to the third of January, after eighty eight percent of voting union members rejected the company's offer. Minimum services cover one hundred and eighteen of two hundred and ninety three scheduled flights, leaving one hundred and seventy five cancelled, including thirty to and from Cape Verde.",
+      "press": {
+        "title": "EasyJet Portugal cabin crew strike until 3 January after 280 flights cancelled",
+        "outlet": "Euronews.com",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRGJqel9IMHd6SG1YMEcwV1dtcm13X0N6YndUdkwtaGVCeVV0VmpDc3V5X213U2lrTC1PcW8ybWE2a0JwVEFNNzN5NXFyWENmTkQzTGFvM0R6X3E5Unh0UW9MeU9jYjI1TG5CRTF2S01zU1dSSGNCeGtsUGoyb25Ca01YZkNBcC1DbnJ6UFJhR0xfdzhVMHBiRlF5MXRYVHFubEpNcjNnRjZCZFBTVzBhandhQjg?oc=5",
+        "date": "2026-12-30"
+      }
+    },
+    {
+      "country": "Brazil",
+      "flag": "🇧🇷",
+      "kicker": "BRAZIL & EUROPE",
+      "headline": "Brazil launches trade countermeasures against Europe over chicken and honey",
+      "dek": "Brasilia targets the EU under its reciprocity law after European member states blocked poultry and honey imports.",
+      "stats": [
+        {
+          "value": "27",
+          "label": "EU member states"
+        }
+      ],
+      "quote_sentences": [
+        32,
+        33
+      ],
+      "clip_sentences": [
+        19,
+        21
+      ],
+      "outlets": [
+        "Macau Business",
+        "Il Politico Web",
+        "Daily Beirut"
+      ],
+      "hashtags": [
+        "#Brazil",
+        "#EuropeanUnion",
+        "#TradeWar",
+        "#Mercosur"
+      ],
+      "blurb": "From chicken diplomacy of the verbal kind to chicken diplomacy of the literal kind. Brazil has started provisional countermeasures against the EU under its economic reciprocity law. The trade deal signed with Mercosur now sits rather awkwardly next to a ban on the very products Mercosur sells.",
+      "tiktok_line": "Brazil bites back at European chicken bans.",
+      "youtube_title": "Brazil Targets EU With Reciprocity Law Over Chicken and Honey Ban",
+      "id": 2,
+      "quote": "Until then, the trade deal Europe signed with Mercosur in January sits next to a ban on the very products Mercosur sells, and Brasilia sharpens a law it wrote with Washington in mind. Europe has become the target of a reciprocity law.",
+      "clip_text": "From chicken diplomacy of the verbal kind to chicken diplomacy of the literal kind. Brazil announced yesterday that it has started the procedure for provisional countermeasures against the European Union under its economic reciprocity law. The dispute is about poultry meat and honey, kept out of Europe since the third of September, along with beef, eggs and fish, over guarantees on antimicrobials in livestock farming.",
+      "press": {
+        "title": "Brazil moves to retaliate against EU trade restrictions on poultry and honey",
+        "outlet": "Il Politico Web",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB1TEg4bE9YTHY4MVZ6NVhKSzRvbW5MTDR1bjZRbkNmTzVqVVZQNjA1X2MtdHdPdG93bzhZenp5VURvcl9HTzVOVllfQUdSdENaRk9qd1phMEVNano5RlFJbld1MlNtNUFiZEMzanFqTWMzeG5lUEE5bGZhdlE?oc=5",
+        "date": "2026-12-30"
+      }
+    },
+    {
+      "country": "Italy",
+      "flag": "🇮🇹",
+      "kicker": "ITALY",
+      "headline": "Italian Senate passes 26 billion euro budget ahead of deadline",
+      "dek": "Rome's new budget extends tax bands, asks more from banks, and lets the deficit rise.",
+      "stats": [
+        {
+          "value": "26B",
+          "label": "euro package"
+        },
+        {
+          "value": "107",
+          "label": "senate votes"
+        }
+      ],
+      "quote_sentences": [
+        40,
+        42
+      ],
+      "clip_sentences": [
+        34,
+        36
+      ],
+      "outlets": [
+        "IMI Daily",
+        "La Voce di New York",
+        "EU Today",
+        "Il Sole 24 ORE"
+      ],
+      "hashtags": [
+        "#Italy",
+        "#Rome",
+        "#EUBudget",
+        "#EuropeanEconomy"
+      ],
+      "blurb": "Italy got its budget through just in time, worth about 26 billion euros. The package extends the thirty-three percent income tax band and lets the deficit rise. The frugal north will reach for its blood pressure medication, while the south wonders why Rome gets special treatment.",
+      "tiktok_line": "Italy's new budget gives the frugal north high blood pressure.",
+      "youtube_title": "Italy Passes 26 Billion Euro Budget as Deficit Rises",
+      "id": 3,
+      "quote": "The frugal north will reach for its blood pressure medication. The south will ask why Rome may borrow for tax cuts while others are lectured on discipline. Both readings are correct, which is rather our point.",
+      "clip_text": "Italy got its budget through yesterday, two days before the deadline, and the numbers tell you whose interests won. The Senate approved it by one hundred and seven votes to sixty, after a confidence vote of one hundred and twelve to sixty six that shut down amendments. The package is worth about twenty six billion euros.",
+      "press": {
+        "title": "2027 Budget Bill, final approval by the Senate: it is now law",
+        "outlet": "Il Sole 24 ORE",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ1gtenZ0TUhTdER4cVJXdjZadVo4QzFyWjAycm1DT25XMlZBdFhwYjhEZkl1dzFldl9adVNtMEl1ZFdBdEdWcXpTeWoxVDZHb05fNFN5ZFE2V212Z1RTbGRiaWY5LVdhMzlsVnlfWnNVWFJOWWNpUXdmV29Qd2dKUnhtd2NYeWcxTWJhVEJUNFlWWUtiYW1uNUJPVnV4NWJMWmlPaQ?oc=5",
+        "date": "2026-12-29"
+      }
+    },
+    {
+      "country": "Montenegro",
+      "flag": "🇲🇪",
+      "kicker": "MONTENEGRO",
+      "headline": "Montenegro budget stalls as political crisis hits parliament",
+      "dek": "Prime Minister Spajic's government faces paralysis after coalition arrests and flag disputes.",
+      "stats": [
+        {
+          "value": "81",
+          "label": "seats in parliament"
+        }
+      ],
+      "quote_sentences": [
+        50,
+        51
+      ],
+      "clip_sentences": [
+        43,
+        45
+      ],
+      "outlets": [
+        "Balkan Insight",
+        "SeeNews",
+        "European Western Balkans",
+        "IntelliNews"
+      ],
+      "hashtags": [
+        "#Montenegro",
+        "#Balkans",
+        "#EUAccession",
+        "#Podgorica"
+      ],
+      "blurb": "Montenegro's budget is completely stuck after senior figures from the speaker's party were arrested on corruption allegations. With coalition partners fighting over wiretaps and flags, the EU hopeful may start the year on temporary financing.",
+      "tiktok_line": "Corruption arrests and flag fights leave Montenegro's budget stranded.",
+      "youtube_title": "Montenegro Budget Stalled Amid Corruption Arrests and Political Infighting",
+      "id": 4,
+      "quote": "So a country negotiating to join the European Union may start the year on temporary financing, with promised public sector pay rises left hanging, because one partner is fighting prosecutors, another is fighting over a flag, and the prime minister needs both. Small countries learn early that leverage is the only currency that never devalues, and Podgorica is spending it at home before it ever reaches Brussels.",
+      "clip_text": "Now Montenegro, our small country of the day, where the budget is stuck altogether. Parliament was due to debate it on Monday and did not. Yesterday the speaker's collegium pushed things again, with a new session today at noon and the budget, a borrowing decision and two constitutional amendments still waiting.",
+      "press": {
+        "title": "Montenegro arrests transport minister and Pljevlja mayor over alleged misuse of public funds",
+        "outlet": "IntelliNews",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0ItWlB2SnlCakItV0RvM1Y0eUNtSk1XbHNrdEJyd3E4dEcwZ2otR3hmSHlJMHo2NVkxenJHWG56dnhLbHdLcV9OQWlXRDlhVDdIMGJUM3hWZmFBY3pCOHI1cGRqY2NjYmwwS0VkcEwzZ3ByRm5pSi1pTVUtYUF5cldoSlhmamN4YlpHSml2cWFUSHVnY3dyOE5KUjdTZGNLcUNMTUN0OHo5MFNXcFBuUkVHeGdZVDRHSGpDbjFn?oc=5",
+        "date": "2026-12-25"
+      }
+    }
+  ],
+  "clips": {
+    "1": {
+      "file": "story1_audiogram.mp4",
+      "start": 403.06,
+      "end": 428.96,
+      "seconds": 25.9,
+      "aligned": false
+    },
+    "2": {
+      "file": "story2_audiogram.mp4",
+      "start": 125.96,
+      "end": 153.1,
+      "seconds": 27.1,
+      "aligned": false
+    },
+    "3": {
+      "file": "story3_audiogram.mp4",
+      "start": 240.35,
+      "end": 263.78,
+      "seconds": 23.4,
+      "aligned": false
+    },
+    "headline_4": {
+      "file": "story4_headline_video.mp4",
+      "start": 375.39,
+      "end": 395.39,
+      "seconds": 20.0,
+      "aligned": false
+    }
+  },
+  "posts": [
+    {
+      "id": "reel_1",
+      "kind": "reel",
+      "story": 1,
+      "time": "09:00",
+      "assets": [
+        "story1_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇵🇹 Portugal celebrates New Year on foot as transport strikes hit hard\n\nPortugal is ringing in the new year the hard way. EasyJet cabin crew, metro workers in Lisbon and Porto, and national train drivers have all walked off the job. Madeira gets its protected flights, but everyone else gets a bus, a taxi, or a very long walk home in evening dress.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Euronews.com, The Sun, Portugal Resident, Air Journal.\n\n#Portugal #EasyJet #Lisbon #Strikes #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇵🇹 Portugal celebrates New Year on foot as transport strikes hit hard\n\nPortugal is ringing in the new year the hard way. EasyJet cabin crew, metro workers in Lisbon and Porto, and national train drivers have all walked off the job. Madeira gets its protected flights, but everyone else gets a bus, a taxi, or a very long walk home in evening dress.\n\n🎧 Full episode: https://open.spotify.com/episode/6DEZKSGcaJftjatMq4vxUq\n\nAI-generated newscast about real news. Sources: Euronews.com, The Sun, Portugal Resident, Air Journal.",
+        "tiktok": "No trains, no flights, just a long walk home in evening dress. Full episode: link in bio. AI-generated newscast about real news. Sources: Euronews.com, The Sun, Portugal Resident, Air Journal. #Portugal #EasyJet #Lisbon #Strikes #EuroOnTheRocks",
+        "youtube_title": "Portugal Rings in New Year on Foot Amid Nationwide Transport Strikes #Shorts",
+        "youtube_description": "EasyJet cabin crew, metro workers, and train drivers walk out, leaving travelers with long walks home in evening dress.\n\nFull episode: https://open.spotify.com/episode/6DEZKSGcaJftjatMq4vxUq\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Euronews.com, The Sun, Portugal Resident, Air Journal.\n\n#Shorts #Portugal #EasyJet #Lisbon #Strikes"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-30T12:00:00+00:00"
+    },
+    {
+      "id": "carousel",
+      "kind": "carousel",
+      "story": null,
+      "time": "10:45",
+      "assets": [
+        "carousel_00_cover.png",
+        "carousel_01_portugal.png",
+        "carousel_02_brazil-&-europe.png",
+        "carousel_03_italy.png",
+        "carousel_04_montenegro.png",
+        "carousel_99_cta.png"
+      ],
+      "caption": {
+        "instagram": "Four stories defining the final days of 2026 across Europe. ⬅️ Swipe for today in Europe.\n\n1. 🇵🇹 Portugal celebrates New Year on foot as transport strikes hit hard\n2. 🇧🇷 Brazil launches trade countermeasures against Europe over chicken and honey\n3. 🇮🇹 Italian Senate passes 26 billion euro budget ahead of deadline\n4. 🇲🇪 Montenegro budget stalls as political crisis hits parliament\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Air Journal, Balkan Insight, Daily Beirut, EU Today, Euronews.com, European Western Balkans, IMI Daily, Il Politico Web, Il Sole 24 ORE, IntelliNews, La Voce di New York, Macau Business, Portugal Resident, SeeNews, The Sun.\n\n#Portugal #EasyJet #Brazil #EuropeanUnion #Italy #Rome #Montenegro #Balkans #EuroOnTheRocks #Europe",
+        "facebook": "One Euro, Six Cents and No Chicken: Chicken, strikes, and a sinking euro to end 2026.\n\n🇵🇹 EasyJet cabin crew, metro workers, and train drivers walk out, leaving travelers with long walks home in evening dress.\n🇧🇷 Brasilia targets the EU under its reciprocity law after European member states blocked poultry and honey imports.\n🇮🇹 Rome's new budget extends tax bands, asks more from banks, and lets the deficit rise.\n🇲🇪 Prime Minister Spajic's government faces paralysis after coalition arrests and flag disputes.\n\n🎧 Listen: https://open.spotify.com/episode/6DEZKSGcaJftjatMq4vxUq\n\nAI-generated newscast about real news. Sources: Air Journal, Balkan Insight, Daily Beirut, EU Today, Euronews.com, European Western Balkans, IMI Daily, Il Politico Web, Il Sole 24 ORE, IntelliNews, La Voce di New York, Macau Business, Portugal Resident, SeeNews, The Sun."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-30T13:45:00+00:00"
+    },
+    {
+      "id": "reel_2",
+      "kind": "reel",
+      "story": 2,
+      "time": "12:00",
+      "assets": [
+        "story2_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇧🇷 Brazil launches trade countermeasures against Europe over chicken and honey\n\nFrom chicken diplomacy of the verbal kind to chicken diplomacy of the literal kind. Brazil has started provisional countermeasures against the EU under its economic reciprocity law. The trade deal signed with Mercosur now sits rather awkwardly next to a ban on the very products Mercosur sells.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Macau Business, Il Politico Web, Daily Beirut.\n\n#Brazil #EuropeanUnion #TradeWar #Mercosur #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇧🇷 Brazil launches trade countermeasures against Europe over chicken and honey\n\nFrom chicken diplomacy of the verbal kind to chicken diplomacy of the literal kind. Brazil has started provisional countermeasures against the EU under its economic reciprocity law. The trade deal signed with Mercosur now sits rather awkwardly next to a ban on the very products Mercosur sells.\n\n🎧 Full episode: https://open.spotify.com/episode/6DEZKSGcaJftjatMq4vxUq\n\nAI-generated newscast about real news. Sources: Macau Business, Il Politico Web, Daily Beirut.",
+        "tiktok": "Brazil bites back at European chicken bans. Full episode: link in bio. AI-generated newscast about real news. Sources: Macau Business, Il Politico Web, Daily Beirut. #Brazil #EuropeanUnion #TradeWar #Mercosur #EuroOnTheRocks",
+        "youtube_title": "Brazil Targets EU With Reciprocity Law Over Chicken and Honey Ban #Shorts",
+        "youtube_description": "Brasilia targets the EU under its reciprocity law after European member states blocked poultry and honey imports.\n\nFull episode: https://open.spotify.com/episode/6DEZKSGcaJftjatMq4vxUq\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Macau Business, Il Politico Web, Daily Beirut.\n\n#Shorts #Brazil #EuropeanUnion #TradeWar #Mercosur"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-30T15:00:00+00:00"
+    },
+    {
+      "id": "headline_4",
+      "kind": "video",
+      "story": 4,
+      "time": "14:15",
+      "assets": [
+        "story4_headline_video.mp4"
+      ],
+      "caption": {
+        "instagram": "🇲🇪 Corruption arrests and flag fights leave Montenegro's budget stranded.\n\nPrime Minister Spajic's government faces paralysis after coalition arrests and flag disputes.\n\n🎧 Full episode on Spotify, link in bio.\n\nHeadline: IntelliNews. AI-generated newscast about real news. Sources: Balkan Insight, SeeNews, European Western Balkans, IntelliNews.\n\n#Montenegro #Balkans #EUAccession #Podgorica #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇲🇪 Corruption arrests and flag fights leave Montenegro's budget stranded.\n\n“Montenegro arrests transport minister and Pljevlja mayor over alleged misuse of public funds” (IntelliNews): https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0ItWlB2SnlCakItV0RvM1Y0eUNtSk1XbHNrdEJyd3E4dEcwZ2otR3hmSHlJMHo2NVkxenJHWG56dnhLbHdLcV9OQWlXRDlhVDdIMGJUM3hWZmFBY3pCOHI1cGRqY2NjYmwwS0VkcEwzZ3ByRm5pSi1pTVUtYUF5cldoSlhmamN4YlpHSml2cWFUSHVnY3dyOE5KUjdTZGNLcUNMTUN0OHo5MFNXcFBuUkVHeGdZVDRHSGpDbjFn?oc=5\n\nPrime Minister Spajic's government faces paralysis after coalition arrests and flag disputes.\n\n🎧 https://open.spotify.com/episode/6DEZKSGcaJftjatMq4vxUq\n\nAI-generated newscast about real news. Sources: Balkan Insight, SeeNews, European Western Balkans, IntelliNews.",
+        "tiktok": "Corruption arrests and flag fights leave Montenegro's budget stranded. Headline: IntelliNews. Full episode: link in bio. AI-generated newscast about real news. Sources: Balkan Insight, SeeNews, European Western Balkans, IntelliNews. #Montenegro #Balkans #EUAccession #Podgorica #EuroOnTheRocks",
+        "youtube_title": "Corruption arrests and flag fights leave Montenegro's budget stranded. #Shorts",
+        "youtube_description": "Prime Minister Spajic's government faces paralysis after coalition arrests and flag disputes.\n\nHeadline shown: “Montenegro arrests transport minister and Pljevlja mayor over alleged misuse of public funds” (IntelliNews) https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0ItWlB2SnlCakItV0RvM1Y0eUNtSk1XbHNrdEJyd3E4dEcwZ2otR3hmSHlJMHo2NVkxenJHWG56dnhLbHdLcV9OQWlXRDlhVDdIMGJUM3hWZmFBY3pCOHI1cGRqY2NjYmwwS0VkcEwzZ3ByRm5pSi1pTVUtYUF5cldoSlhmamN4YlpHSml2cWFUSHVnY3dyOE5KUjdTZGNLcUNMTUN0OHo5MFNXcFBuUkVHeGdZVDRHSGpDbjFn?oc=5\n\nFull episode: https://open.spotify.com/episode/6DEZKSGcaJftjatMq4vxUq\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Balkan Insight, SeeNews, European Western Balkans, IntelliNews.\n\n#Shorts #Montenegro #Balkans #EUAccession #Podgorica"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-30T17:15:00+00:00"
+    },
+    {
+      "id": "reel_3",
+      "kind": "reel",
+      "story": 3,
+      "time": "17:30",
+      "assets": [
+        "story3_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇮🇹 Italian Senate passes 26 billion euro budget ahead of deadline\n\nItaly got its budget through just in time, worth about 26 billion euros. The package extends the thirty-three percent income tax band and lets the deficit rise. The frugal north will reach for its blood pressure medication, while the south wonders why Rome gets special treatment.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: IMI Daily, La Voce di New York, EU Today, Il Sole 24 ORE.\n\n#Italy #Rome #EUBudget #EuropeanEconomy #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇮🇹 Italian Senate passes 26 billion euro budget ahead of deadline\n\nItaly got its budget through just in time, worth about 26 billion euros. The package extends the thirty-three percent income tax band and lets the deficit rise. The frugal north will reach for its blood pressure medication, while the south wonders why Rome gets special treatment.\n\n🎧 Full episode: https://open.spotify.com/episode/6DEZKSGcaJftjatMq4vxUq\n\nAI-generated newscast about real news. Sources: IMI Daily, La Voce di New York, EU Today, Il Sole 24 ORE.",
+        "tiktok": "Italy's new budget gives the frugal north high blood pressure. Full episode: link in bio. AI-generated newscast about real news. Sources: IMI Daily, La Voce di New York, EU Today, Il Sole 24 ORE. #Italy #Rome #EUBudget #EuropeanEconomy #EuroOnTheRocks",
+        "youtube_title": "Italy Passes 26 Billion Euro Budget as Deficit Rises #Shorts",
+        "youtube_description": "Rome's new budget extends tax bands, asks more from banks, and lets the deficit rise.\n\nFull episode: https://open.spotify.com/episode/6DEZKSGcaJftjatMq4vxUq\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: IMI Daily, La Voce di New York, EU Today, Il Sole 24 ORE.\n\n#Shorts #Italy #Rome #EUBudget #EuropeanEconomy"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-30T20:30:00+00:00"
+    }
+  ],
+  "files": {
+    "carousel_00_cover": "carousel_00_cover.png",
+    "carousel_01": "carousel_01_portugal.png",
+    "card_1": "story1_card_vertical.png",
+    "quote_1": "story1_quote_square.png",
+    "headline_1": "story1_headline_square.png",
+    "carousel_02": "carousel_02_brazil-&-europe.png",
+    "card_2": "story2_card_vertical.png",
+    "quote_2": "story2_quote_square.png",
+    "headline_2": "story2_headline_square.png",
+    "carousel_03": "carousel_03_italy.png",
+    "card_3": "story3_card_vertical.png",
+    "quote_3": "story3_quote_square.png",
+    "headline_3": "story3_headline_square.png",
+    "carousel_04": "carousel_04_montenegro.png",
+    "card_4": "story4_card_vertical.png",
+    "quote_4": "story4_quote_square.png",
+    "headline_4": "story4_headline_square.png",
+    "carousel_99_cta": "carousel_99_cta.png",
+    "reel_1": "story1_audiogram.mp4",
+    "reel_2": "story2_audiogram.mp4",
+    "reel_3": "story3_audiogram.mp4",
+    "headline_video_4": "story4_headline_video.mp4"
+  },
+  "hosted": true,
+  "drive_folder": "https://drive.google.com/drive/folders/1mqxmtZEConHUe1Xc1fJ5tJJF3fGWJ8Xe"
+}
