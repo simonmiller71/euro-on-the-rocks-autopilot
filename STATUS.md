@@ -12,7 +12,7 @@ Pack: https://drive.google.com/drive/folders/1mqxmtZEConHUe1Xc1fJ5tJJF3fGWJ8Xe
 | 2026-12-30T13:45 | carousel | done ([view](https://www.instagram.com/p/Dhk0MrxFJLL/)) | done ([view](https://www.facebook.com/1537853982738883_122119128219562549)) | - | - |
 | 2026-12-30T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/Dhk9U4pyGeG/)) | done ([view](https://www.facebook.com/1555066836519113)) | done ([view](https://youtube.com/shorts/KYaoQBK0dbg)) | disabled |
 | 2026-12-30T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/DhlLLazROVi/)) | done ([view](https://www.facebook.com/1489128932746707)) | done ([view](https://youtube.com/shorts/jWa8MVfc6B8)) | disabled |
-| 2026-12-30T20:30 | reel_3 | error: reel upload: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError" | done ([view](https://www.facebook.com/1484088256686739)) | done ([view](https://youtube.com/shorts/oDKqUniIPWQ)) | disabled |
+| 2026-12-30T20:30 | reel_3 | done: reel upload: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError" | done ([view](https://www.facebook.com/1484088256686739)) | done ([view](https://youtube.com/shorts/oDKqUniIPWQ)) | disabled |
 
 ## 2026-12-29 · Twenty Six Signatures and One Empty Chair
 

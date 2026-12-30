@@ -422,9 +422,12 @@
       },
       "platforms": {
         "instagram": {
-          "status": "error",
-          "attempts": 1,
-          "error": "reel upload: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+          "status": "done",
+          "attempts": 2,
+          "error": "reel upload: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+          "id": "18123641480332778",
+          "at": "2026-12-30T20:55:46.006397+00:00",
+          "link": "https://www.instagram.com/reel/Dhlj2HKMq7G/"
         },
         "facebook": {
           "status": "done",
