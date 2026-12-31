@@ -12,7 +12,7 @@ Pack: https://drive.google.com/drive/folders/1jRjI7_S9ock0M6VGh-UANtXUwmAscRyj
 | 2026-12-31T13:45 | carousel | done ([view](https://www.instagram.com/p/DhnZmalDXfx/)) | done ([view](https://www.facebook.com/1537853982738883_122119636545562549)) | - | - |
 | 2026-12-31T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/Dhnga3nBT2k/)) | done ([view](https://www.facebook.com/1563026165647097)) | done ([view](https://youtube.com/shorts/r0qtQISvwGg)) | disabled |
 | 2026-12-31T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/DhnwfJNqaIe/)) | done ([view](https://www.facebook.com/2332474737341587)) | done ([view](https://youtube.com/shorts/KRotgLIgYIo)) | disabled |
-| 2026-12-31T20:30 | reel_3 | pending | pending | pending | disabled |
+| 2026-12-31T20:30 | reel_3 | done ([view](https://www.instagram.com/reel/DhoGSfWN5Tl/)) | done ([view](https://www.facebook.com/1497316901910767)) | done ([view](https://youtube.com/shorts/ZFSu3MRkPZI)) | disabled |
 
 ## 2026-12-30 · One Euro, Six Cents and No Chicken
 
