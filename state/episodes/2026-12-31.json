@@ -1,0 +1,441 @@
+{
+  "day": "2026-12-31",
+  "title": "The Chocolate Log Needs Papers",
+  "spotify_url": "https://open.spotify.com/episode/3OAlDjSHZ9Ab11wvyAbvFY",
+  "plan_source": "gemini",
+  "factcheck_status": "ok",
+  "factcheck_problems": [],
+  "stories": [
+    {
+      "country": "European Union",
+      "flag": "🇪🇺",
+      "kicker": "EU",
+      "headline": "The EU Deforestation Law Arrives with Twenty-Seven Speeds",
+      "dek": "The EU deforestation law now applies to medium and large companies, requiring proof that timber, soy, and cocoa do not cause deforestation.",
+      "stats": [
+        {
+          "value": "2020",
+          "label": "cutoff year for deforestation"
+        }
+      ],
+      "quote_sentences": [
+        16,
+        16
+      ],
+      "clip_sentences": [
+        14,
+        16
+      ],
+      "outlets": [
+        "Euronews.com",
+        "Sustainability Online",
+        "ESG News",
+        "Mongabay"
+      ],
+      "hashtags": [
+        "#EU",
+        "#Deforestation",
+        "#Brussels",
+        "#SupplyChain"
+      ],
+      "blurb": "The European Union's deforestation rules finally took effect for medium and large firms, demanding proof that cocoa, coffee, and beef do not come from recently cleared forests. While Belgian customs scrambled to build helpdesks, other capitals have yet to pass penalty laws. The rules exist, but European enforcement moves at twenty-seven speeds.",
+      "tiktok_line": "Your New Year chocolate log now requires official deforestation paperwork.",
+      "youtube_title": "The EU Deforestation Law Begins with 27 Speeds",
+      "id": 1,
+      "quote": "One rule, twenty seven speeds, and the smallest customs service gets the queue.",
+      "clip_text": "Belgium is among the most exposed economies, so Belgian authorities have built guidance, a helpdesk, a decision tree and dry runs, and Belgian customs now stands on the front line. Meanwhile Poland and Spain still lack the national penalty laws that give the regulation its teeth, even though customs can block goods and executives elsewhere face heavy fines and even prison. One rule, twenty seven speeds, and the smallest customs service gets the queue.",
+      "press": {
+        "title": "EU Deforestation Regulation begins applying to large and medium-sized businesses",
+        "outlet": "Sustainability Online",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORkxFaGN0Ql9KTmlBWlhxLVJITFQtVTVUandaSy1uQS1NQzRrb1Z3VU5YcWk5cTBoc1M1cEdILVU1eTNuQ1VUTzdCa0xRZWkzc3dic2xVaEszdG9PUjc2SFJjT3VjYlJBVE42M1dLTk5MblJZU2lKWnVETVRNZ0xPQlhRamE5Uy15MUF2eUVlWk1zYTRfTHVGYUV3NGhOS2l6RmtpanVmSGM2eF9DU3h4bDJ2Q3RrbWF5WGI2T2g0cEYzUl9yb1hDdHFUaw?oc=5",
+        "date": "2026-12-30"
+      }
+    },
+    {
+      "country": "Portugal",
+      "flag": "🇵🇹",
+      "kicker": "PORTUGAL",
+      "headline": "Portugal Rings in the New Year with Grounded Flights and Empty Stations",
+      "dek": "EasyJet cabin crew in Portugal began a five-day strike that grounded roughly 280 flights alongside widespread metro and rail walkouts.",
+      "stats": [
+        {
+          "value": "280",
+          "label": "cancelled easyJet flights"
+        },
+        {
+          "value": "5",
+          "label": "days of easyJet strike"
+        }
+      ],
+      "quote_sentences": [
+        37,
+        37
+      ],
+      "clip_sentences": [
+        34,
+        37
+      ],
+      "outlets": [
+        "Euronews.com",
+        "The Sun",
+        "Portugal Resident",
+        "Travel Weekly - Home"
+      ],
+      "hashtags": [
+        "#Portugal",
+        "#EasyJet",
+        "#Lisbon",
+        "#Porto",
+        "#Aviation"
+      ],
+      "blurb": "Portugal welcomed the new year with nationwide transport walkouts, starting with a five-day easyJet cabin crew strike that grounded roughly 280 flights. Metros in Lisbon and Porto joined rail staff in shutting down tracks ahead of midnight celebrations. Lisbon wants its party, but passengers are left walking.",
+      "tiktok_line": "Portugal rings in the new year with nationwide transport strikes.",
+      "youtube_title": "Portugal Rings in New Year Grounded by Mass Strikes",
+      "id": 2,
+      "quote": "Lisbon wants its party, Porto wants its contract, and the passenger wants a lift.",
+      "clip_text": "Lisbon's metro does not run today from half past six in the morning until seven in the evening, then offers a reduced service on selected stations until two in the morning. Porto's metro drivers strike from four this morning until four on the second of January. National train drivers stop from eight tonight until six tomorrow morning. Lisbon wants its party, Porto wants its contract, and the passenger wants a lift.",
+      "press": {
+        "title": "EasyJet Portugal cabin crew strike until 3 January with 280 flights already cancelled",
+        "outlet": "Euronews.com",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcEhHaXozNlVGVjJ1UHo1dFRSTGdOa2JhejU4clFRM2RuVUN4M2lGSmpzM0ZqRVRCdzR2MVNWYjkyX0NvcHlSR2p4RVk3REQ0Q0prTEtZUzNrUE9RN2FHc3ZyY3cxNVg3UVpPZVB3SlA1UkJLeXMxM0gyb21tYkNuX195WklNb1ZrX183VzU4elVEVUs1bmZUclVPWmtmVGRabG05LVRad01NOTkzLUQ2M29iOG5rNXpFeUMyWjVB?oc=5",
+        "date": "2026-12-30"
+      }
+    },
+    {
+      "country": "Ukraine",
+      "flag": "🇺🇦",
+      "kicker": "UKRAINE",
+      "headline": "A Forty-Eight-Hour New Year Ceasefire and Massive Prisoner Swap",
+      "dek": "A 48-hour New Year ceasefire between Russia and Ukraine took effect alongside a major exchange returning hundreds of prisoners of war.",
+      "stats": [
+        {
+          "value": "48h",
+          "label": "ceasefire duration"
+        }
+      ],
+      "quote_sentences": [
+        55,
+        55
+      ],
+      "clip_sentences": [
+        48,
+        50
+      ],
+      "outlets": [
+        "BBC",
+        "Sky News",
+        "The Guardian",
+        "AFP.com"
+      ],
+      "hashtags": [
+        "#Ukraine",
+        "#Russia",
+        "#Ceasefire",
+        "#PrisonerSwap"
+      ],
+      "blurb": "A 48-hour New Year ceasefire took effect between Russia and Ukraine, accompanied by reciprocal prisoner exchanges brokered with help from Washington and the Emirates. While European leaders prepare formal communiqués, hundreds of families are getting their soldiers home for midnight. The brief pause marks the largest prisoner return of the war.",
+      "tiktok_line": "A 48-hour New Year ceasefire pauses the war in Ukraine.",
+      "youtube_title": "Russia and Ukraine Begin 48-Hour New Year Ceasefire",
+      "id": 3,
+      "quote": "Those are different national wants, and tonight the men coming home matter more than any communique.",
+      "clip_text": "A forty eight hour New Year ceasefire between Russia and Ukraine began last night and runs until tomorrow night, Kyiv time. Hours earlier each side released three hundred and fifty prisoners of war at a crossing in Belarus, and another three hundred and fifty from each side are expected today. By the end of the exchange more than three thousand four hundred prisoners will have come home this month, the largest swap of the war.",
+      "press": {
+        "title": "New Year ceasefire between Russia and Ukraine takes effect - after two sides exchange prisoners of war",
+        "outlet": "Sky News",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONGxQOG44ZGpQV0tXNzRQMmVXWThYcTZXSWk0MGx3S1dVdTBaZmZrVV9QZHIwN3VLY1RWZVJ2V1Q1OG9pQ3J6aVdpVXIxSEtOWWdfXzh2Y1lKNHczQ0lMRjFQMUJiY3htbFZHNmdyS3VxSFR6QzdkbjdWUVNjdVNweFc3NFY2MEFBbmJjOTJSRUVBREkyRXFfVEFsRGVrQ2dBd18ta1NCaUh4SjFoamJIRldfS0RTRDdMYjVkaUhWVXZSWXI2eXhWcjExdm1OaXlldmc?oc=5",
+        "date": "2026-12-31"
+      }
+    },
+    {
+      "country": "Montenegro",
+      "flag": "🇲🇪",
+      "kicker": "MONTENEGRO",
+      "headline": "Montenegro Abolishes Pension Contributions Before Passing a Budget",
+      "dek": "Montenegro's parliament voted unanimously to abolish compulsory pension contributions, while the president warned of a historic 550-million-euro budget deficit.",
+      "stats": [
+        {
+          "value": "49-0",
+          "label": "vote to scrap contributions"
+        },
+        {
+          "value": "€550M",
+          "label": "projected deficit"
+        }
+      ],
+      "quote_sentences": [
+        23,
+        23
+      ],
+      "clip_sentences": [
+        21,
+        23
+      ],
+      "outlets": [
+        "vijesti.me",
+        "The Region",
+        "Слободен печат"
+      ],
+      "hashtags": [
+        "#Montenegro",
+        "#Balkans",
+        "#Economy",
+        "#Pensions"
+      ],
+      "blurb": "Montenegro's parliament passed legislation abolishing mandatory pension contributions by a 49 to zero vote before even passing a state budget. President Milatović warned the plan carries a record 550-million-euro deficit that will force the country to borrow to cover wages. Brussels preaches fiscal prudence, but Podgorica prefers optimism on credit.",
+      "tiktok_line": "Montenegro scrapped pension taxes before even passing a budget.",
+      "youtube_title": "Montenegro Scraps Pension Taxes Before Passing a Budget",
+      "id": 4,
+      "quote": "Brussels asks candidates for sound finances, Podgorica offers optimism with a borrowing decision attached.",
+      "clip_text": "President Milatovic says the plan carries a historic deficit of five hundred and fifty million euros, about one hundred million above the pandemic record, and that the state will borrow to pay wages and pensions. The government assumes growth above six percent. Brussels asks candidates for sound finances, Podgorica offers optimism with a borrowing decision attached.",
+      "press": {
+        "title": "Milatović promulgated laws from the \"Euro model\", except for the law abolishing pension contributions",
+        "outlet": "vijesti.me",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbk13SjU4RFVVTGNEVHZfbDE0c2lrVlBRRHZYWWYzREpqX1lmVVJkQkdFU3JYME41TGdoWENFb3otSURMNVE2U2RtRG10TmFldmM3SjdUd012UWJtbWhNWkNnb0ZvYWdjeDRFMHYzQzRrdmE3V29EeDFZaW15dGVKWklUc2JMOEFuUm15NmI1SnBhX19ZMzlFM3BCYmIxaERHd1FrNVkzaXRWeGZKNWpHVlBjOUZ4TkttUzhicEhBemNVSGlMdjIyZF82U1NYdm5Rdmk5aGxHUTRtUGZiMVHSAcwBQVVfeXFMTjZWUnpvanROVWNBR0VSUENiMDhNT3l4QUtNbGx2NGJ5d2J6MU1GRFVzRWhjSWh3MnVrLUNuNkFWU3ROOXJ0WFkzVFNOd3lucDJBUHhpWVdyTnMya3ZTSXpMT0dabVhodlRPVmpuSk9iRUUxdnJMMWxkVWVQSno5cUxSUGw2SHprRHVnU1V3VHJCTnFLdEQyVFVveUZ1ZURyanMwSXg1M0N6STZ3T0N3YmM5TnBxeDg2LXBxMnlnd0p2X2RnWGxmbTZLcnY1?oc=5",
+        "date": "2026-12-24"
+      }
+    }
+  ],
+  "clips": {
+    "1": {
+      "file": "story1_audiogram.mp4",
+      "start": 94.49,
+      "end": 123.1,
+      "seconds": 28.6,
+      "aligned": false
+    },
+    "2": {
+      "file": "story2_audiogram.mp4",
+      "start": 263.2,
+      "end": 291.42,
+      "seconds": 28.2,
+      "aligned": false
+    },
+    "3": {
+      "file": "story3_audiogram.mp4",
+      "start": 353.86,
+      "end": 382.85,
+      "seconds": 29.0,
+      "aligned": false
+    },
+    "headline_4": {
+      "file": "story4_headline_video.mp4",
+      "start": 175.59,
+      "end": 181.25,
+      "seconds": 5.7,
+      "aligned": false
+    }
+  },
+  "posts": [
+    {
+      "id": "reel_1",
+      "kind": "reel",
+      "story": 1,
+      "time": "09:00",
+      "assets": [
+        "story1_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇪🇺 The EU Deforestation Law Arrives with Twenty-Seven Speeds\n\nThe European Union's deforestation rules finally took effect for medium and large firms, demanding proof that cocoa, coffee, and beef do not come from recently cleared forests. While Belgian customs scrambled to build helpdesks, other capitals have yet to pass penalty laws. The rules exist, but European enforcement moves at twenty-seven speeds.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Euronews.com, Sustainability Online, ESG News, Mongabay.\n\n#EU #Deforestation #Brussels #SupplyChain #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇪🇺 The EU Deforestation Law Arrives with Twenty-Seven Speeds\n\nThe European Union's deforestation rules finally took effect for medium and large firms, demanding proof that cocoa, coffee, and beef do not come from recently cleared forests. While Belgian customs scrambled to build helpdesks, other capitals have yet to pass penalty laws. The rules exist, but European enforcement moves at twenty-seven speeds.\n\n🎧 Full episode: https://open.spotify.com/episode/3OAlDjSHZ9Ab11wvyAbvFY\n\nAI-generated newscast about real news. Sources: Euronews.com, Sustainability Online, ESG News, Mongabay.",
+        "tiktok": "Your New Year chocolate log now requires official deforestation paperwork. Full episode: link in bio. AI-generated newscast about real news. Sources: Euronews.com, Sustainability Online, ESG News, Mongabay. #EU #Deforestation #Brussels #SupplyChain #EuroOnTheRocks",
+        "youtube_title": "The EU Deforestation Law Begins with 27 Speeds #Shorts",
+        "youtube_description": "The EU deforestation law now applies to medium and large companies, requiring proof that timber, soy, and cocoa do not cause deforestation.\n\nFull episode: https://open.spotify.com/episode/3OAlDjSHZ9Ab11wvyAbvFY\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Euronews.com, Sustainability Online, ESG News, Mongabay.\n\n#Shorts #EU #Deforestation #Brussels #SupplyChain"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-31T12:00:00+00:00"
+    },
+    {
+      "id": "carousel",
+      "kind": "carousel",
+      "story": null,
+      "time": "10:45",
+      "assets": [
+        "carousel_00_cover.png",
+        "carousel_01_eu.png",
+        "carousel_02_portugal.png",
+        "carousel_03_ukraine.png",
+        "carousel_04_montenegro.png",
+        "carousel_99_cta.png"
+      ],
+      "caption": {
+        "instagram": "How Europe is wrapping up the year, one delayed train and regulation at a time. ⬅️ Swipe for today in Europe.\n\n1. 🇪🇺 The EU Deforestation Law Arrives with Twenty-Seven Speeds\n2. 🇵🇹 Portugal Rings in the New Year with Grounded Flights and Empty Stations\n3. 🇺🇦 A Forty-Eight-Hour New Year Ceasefire and Massive Prisoner Swap\n4. 🇲🇪 Montenegro Abolishes Pension Contributions Before Passing a Budget\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: AFP.com, BBC, ESG News, Euronews.com, Mongabay, Portugal Resident, Sky News, Sustainability Online, The Guardian, The Region, The Sun, Travel Weekly - Home, vijesti.me, Слободен печат.\n\n#EU #Deforestation #Portugal #EasyJet #Ukraine #Russia #Montenegro #Balkans #EuroOnTheRocks #Europe",
+        "facebook": "The Chocolate Log Needs Papers: New regulations, New Year strikes, and a wartime pause.\n\n🇪🇺 The EU deforestation law now applies to medium and large companies, requiring proof that timber, soy, and cocoa do not cause deforestation.\n🇵🇹 EasyJet cabin crew in Portugal began a five-day strike that grounded roughly 280 flights alongside widespread metro and rail walkouts.\n🇺🇦 A 48-hour New Year ceasefire between Russia and Ukraine took effect alongside a major exchange returning hundreds of prisoners of war.\n🇲🇪 Montenegro's parliament voted unanimously to abolish compulsory pension contributions, while the president warned of a historic 550-million-euro budget deficit.\n\n🎧 Listen: https://open.spotify.com/episode/3OAlDjSHZ9Ab11wvyAbvFY\n\nAI-generated newscast about real news. Sources: AFP.com, BBC, ESG News, Euronews.com, Mongabay, Portugal Resident, Sky News, Sustainability Online, The Guardian, The Region, The Sun, Travel Weekly - Home, vijesti.me, Слободен печат."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-31T13:45:00+00:00"
+    },
+    {
+      "id": "reel_2",
+      "kind": "reel",
+      "story": 2,
+      "time": "12:00",
+      "assets": [
+        "story2_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇵🇹 Portugal Rings in the New Year with Grounded Flights and Empty Stations\n\nPortugal welcomed the new year with nationwide transport walkouts, starting with a five-day easyJet cabin crew strike that grounded roughly 280 flights. Metros in Lisbon and Porto joined rail staff in shutting down tracks ahead of midnight celebrations. Lisbon wants its party, but passengers are left walking.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Euronews.com, The Sun, Portugal Resident, Travel Weekly - Home.\n\n#Portugal #EasyJet #Lisbon #Porto #Aviation #EuroOnTheRocks #Europe #EuropeNews",
+        "facebook": "🇵🇹 Portugal Rings in the New Year with Grounded Flights and Empty Stations\n\nPortugal welcomed the new year with nationwide transport walkouts, starting with a five-day easyJet cabin crew strike that grounded roughly 280 flights. Metros in Lisbon and Porto joined rail staff in shutting down tracks ahead of midnight celebrations. Lisbon wants its party, but passengers are left walking.\n\n🎧 Full episode: https://open.spotify.com/episode/3OAlDjSHZ9Ab11wvyAbvFY\n\nAI-generated newscast about real news. Sources: Euronews.com, The Sun, Portugal Resident, Travel Weekly - Home.",
+        "tiktok": "Portugal rings in the new year with nationwide transport strikes. Full episode: link in bio. AI-generated newscast about real news. Sources: Euronews.com, The Sun, Portugal Resident, Travel Weekly - Home. #Portugal #EasyJet #Lisbon #Porto #Aviation",
+        "youtube_title": "Portugal Rings in New Year Grounded by Mass Strikes #Shorts",
+        "youtube_description": "EasyJet cabin crew in Portugal began a five-day strike that grounded roughly 280 flights alongside widespread metro and rail walkouts.\n\nFull episode: https://open.spotify.com/episode/3OAlDjSHZ9Ab11wvyAbvFY\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Euronews.com, The Sun, Portugal Resident, Travel Weekly - Home.\n\n#Shorts #Portugal #EasyJet #Lisbon #Porto"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-31T15:00:00+00:00"
+    },
+    {
+      "id": "headline_4",
+      "kind": "video",
+      "story": 4,
+      "time": "14:15",
+      "assets": [
+        "story4_headline_video.mp4"
+      ],
+      "caption": {
+        "instagram": "🇲🇪 Montenegro scrapped pension taxes before even passing a budget.\n\nMontenegro's parliament voted unanimously to abolish compulsory pension contributions, while the president warned of a historic 550-million-euro budget deficit.\n\n🎧 Full episode on Spotify, link in bio.\n\nHeadline: vijesti.me. AI-generated newscast about real news. Sources: vijesti.me, The Region, Слободен печат.\n\n#Montenegro #Balkans #Economy #Pensions #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇲🇪 Montenegro scrapped pension taxes before even passing a budget.\n\n“Milatović promulgated laws from the \"Euro model\", except for the law abolishing pension contributions” (vijesti.me): https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbk13SjU4RFVVTGNEVHZfbDE0c2lrVlBRRHZYWWYzREpqX1lmVVJkQkdFU3JYME41TGdoWENFb3otSURMNVE2U2RtRG10TmFldmM3SjdUd012UWJtbWhNWkNnb0ZvYWdjeDRFMHYzQzRrdmE3V29EeDFZaW15dGVKWklUc2JMOEFuUm15NmI1SnBhX19ZMzlFM3BCYmIxaERHd1FrNVkzaXRWeGZKNWpHVlBjOUZ4TkttUzhicEhBemNVSGlMdjIyZF82U1NYdm5Rdmk5aGxHUTRtUGZiMVHSAcwBQVVfeXFMTjZWUnpvanROVWNBR0VSUENiMDhNT3l4QUtNbGx2NGJ5d2J6MU1GRFVzRWhjSWh3MnVrLUNuNkFWU3ROOXJ0WFkzVFNOd3lucDJBUHhpWVdyTnMya3ZTSXpMT0dabVhodlRPVmpuSk9iRUUxdnJMMWxkVWVQSno5cUxSUGw2SHprRHVnU1V3VHJCTnFLdEQyVFVveUZ1ZURyanMwSXg1M0N6STZ3T0N3YmM5TnBxeDg2LXBxMnlnd0p2X2RnWGxmbTZLcnY1?oc=5\n\nMontenegro's parliament voted unanimously to abolish compulsory pension contributions, while the president warned of a historic 550-million-euro budget deficit.\n\n🎧 https://open.spotify.com/episode/3OAlDjSHZ9Ab11wvyAbvFY\n\nAI-generated newscast about real news. Sources: vijesti.me, The Region, Слободен печат.",
+        "tiktok": "Montenegro scrapped pension taxes before even passing a budget. Headline: vijesti.me. Full episode: link in bio. AI-generated newscast about real news. Sources: vijesti.me, The Region, Слободен печат. #Montenegro #Balkans #Economy #Pensions #EuroOnTheRocks",
+        "youtube_title": "Montenegro scrapped pension taxes before even passing a budget. #Shorts",
+        "youtube_description": "Montenegro's parliament voted unanimously to abolish compulsory pension contributions, while the president warned of a historic 550-million-euro budget deficit.\n\nHeadline shown: “Milatović promulgated laws from the \"Euro model\", except for the law abolishing pension contributions” (vijesti.me) https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbk13SjU4RFVVTGNEVHZfbDE0c2lrVlBRRHZYWWYzREpqX1lmVVJkQkdFU3JYME41TGdoWENFb3otSURMNVE2U2RtRG10TmFldmM3SjdUd012UWJtbWhNWkNnb0ZvYWdjeDRFMHYzQzRrdmE3V29EeDFZaW15dGVKWklUc2JMOEFuUm15NmI1SnBhX19ZMzlFM3BCYmIxaERHd1FrNVkzaXRWeGZKNWpHVlBjOUZ4TkttUzhicEhBemNVSGlMdjIyZF82U1NYdm5Rdmk5aGxHUTRtUGZiMVHSAcwBQVVfeXFMTjZWUnpvanROVWNBR0VSUENiMDhNT3l4QUtNbGx2NGJ5d2J6MU1GRFVzRWhjSWh3MnVrLUNuNkFWU3ROOXJ0WFkzVFNOd3lucDJBUHhpWVdyTnMya3ZTSXpMT0dabVhodlRPVmpuSk9iRUUxdnJMMWxkVWVQSno5cUxSUGw2SHprRHVnU1V3VHJCTnFLdEQyVFVveUZ1ZURyanMwSXg1M0N6STZ3T0N3YmM5TnBxeDg2LXBxMnlnd0p2X2RnWGxmbTZLcnY1?oc=5\n\nFull episode: https://open.spotify.com/episode/3OAlDjSHZ9Ab11wvyAbvFY\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: vijesti.me, The Region, Слободен печат.\n\n#Shorts #Montenegro #Balkans #Economy #Pensions"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-31T17:15:00+00:00"
+    },
+    {
+      "id": "reel_3",
+      "kind": "reel",
+      "story": 3,
+      "time": "17:30",
+      "assets": [
+        "story3_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇺🇦 A Forty-Eight-Hour New Year Ceasefire and Massive Prisoner Swap\n\nA 48-hour New Year ceasefire took effect between Russia and Ukraine, accompanied by reciprocal prisoner exchanges brokered with help from Washington and the Emirates. While European leaders prepare formal communiqués, hundreds of families are getting their soldiers home for midnight. The brief pause marks the largest prisoner return of the war.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: BBC, Sky News, The Guardian, AFP.com.\n\n#Ukraine #Russia #Ceasefire #PrisonerSwap #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇺🇦 A Forty-Eight-Hour New Year Ceasefire and Massive Prisoner Swap\n\nA 48-hour New Year ceasefire took effect between Russia and Ukraine, accompanied by reciprocal prisoner exchanges brokered with help from Washington and the Emirates. While European leaders prepare formal communiqués, hundreds of families are getting their soldiers home for midnight. The brief pause marks the largest prisoner return of the war.\n\n🎧 Full episode: https://open.spotify.com/episode/3OAlDjSHZ9Ab11wvyAbvFY\n\nAI-generated newscast about real news. Sources: BBC, Sky News, The Guardian, AFP.com.",
+        "tiktok": "A 48-hour New Year ceasefire pauses the war in Ukraine. Full episode: link in bio. AI-generated newscast about real news. Sources: BBC, Sky News, The Guardian, AFP.com. #Ukraine #Russia #Ceasefire #PrisonerSwap #EuroOnTheRocks",
+        "youtube_title": "Russia and Ukraine Begin 48-Hour New Year Ceasefire #Shorts",
+        "youtube_description": "A 48-hour New Year ceasefire between Russia and Ukraine took effect alongside a major exchange returning hundreds of prisoners of war.\n\nFull episode: https://open.spotify.com/episode/3OAlDjSHZ9Ab11wvyAbvFY\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: BBC, Sky News, The Guardian, AFP.com.\n\n#Shorts #Ukraine #Russia #Ceasefire #PrisonerSwap"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2026-12-31T20:30:00+00:00"
+    }
+  ],
+  "files": {
+    "carousel_00_cover": "carousel_00_cover.png",
+    "carousel_01": "carousel_01_eu.png",
+    "card_1": "story1_card_vertical.png",
+    "quote_1": "story1_quote_square.png",
+    "headline_1": "story1_headline_square.png",
+    "carousel_02": "carousel_02_portugal.png",
+    "card_2": "story2_card_vertical.png",
+    "quote_2": "story2_quote_square.png",
+    "headline_2": "story2_headline_square.png",
+    "carousel_03": "carousel_03_ukraine.png",
+    "card_3": "story3_card_vertical.png",
+    "quote_3": "story3_quote_square.png",
+    "headline_3": "story3_headline_square.png",
+    "carousel_04": "carousel_04_montenegro.png",
+    "card_4": "story4_card_vertical.png",
+    "quote_4": "story4_quote_square.png",
+    "headline_4": "story4_headline_square.png",
+    "carousel_99_cta": "carousel_99_cta.png",
+    "reel_1": "story1_audiogram.mp4",
+    "reel_2": "story2_audiogram.mp4",
+    "reel_3": "story3_audiogram.mp4",
+    "headline_video_4": "story4_headline_video.mp4"
+  },
+  "hosted": true,
+  "drive_folder": "https://drive.google.com/drive/folders/1jRjI7_S9ock0M6VGh-UANtXUwmAscRyj"
+}
