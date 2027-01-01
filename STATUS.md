@@ -2,6 +2,18 @@
 
 Updated automatically after every run.
 
+## 2027-01-01 · Vilnius Takes the Chair, Tirana Takes the Hose
+
+Pack: https://drive.google.com/drive/folders/1Jvsda7Wly7iOnCLsTIPvjh9FNiSq1HgD
+
+| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
+|---|---|---|---|---|---|
+| 2027-01-01T12:00 | reel_1 | pending | pending | pending | disabled |
+| 2027-01-01T13:45 | carousel | pending | pending | - | - |
+| 2027-01-01T15:00 | reel_2 | pending | pending | pending | disabled |
+| 2027-01-01T17:15 | headline_4 | pending | pending | pending | disabled |
+| 2027-01-01T20:30 | reel_3 | pending | pending | pending | disabled |
+
 ## 2026-12-31 · The Chocolate Log Needs Papers
 
 Pack: https://drive.google.com/drive/folders/1jRjI7_S9ock0M6VGh-UANtXUwmAscRyj
@@ -73,15 +85,3 @@ Pack: https://drive.google.com/drive/folders/1OcEOcc2yHBE1LQsCE5oBXiOGll1mDk2R
 | 2026-12-26T15:00 | reel_2 | done: reel upload: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError" | done ([view](https://www.facebook.com/1066257023180680)) | done ([view](https://youtube.com/shorts/6db6kvBxAXs)) | disabled |
 | 2026-12-26T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/Dha40bpz_-D/)) | done ([view](https://www.facebook.com/1899758698011859)) | done ([view](https://youtube.com/shorts/SGjN8SOkYWE)) | disabled |
 | 2026-12-26T20:30 | reel_3 | done ([view](https://www.instagram.com/reel/DhbPxCAul1z/)) | done ([view](https://www.facebook.com/2290323204885532)) | done ([view](https://youtube.com/shorts/N3K-YLsg-BM)) | disabled |
-
-## 2026-12-25 · One Object Over Finland
-
-Pack: https://drive.google.com/drive/folders/1G96ql8o2K4SaQsoUoJnZ9kh1oyNGxknl
-
-| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
-|---|---|---|---|---|---|
-| 2026-12-25T12:00 | reel_1 | done ([view](https://www.instagram.com/reel/DhXulIup0Dz/)) | done ([view](https://www.facebook.com/30352558710996138)) | done ([view](https://youtube.com/shorts/4HDjwmDPma4)) | disabled |
-| 2026-12-25T13:45 | carousel | done ([view](https://www.instagram.com/p/DhX8XSPoHVd/)) | done ([view](https://www.facebook.com/1537853982738883_122117281053562549)) | - | - |
-| 2026-12-25T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/DhYDPtEyfik/)) | done ([view](https://www.facebook.com/3062623320740297)) | done ([view](https://youtube.com/shorts/b65X6IH7DyA)) | disabled |
-| 2026-12-25T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/DhYTP2IIKSP/)) | done ([view](https://www.facebook.com/4708491489471858)) | done ([view](https://youtube.com/shorts/8oto66goUTM)) | disabled |
-| 2026-12-25T20:30 | reel_3 | done ([view](https://www.instagram.com/reel/DhYqRp_IbVX/)) | done ([view](https://www.facebook.com/1703489111457762)) | done ([view](https://youtube.com/shorts/lqnruPUDUKM)) | disabled |

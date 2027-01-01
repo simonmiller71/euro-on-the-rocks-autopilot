@@ -1,0 +1,426 @@
+{
+  "day": "2027-01-01",
+  "title": "Vilnius Takes the Chair, Tirana Takes the Hose",
+  "spotify_url": "https://open.spotify.com/episode/0KyO6P0VfR5V9TTfpuEU9z",
+  "plan_source": "gemini",
+  "factcheck_status": "ok",
+  "factcheck_problems": [],
+  "stories": [
+    {
+      "country": "European Union",
+      "flag": "🇪🇺",
+      "kicker": "EU",
+      "headline": "The EU Shuts the Door on Russian LNG, With Asterisks",
+      "dek": "A full ban on Russian liquefied natural gas took effect at midnight, backed by severe fines and carved out with national exceptions.",
+      "stats": [
+        {
+          "value": "€40M",
+          "label": "maximum baseline fine"
+        },
+        {
+          "value": "54.5%",
+          "label": "EU gas storage level"
+        }
+      ],
+      "quote_sentences": [
+        25,
+        25
+      ],
+      "clip_sentences": [
+        17,
+        18
+      ],
+      "outlets": [
+        "Eunews",
+        "ClashReport",
+        "Upstream Online",
+        "AL Circle"
+      ],
+      "hashtags": [
+        "#EUEnergy",
+        "#RussianGas",
+        "#LNG",
+        "#Sanctions"
+      ],
+      "blurb": "The EU's full ban on Russian LNG took effect at midnight, closing older contracts and threatening violators with fines up to 40 million euros or triple the deal's value. Naturally, landlocked capitals and maritime states carved out their preferred exemptions first. Every member signed the same text, but everyone read a different clause.",
+      "tiktok_line": "The EU finally banned Russian LNG, but kept the fine print very handy.",
+      "youtube_title": "EU Bans Russian LNG at Midnight—With Exceptions",
+      "id": 1,
+      "quote": "Every capital has signed the same regulation and read a different paragraph first.",
+      "clip_text": "Now the last legal route for Russian liquefied gas into the Union is closed, with fines for companies that break the rules running to forty million euros, or a share of worldwide turnover, or three times the value of the deal, whichever frightens the boardroom most. The figures explain why this took so long.",
+      "press": {
+        "title": "Russian LNG Ban Takes Effect in EU as Some Pipeline Gas Continues",
+        "outlet": "ClashReport",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdkhKc2M3ZEVQVGxSY0JheEkwbDdjM211Unl1aW4yVkZXUzM3WEh3NEVEejRudXlLMzlYT1RvWXJtQ2RCa3UyVXRPamxuNXE3em50eHJ6czRvX2ZjR1lYTTJqWGFaZFdFR3RhbG5FcVZsVlFkeXo1QnVzWW5sQjZ1WExkTTY3NUVMbXhqQnZTc3lSaDM2Z0Z4ZVNiMExZRGdnb3RaZTg1Q1lkbXktbWFncVRrdWRCMU1TMGh0ZFJ3?oc=5",
+        "date": "2027-01-01"
+      }
+    },
+    {
+      "country": "Albania",
+      "flag": "🇦🇱",
+      "kicker": "ALBANIA",
+      "headline": "Tirana Rings In the New Year With Fireworks and Water Cannon",
+      "dek": "Protesters and concertgoers shared Skanderbeg Square until police deployed a water cannon outside the Prime Minister's office.",
+      "stats": [],
+      "quote_sentences": [
+        32,
+        32
+      ],
+      "clip_sentences": [
+        30,
+        32
+      ],
+      "outlets": [
+        "Balkanweb.com"
+      ],
+      "hashtags": [
+        "#Albania",
+        "#Tirana",
+        "#FlamingoRevolution",
+        "#EdiRama"
+      ],
+      "blurb": "Tirana celebrated New Year's Eve with a municipal concert and an anti-government rally sharing the very same square. By the early hours, fireworks were aimed at the Prime Minister's office and police responded with a water cannon. No injuries were reported, which locally counts as an orderly evening.",
+      "tiktok_line": "Tirana rang in the New Year with municipal fireworks and a police water cannon.",
+      "youtube_title": "Tirana New Year: Fireworks, Protests, and a Water Cannon",
+      "id": 2,
+      "quote": "No injuries or arrests were reported, which in Tirana these days counts as a fairly gentle evening.",
+      "clip_text": "The municipal concert and fireworks went ahead in Skanderbeg Square, and so did the anti government protest, now past its two hundredth day. In the small hours the protest moved to the Prime Minister's office, fireworks were thrown toward the building, and police answered with a water cannon. No injuries or arrests were reported, which in Tirana these days counts as a fairly gentle evening.",
+      "press": {
+        "title": "VIDEO/ Tensions in front of the Prime Minister's Office, protesters throw fireworks, police disperse the crowd with pressurized water",
+        "outlet": "Balkanweb.com",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPY0xQd2RwNWhUT2oteDE4bGg4NHhnQkhISEJLMHdDb3RKVHU2UUozUHdNMUk2Q25rVS1kenRwaWZIaGNKZ0JiOWlucjdabkh2MEI4aEZvNnYxeFQ2djRqMVRSSmFmNEFpQnliRmg4OHFIcW1sdkNFQWozTjN4aW1saVF0dkdOZTNodWx3OWtQclN4ZG4zc2JwSThHQ3ZERDZQMlQ5MzV3TjNzWjljaXR0T0JYUzcteTZ4X2pxT0IwcC1MMFQ1MVYtYWxXaHVHbUpPWE52NDNickVFNHByRkNPVjVqMlloaFFjQXdheDBB?oc=5",
+        "date": "2027-01-01"
+      }
+    },
+    {
+      "country": "Lithuania",
+      "flag": "🇱🇹",
+      "kicker": "LITHUANIA",
+      "headline": "Vilnius Takes the EU Chair With Defence on Its Doorstep",
+      "dek": "Lithuania took over the rotating EU Council presidency from Ireland, prioritising security, defence, and unresolved budget files.",
+      "stats": [],
+      "quote_sentences": [
+        8,
+        9
+      ],
+      "clip_sentences": [
+        3,
+        4
+      ],
+      "outlets": [
+        "Bugün Kıbrıs",
+        "Anadolu Ajansı",
+        "Türkiye Today",
+        "Susisiekimo ministerija"
+      ],
+      "hashtags": [
+        "#Lithuania",
+        "#EU2027",
+        "#EUCouncil",
+        "#Vilnius"
+      ],
+      "blurb": "Lithuania has inherited the rotating EU Council presidency, tasked with herding 27 member states through roughly 430 policy files. Bordering Russia and Belarus, Vilnius places territorial defence and Ukraine support at the top of its agenda. That sounds rather different in Madrid or Budapest, but Lithuania now controls the schedule.",
+      "tiktok_line": "Lithuania takes the EU chair, herding 27 countries while staring down Russia.",
+      "youtube_title": "Lithuania Takes Over the EU Presidency",
+      "id": 3,
+      "quote": "That is Lithuania speaking from its own geography, with Russia and Belarus on its doorstep. It is not the same speech you would hear in Madrid, where the argument is about farm money, or in Budapest, where the argument is about not paying for other people's wars.",
+      "clip_text": "We begin in Vilnius, because Lithuania has taken over the rotating presidency of the Council of the European Union from Ireland for the first six months of the year. Lithuania is a country of fewer than three million people, and it now gets to chair the meetings, set the order of business, and try to herd twenty seven governments through roughly four hundred and thirty files.",
+      "press": {
+        "title": "Lithuania takes over the EU presidency: Ireland's presidency comes to an end.",
+        "outlet": "Bugün Kıbrıs",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN0tWMzZENFphOWpYeEROeW9JNHJCNHZVZVBvT2dRLWFiU1VQOEswRGZRY3QzWnBiSkNadEVzWlA0UUVDX3E2czNBNzBxTEFSLVR5MGtqaEZ1eG1MUXZrb3BwQTIxU1ZKMUxtdDFCcU11TVd4NXR1WG13cHliMC1HZHotLVozX3hYLWxzUkVENHJqOEZjZklXVXlLRmVtYi1LWVQ2QkMtM21oamc?oc=5",
+        "date": "2026-12-30"
+      }
+    },
+    {
+      "country": "Montenegro",
+      "flag": "🇲🇪",
+      "kicker": "MONTENEGRO",
+      "headline": "Montenegro Adopts Its Budget Hours Before the Deadline",
+      "dek": "Parliament passed a five-billion-euro national budget on New Year's Eve without opposition votes, facing hefty debt repayments.",
+      "stats": [
+        {
+          "value": "43-0",
+          "label": "parliamentary vote"
+        },
+        {
+          "value": "€539M",
+          "label": "planned deficit"
+        }
+      ],
+      "quote_sentences": [
+        39,
+        39
+      ],
+      "clip_sentences": [
+        36,
+        37
+      ],
+      "outlets": [
+        "vijesti.me",
+        "nap.ba"
+      ],
+      "hashtags": [
+        "#Montenegro",
+        "#Podgorica",
+        "#EUExpansion",
+        "#Balkans"
+      ],
+      "blurb": "Montenegro's parliament passed its annual five-billion-euro budget on New Year's Eve, just hours before the legal deadline. The vote cleared 43-0, though auditors warn extra borrowing may be needed to cover upcoming liabilities. Podgorica still aims for the EU, provided neighbouring capitals close their checklists.",
+      "tiktok_line": "Montenegro passed its national budget with mere hours left on the clock.",
+      "youtube_title": "Montenegro Passes Budget at the Final Hour",
+      "id": 4,
+      "quote": "Montenegro also wants into the Union, and Croatia still has its bilateral list to settle before chapters close, so Podgorica can pass its budget and still find the door to Brussels guarded by a neighbour with a notebook.",
+      "clip_text": "A quieter small country story from Montenegro, where parliament finally adopted the budget for this year on New Year's Eve, hours before the deadline, with forty three votes in favour and none against. The budget is worth just over five billion euros, with a planned deficit of five hundred and thirty nine million, and more than a billion in old debts to repay this year.",
+      "press": {
+        "title": "European Union: Montenegro on New Year's Eve Without a Budget, Prime Minister Is Restructuring the Government",
+        "outlet": "vijesti.me",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOcThvR2xNdXRUOXhodlQxdVpUeTVmejVBd3M3cHFCeGpqN3VaczB3ckJfbU5xd21kR3pzbk84a1BrZTluUHJ4YU80amlod21ya0VBVVd2WWJKZC1ITkFWbEEza1hCa3UxQmFVYXJuUnJQS0hCRVllVE9lRDNTTnN3R3RXWkdQWEU3RlZ6ZlBGR082ZHJHZ2tSY0VIcTJvajRTQmNfLU1waU02Q0VmQ0ZhSVNnS0pEdWR5R0dlV21GOFBuY1FEYVFnVVhRSGZIbzRyRHJUNDdYTGJ3VWJVUUROdnNVdVhiS25wbVBPRkFUWmxfaXVtc0hXb3dR0gHqAUFVX3lxTE9wQXBrT3J6bnkxbWxiN3VUblpxbkVnSUk4TXlLNkFDQUo0MGxzOEpiSGZleGhMUDVIWW5NTldmOW5Eazl2NVNJWjF5ZnZBTkdfZWZpcGlyTG01SDBYNmhXeUpxcDh0TUREd2J6SmJrbkRGaUtxX05TUGRKNEhBVGJYYlEwd0hpOXBqNkFORGVkQmFhdFc0dGRxVmlRSmQyX3E4Tndkc0hyQlNNb2tWcEdOT0dSbEZEMGoySU5JbjRaN1RGZHE1TzNULWJUci1OSzA3TDVYVmpTUFFSbE9fZUJLQWV5cUIycTZRQQ?oc=5",
+        "date": "2026-12-31"
+      }
+    }
+  ],
+  "clips": {
+    "1": {
+      "file": "story1_audiogram.mp4",
+      "start": 140.44,
+      "end": 162.22,
+      "seconds": 21.8,
+      "aligned": false
+    },
+    "2": {
+      "file": "story2_audiogram.mp4",
+      "start": 267.35,
+      "end": 293.91,
+      "seconds": 26.6,
+      "aligned": false
+    },
+    "3": {
+      "file": "story3_audiogram.mp4",
+      "start": 29.44,
+      "end": 56.0,
+      "seconds": 26.6,
+      "aligned": false
+    },
+    "headline_4": {
+      "file": "story4_headline_video.mp4",
+      "start": 355.27,
+      "end": 370.69,
+      "seconds": 15.4,
+      "aligned": false
+    }
+  },
+  "posts": [
+    {
+      "id": "reel_1",
+      "kind": "reel",
+      "story": 1,
+      "time": "09:00",
+      "assets": [
+        "story1_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇪🇺 The EU Shuts the Door on Russian LNG, With Asterisks\n\nThe EU's full ban on Russian LNG took effect at midnight, closing older contracts and threatening violators with fines up to 40 million euros or triple the deal's value. Naturally, landlocked capitals and maritime states carved out their preferred exemptions first. Every member signed the same text, but everyone read a different clause.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Eunews, ClashReport, Upstream Online, AL Circle.\n\n#EUEnergy #RussianGas #LNG #Sanctions #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇪🇺 The EU Shuts the Door on Russian LNG, With Asterisks\n\nThe EU's full ban on Russian LNG took effect at midnight, closing older contracts and threatening violators with fines up to 40 million euros or triple the deal's value. Naturally, landlocked capitals and maritime states carved out their preferred exemptions first. Every member signed the same text, but everyone read a different clause.\n\n🎧 Full episode: https://open.spotify.com/episode/0KyO6P0VfR5V9TTfpuEU9z\n\nAI-generated newscast about real news. Sources: Eunews, ClashReport, Upstream Online, AL Circle.",
+        "tiktok": "The EU finally banned Russian LNG, but kept the fine print very handy. Full episode: link in bio. AI-generated newscast about real news. Sources: Eunews, ClashReport, Upstream Online, AL Circle. #EUEnergy #RussianGas #LNG #Sanctions #EuroOnTheRocks",
+        "youtube_title": "EU Bans Russian LNG at Midnight—With Exceptions #Shorts",
+        "youtube_description": "A full ban on Russian liquefied natural gas took effect at midnight, backed by severe fines and carved out with national exceptions.\n\nFull episode: https://open.spotify.com/episode/0KyO6P0VfR5V9TTfpuEU9z\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Eunews, ClashReport, Upstream Online, AL Circle.\n\n#Shorts #EUEnergy #RussianGas #LNG #Sanctions"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2027-01-01T12:00:00+00:00"
+    },
+    {
+      "id": "carousel",
+      "kind": "carousel",
+      "story": null,
+      "time": "10:45",
+      "assets": [
+        "carousel_00_cover.png",
+        "carousel_01_eu.png",
+        "carousel_02_albania.png",
+        "carousel_03_lithuania.png",
+        "carousel_04_montenegro.png",
+        "carousel_99_cta.png"
+      ],
+      "caption": {
+        "instagram": "How Europe opened 2027: bans, presidences, budgets, and a midnight hose. ⬅️ Swipe for today in Europe.\n\n1. 🇪🇺 The EU Shuts the Door on Russian LNG, With Asterisks\n2. 🇦🇱 Tirana Rings In the New Year With Fireworks and Water Cannon\n3. 🇱🇹 Vilnius Takes the EU Chair With Defence on Its Doorstep\n4. 🇲🇪 Montenegro Adopts Its Budget Hours Before the Deadline\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: AL Circle, Anadolu Ajansı, Balkanweb.com, Bugün Kıbrıs, ClashReport, Eunews, Susisiekimo ministerija, Türkiye Today, Upstream Online, nap.ba, vijesti.me.\n\n#EUEnergy #RussianGas #Albania #Tirana #Lithuania #EU2027 #Montenegro #Podgorica #EuroOnTheRocks #Europe",
+        "facebook": "Vilnius Takes the Chair, Tirana Takes the Hose: New Year, new bans, old grudges, and midnight water cannon.\n\n🇪🇺 A full ban on Russian liquefied natural gas took effect at midnight, backed by severe fines and carved out with national exceptions.\n🇦🇱 Protesters and concertgoers shared Skanderbeg Square until police deployed a water cannon outside the Prime Minister's office.\n🇱🇹 Lithuania took over the rotating EU Council presidency from Ireland, prioritising security, defence, and unresolved budget files.\n🇲🇪 Parliament passed a five-billion-euro national budget on New Year's Eve without opposition votes, facing hefty debt repayments.\n\n🎧 Listen: https://open.spotify.com/episode/0KyO6P0VfR5V9TTfpuEU9z\n\nAI-generated newscast about real news. Sources: AL Circle, Anadolu Ajansı, Balkanweb.com, Bugün Kıbrıs, ClashReport, Eunews, Susisiekimo ministerija, Türkiye Today, Upstream Online, nap.ba, vijesti.me."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2027-01-01T13:45:00+00:00"
+    },
+    {
+      "id": "reel_2",
+      "kind": "reel",
+      "story": 2,
+      "time": "12:00",
+      "assets": [
+        "story2_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇦🇱 Tirana Rings In the New Year With Fireworks and Water Cannon\n\nTirana celebrated New Year's Eve with a municipal concert and an anti-government rally sharing the very same square. By the early hours, fireworks were aimed at the Prime Minister's office and police responded with a water cannon. No injuries were reported, which locally counts as an orderly evening.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Balkanweb.com.\n\n#Albania #Tirana #FlamingoRevolution #EdiRama #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇦🇱 Tirana Rings In the New Year With Fireworks and Water Cannon\n\nTirana celebrated New Year's Eve with a municipal concert and an anti-government rally sharing the very same square. By the early hours, fireworks were aimed at the Prime Minister's office and police responded with a water cannon. No injuries were reported, which locally counts as an orderly evening.\n\n🎧 Full episode: https://open.spotify.com/episode/0KyO6P0VfR5V9TTfpuEU9z\n\nAI-generated newscast about real news. Sources: Balkanweb.com.",
+        "tiktok": "Tirana rang in the New Year with municipal fireworks and a police water cannon. Full episode: link in bio. AI-generated newscast about real news. Sources: Balkanweb.com. #Albania #Tirana #FlamingoRevolution #EdiRama #EuroOnTheRocks",
+        "youtube_title": "Tirana New Year: Fireworks, Protests, and a Water Cannon #Shorts",
+        "youtube_description": "Protesters and concertgoers shared Skanderbeg Square until police deployed a water cannon outside the Prime Minister's office.\n\nFull episode: https://open.spotify.com/episode/0KyO6P0VfR5V9TTfpuEU9z\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Balkanweb.com.\n\n#Shorts #Albania #Tirana #FlamingoRevolution #EdiRama"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2027-01-01T15:00:00+00:00"
+    },
+    {
+      "id": "headline_4",
+      "kind": "video",
+      "story": 4,
+      "time": "14:15",
+      "assets": [
+        "story4_headline_video.mp4"
+      ],
+      "caption": {
+        "instagram": "🇲🇪 Montenegro passed its national budget with mere hours left on the clock.\n\nParliament passed a five-billion-euro national budget on New Year's Eve without opposition votes, facing hefty debt repayments.\n\n🎧 Full episode on Spotify, link in bio.\n\nHeadline: vijesti.me. AI-generated newscast about real news. Sources: vijesti.me, nap.ba.\n\n#Montenegro #Podgorica #EUExpansion #Balkans #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇲🇪 Montenegro passed its national budget with mere hours left on the clock.\n\n“European Union: Montenegro on New Year's Eve Without a Budget, Prime Minister Is Restructuring the Government” (vijesti.me): https://news.google.com/rss/articles/CBMi-gFBVV95cUxOcThvR2xNdXRUOXhodlQxdVpUeTVmejVBd3M3cHFCeGpqN3VaczB3ckJfbU5xd21kR3pzbk84a1BrZTluUHJ4YU80amlod21ya0VBVVd2WWJKZC1ITkFWbEEza1hCa3UxQmFVYXJuUnJQS0hCRVllVE9lRDNTTnN3R3RXWkdQWEU3RlZ6ZlBGR082ZHJHZ2tSY0VIcTJvajRTQmNfLU1waU02Q0VmQ0ZhSVNnS0pEdWR5R0dlV21GOFBuY1FEYVFnVVhRSGZIbzRyRHJUNDdYTGJ3VWJVUUROdnNVdVhiS25wbVBPRkFUWmxfaXVtc0hXb3dR0gHqAUFVX3lxTE9wQXBrT3J6bnkxbWxiN3VUblpxbkVnSUk4TXlLNkFDQUo0MGxzOEpiSGZleGhMUDVIWW5NTldmOW5Eazl2NVNJWjF5ZnZBTkdfZWZpcGlyTG01SDBYNmhXeUpxcDh0TUREd2J6SmJrbkRGaUtxX05TUGRKNEhBVGJYYlEwd0hpOXBqNkFORGVkQmFhdFc0dGRxVmlRSmQyX3E4Tndkc0hyQlNNb2tWcEdOT0dSbEZEMGoySU5JbjRaN1RGZHE1TzNULWJUci1OSzA3TDVYVmpTUFFSbE9fZUJLQWV5cUIycTZRQQ?oc=5\n\nParliament passed a five-billion-euro national budget on New Year's Eve without opposition votes, facing hefty debt repayments.\n\n🎧 https://open.spotify.com/episode/0KyO6P0VfR5V9TTfpuEU9z\n\nAI-generated newscast about real news. Sources: vijesti.me, nap.ba.",
+        "tiktok": "Montenegro passed its national budget with mere hours left on the clock. Headline: vijesti.me. Full episode: link in bio. AI-generated newscast about real news. Sources: vijesti.me, nap.ba. #Montenegro #Podgorica #EUExpansion #Balkans #EuroOnTheRocks",
+        "youtube_title": "Montenegro passed its national budget with mere hours left on the clock. #Shorts",
+        "youtube_description": "Parliament passed a five-billion-euro national budget on New Year's Eve without opposition votes, facing hefty debt repayments.\n\nHeadline shown: “European Union: Montenegro on New Year's Eve Without a Budget, Prime Minister Is Restructuring the Government” (vijesti.me) https://news.google.com/rss/articles/CBMi-gFBVV95cUxOcThvR2xNdXRUOXhodlQxdVpUeTVmejVBd3M3cHFCeGpqN3VaczB3ckJfbU5xd21kR3pzbk84a1BrZTluUHJ4YU80amlod21ya0VBVVd2WWJKZC1ITkFWbEEza1hCa3UxQmFVYXJuUnJQS0hCRVllVE9lRDNTTnN3R3RXWkdQWEU3RlZ6ZlBGR082ZHJHZ2tSY0VIcTJvajRTQmNfLU1waU02Q0VmQ0ZhSVNnS0pEdWR5R0dlV21GOFBuY1FEYVFnVVhRSGZIbzRyRHJUNDdYTGJ3VWJVUUROdnNVdVhiS25wbVBPRkFUWmxfaXVtc0hXb3dR0gHqAUFVX3lxTE9wQXBrT3J6bnkxbWxiN3VUblpxbkVnSUk4TXlLNkFDQUo0MGxzOEpiSGZleGhMUDVIWW5NTldmOW5Eazl2NVNJWjF5ZnZBTkdfZWZpcGlyTG01SDBYNmhXeUpxcDh0TUREd2J6SmJrbkRGaUtxX05TUGRKNEhBVGJYYlEwd0hpOXBqNkFORGVkQmFhdFc0dGRxVmlRSmQyX3E4Tndkc0hyQlNNb2tWcEdOT0dSbEZEMGoySU5JbjRaN1RGZHE1TzNULWJUci1OSzA3TDVYVmpTUFFSbE9fZUJLQWV5cUIycTZRQQ?oc=5\n\nFull episode: https://open.spotify.com/episode/0KyO6P0VfR5V9TTfpuEU9z\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: vijesti.me, nap.ba.\n\n#Shorts #Montenegro #Podgorica #EUExpansion #Balkans"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2027-01-01T17:15:00+00:00"
+    },
+    {
+      "id": "reel_3",
+      "kind": "reel",
+      "story": 3,
+      "time": "17:30",
+      "assets": [
+        "story3_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇱🇹 Vilnius Takes the EU Chair With Defence on Its Doorstep\n\nLithuania has inherited the rotating EU Council presidency, tasked with herding 27 member states through roughly 430 policy files. Bordering Russia and Belarus, Vilnius places territorial defence and Ukraine support at the top of its agenda. That sounds rather different in Madrid or Budapest, but Lithuania now controls the schedule.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Bugün Kıbrıs, Anadolu Ajansı, Türkiye Today, Susisiekimo ministerija.\n\n#Lithuania #EU2027 #EUCouncil #Vilnius #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇱🇹 Vilnius Takes the EU Chair With Defence on Its Doorstep\n\nLithuania has inherited the rotating EU Council presidency, tasked with herding 27 member states through roughly 430 policy files. Bordering Russia and Belarus, Vilnius places territorial defence and Ukraine support at the top of its agenda. That sounds rather different in Madrid or Budapest, but Lithuania now controls the schedule.\n\n🎧 Full episode: https://open.spotify.com/episode/0KyO6P0VfR5V9TTfpuEU9z\n\nAI-generated newscast about real news. Sources: Bugün Kıbrıs, Anadolu Ajansı, Türkiye Today, Susisiekimo ministerija.",
+        "tiktok": "Lithuania takes the EU chair, herding 27 countries while staring down Russia. Full episode: link in bio. AI-generated newscast about real news. Sources: Bugün Kıbrıs, Anadolu Ajansı, Türkiye Today, Susisiekimo ministerija. #Lithuania #EU2027 #EUCouncil #Vilnius #EuroOnTheRocks",
+        "youtube_title": "Lithuania Takes Over the EU Presidency #Shorts",
+        "youtube_description": "Lithuania took over the rotating EU Council presidency from Ireland, prioritising security, defence, and unresolved budget files.\n\nFull episode: https://open.spotify.com/episode/0KyO6P0VfR5V9TTfpuEU9z\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Bugün Kıbrıs, Anadolu Ajansı, Türkiye Today, Susisiekimo ministerija.\n\n#Shorts #Lithuania #EU2027 #EUCouncil #Vilnius"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2027-01-01T20:30:00+00:00"
+    }
+  ],
+  "files": {
+    "carousel_00_cover": "carousel_00_cover.png",
+    "carousel_01": "carousel_01_eu.png",
+    "card_1": "story1_card_vertical.png",
+    "quote_1": "story1_quote_square.png",
+    "headline_1": "story1_headline_square.png",
+    "carousel_02": "carousel_02_albania.png",
+    "card_2": "story2_card_vertical.png",
+    "quote_2": "story2_quote_square.png",
+    "headline_2": "story2_headline_square.png",
+    "carousel_03": "carousel_03_lithuania.png",
+    "card_3": "story3_card_vertical.png",
+    "quote_3": "story3_quote_square.png",
+    "headline_3": "story3_headline_square.png",
+    "carousel_04": "carousel_04_montenegro.png",
+    "card_4": "story4_card_vertical.png",
+    "quote_4": "story4_quote_square.png",
+    "headline_4": "story4_headline_square.png",
+    "carousel_99_cta": "carousel_99_cta.png",
+    "reel_1": "story1_audiogram.mp4",
+    "reel_2": "story2_audiogram.mp4",
+    "reel_3": "story3_audiogram.mp4",
+    "headline_video_4": "story4_headline_video.mp4"
+  },
+  "hosted": true,
+  "drive_folder": "https://drive.google.com/drive/folders/1Jvsda7Wly7iOnCLsTIPvjh9FNiSq1HgD"
+}
