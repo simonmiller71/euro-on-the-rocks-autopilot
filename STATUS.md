@@ -2,6 +2,18 @@
 
 Updated automatically after every run.
 
+## 2027-01-02 · The Geologists Opened the Gate
+
+Pack: https://drive.google.com/drive/folders/1oOGrmi0CR8UpOHcp1mb11iV6ycoOMIpS
+
+| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
+|---|---|---|---|---|---|
+| 2027-01-02T12:00 | reel_1 | pending | pending | pending | disabled |
+| 2027-01-02T13:45 | carousel | pending | pending | - | - |
+| 2027-01-02T15:00 | reel_2 | pending | pending | pending | disabled |
+| 2027-01-02T17:15 | headline_4 | pending | pending | pending | disabled |
+| 2027-01-02T20:30 | reel_3 | pending | pending | pending | disabled |
+
 ## 2027-01-01 · Vilnius Takes the Chair, Tirana Takes the Hose
 
 Pack: https://drive.google.com/drive/folders/1Jvsda7Wly7iOnCLsTIPvjh9FNiSq1HgD
@@ -73,15 +85,3 @@ Pack: https://drive.google.com/drive/folders/1vVvfgBAuYxufAQmWTPgfxntFMTlHr1Jz
 | 2026-12-27T15:00 | reel_2 | done: reel upload: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError" | done ([view](https://www.facebook.com/1845832479967254)) | done ([view](https://youtube.com/shorts/49vJCCeIRSA)) | disabled |
 | 2026-12-27T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/DhdcxU7hGkQ/)) | done ([view](https://www.facebook.com/1643132200417726)) | done ([view](https://youtube.com/shorts/HEBxddG4y-M)) | disabled |
 | 2026-12-27T20:30 | reel_3 | done ([view](https://www.instagram.com/reel/DhdzwhghyE0/)) | done ([view](https://www.facebook.com/1713231690590696)) | done ([view](https://youtube.com/shorts/iopZjodAR3Y)) | disabled |
-
-## 2026-12-26 · The Mayor, the Minister and the Bins
-
-Pack: https://drive.google.com/drive/folders/1OcEOcc2yHBE1LQsCE5oBXiOGll1mDk2R
-
-| Due (UTC) | Post | Instagram | Facebook | YouTube | TikTok |
-|---|---|---|---|---|---|
-| 2026-12-26T12:00 | reel_1 | done ([view](https://www.instagram.com/reel/DhaTk8HRB8q/)) | done ([view](https://www.facebook.com/30877599321826747)) | done ([view](https://youtube.com/shorts/_O8jX9jpxIs)) | disabled |
-| 2026-12-26T13:45 | carousel | done ([view](https://www.instagram.com/p/DhafqWPJW3c/)) | done ([view](https://www.facebook.com/1537853982738883_122117563959562549)) | - | - |
-| 2026-12-26T15:00 | reel_2 | done: reel upload: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError" | done ([view](https://www.facebook.com/1066257023180680)) | done ([view](https://youtube.com/shorts/6db6kvBxAXs)) | disabled |
-| 2026-12-26T17:15 | headline_4 | done ([view](https://www.instagram.com/reel/Dha40bpz_-D/)) | done ([view](https://www.facebook.com/1899758698011859)) | done ([view](https://youtube.com/shorts/SGjN8SOkYWE)) | disabled |
-| 2026-12-26T20:30 | reel_3 | done ([view](https://www.instagram.com/reel/DhbPxCAul1z/)) | done ([view](https://www.facebook.com/2290323204885532)) | done ([view](https://youtube.com/shorts/N3K-YLsg-BM)) | disabled |

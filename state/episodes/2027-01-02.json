@@ -1,0 +1,430 @@
+{
+  "day": "2027-01-02",
+  "title": "The Geologists Opened the Gate",
+  "spotify_url": "https://open.spotify.com/episode/5yvBg7cNgfkhDTdLdxQoYl",
+  "plan_source": "gemini",
+  "factcheck_status": "ok",
+  "factcheck_problems": [],
+  "stories": [
+    {
+      "country": "Greece",
+      "flag": "🇬🇷",
+      "kicker": "GREECE",
+      "headline": "Greece locks children under fifteen out of social media",
+      "dek": "Greece has become the first European Union member state to enforce a national social media age limit.",
+      "stats": [
+        {
+          "value": "15",
+          "label": "age limit"
+        },
+        {
+          "value": "6%",
+          "label": "max turnover fine"
+        }
+      ],
+      "quote_sentences": [
+        25,
+        31
+      ],
+      "clip_sentences": [
+        25,
+        27
+      ],
+      "outlets": [
+        "Euronews.com",
+        "Hürriyet Daily News",
+        "eKathimerini.com"
+      ],
+      "hashtags": [
+        "#Greece",
+        "#SocialMediaBan",
+        "#TechRegulation"
+      ],
+      "blurb": "Greece has decided that childhood should involve less doom scrolling and more actual weather. Platforms have until the end of February to deactivate underage accounts or face hefty fines.",
+      "tiktok_line": "Athens wants its children back from the algorithm.",
+      "youtube_title": "Greece Bars Children Under Fifteen From Social Media",
+      "id": 1,
+      "quote": "Greece has decided that childhood should involve less doom scrolling and more actual weather. From yesterday, Greece bars children under fifteen from social media, becoming the first European Union member state with a national age limit of this kind. The duty falls on the platforms, not on families, and parental consent does not override the ban. Age counts by birth year, and existing accounts are not exempt. Meta and TikTok have committed to begin deactivating underage accounts in early January and to finish by the end of February, with a first update due on the fifteenth of January. There are no fines for children or parents, but companies face penalties of up to six percent of worldwide annual turnover under European platform rules. Athens wants its children back from the algorithm.",
+      "clip_text": "Greece has decided that childhood should involve less doom scrolling and more actual weather. From yesterday, Greece bars children under fifteen from social media, becoming the first European Union member state with a national age limit of this kind. The duty falls on the platforms, not on families, and parental consent does not override the ban.",
+      "press": {
+        "title": "Greece becomes first EU country to enforce social media ban for under-15s",
+        "outlet": "Hürriyet Daily News",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcnB2OWRGUFVnUUF5NjlNaTE4US0xS3NSM05PVjNLUGVCdWdjYmN6NkhqUkQwMTRTa0N6VHFNNGg1NzJvaFR2X0xyMGFTdUtjRWFjUzQwbzlBUHpaT1FVby1NMFVERVBhWmZQSUpiejNiOE9CODZNTll5TVQtRjRaemhJMnRLb0UtMW1qU2JiSENBSlB5d2xBbFhUR3NjR2hURkJJQ1lNemhydWNucEo5b2xEaFQ?oc=5",
+        "date": "2027-01-02"
+      }
+    },
+    {
+      "country": "Lithuania",
+      "flag": "🇱🇹",
+      "kicker": "LITHUANIA",
+      "headline": "Lithuanian state gateway breached via geological survey",
+      "dek": "Attackers accessed data covering nearly three million users through a neglected side entrance in the state network.",
+      "stats": [
+        {
+          "value": "2.9M",
+          "label": "users affected"
+        },
+        {
+          "value": "30",
+          "label": "minutes of extraction"
+        }
+      ],
+      "quote_sentences": [
+        4,
+        4
+      ],
+      "clip_sentences": [
+        1,
+        2
+      ],
+      "outlets": [
+        "Cybernews",
+        "The 420.in"
+      ],
+      "hashtags": [
+        "#Lithuania",
+        "#CyberSecurity",
+        "#DataBreach"
+      ],
+      "blurb": "Europe started the new year by discovering that the weakest door in the building was the one nobody remembered locking. Attackers used the Geological Survey's connection to breach the electronic government gateway.",
+      "tiktok_line": "The weakest door was the one nobody remembered locking.",
+      "youtube_title": "Lithuanian State Gateway Breached Through Geological Survey",
+      "id": 2,
+      "quote": "Officials say the stolen material alone cannot open a bank or government account, which reassures like a locked door after someone copied the keys.",
+      "clip_text": "I am Justin, and Europe has started the new year by discovering that the weakest door in the building was the one nobody remembered locking. In Lithuania, attackers broke into the network of the Geological Survey on New Year's Eve, then used its normal connection to reach the electronic government gateway, the portal residents and companies use for public services.",
+      "press": {
+        "title": "Lithuania Government Portal Hacked, Data of 2.9 Million Users Stolen",
+        "outlet": "The 420.in",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaNGg0RnZFeVFHVUFPLXVjWjNQQXdZWWpSUUFCSk5xLVZjcUNHc3FPMnA5ZGJmUlltc2wyU1dsTXNBdW9OelhvMWgtUmEzZnVfc1hZS2Y0MFJfeFpFR2J1bWd1UHpBd214a0pHLU9B?oc=5",
+        "date": "2027-01-02"
+      }
+    },
+    {
+      "country": "Spain",
+      "flag": "🇪🇸",
+      "kicker": "SPAIN",
+      "headline": "Spanish delivery riders strike across the nation",
+      "dek": "Delivery couriers for major apps walked out for a second nationwide strike over pay and working conditions.",
+      "stats": [
+        {
+          "value": "45K+",
+          "label": "workers called out"
+        }
+      ],
+      "quote_sentences": [
+        39,
+        40
+      ],
+      "clip_sentences": [
+        33,
+        35
+      ],
+      "outlets": [
+        "POLITIS - To the point",
+        "Demócrata"
+      ],
+      "hashtags": [
+        "#Spain",
+        "#DeliveryRiders",
+        "#LaborStrike"
+      ],
+      "blurb": "Delivery riders for Glovo, Uber Eats and Just Eat kicked off the new year with a nationwide stoppage. The app can easily find your front door in the rain, but finding an agreed pay formula remains elusive.",
+      "tiktok_line": "The app finds your door in the rain, but not a pay formula.",
+      "youtube_title": "Spanish Delivery Riders Launch New Year Nationwide Strike",
+      "id": 3,
+      "quote": "The app can find your door in the rain. It has more trouble finding a pay formula everyone accepts.",
+      "clip_text": "In Spain, the street beat arrives on two wheels with a delivery box. Riders for Glovo, Uber Eats and Just Eat began a second nationwide strike at midnight on New Year's Day, running until nine o'clock this morning, after a first stoppage over Christmas. More than forty five thousand workers were called out, and the unions said participation was broad in the first hours, though no verified nationwide figure had been published.",
+      "press": {
+        "title": "Why Food Delivery Riders in Spain Are Striking Again on New Year's Day",
+        "outlet": "POLITIS - To the point",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT3k5ZXZ6NEtPczUzNnZQN3YyRHk4SHp5UnpoRjliNFRUNF9YMktiS1M3Z0hOSXMxZklOeV9wTUQzNlpJVmVsRGtvQXN4bmU0bjVzZGtObzd5QkRqT1plb2g0R2xEMU44ZGZHbURlbGRDcXEycEEteHdmNlRhRFdMUmhNZlU3QlRLRVVOY1FRUmZOX0o5al85NThNQnJRdE5aSXZvdDVTLWNmYjVV?oc=5",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "country": "Germany",
+      "flag": "🇩🇪",
+      "kicker": "GERMANY",
+      "headline": "German fuel prices jump as tax cut expires",
+      "dek": "A temporary fuel tax reduction expired at midnight, sending petrol and diesel prices higher before breakfast.",
+      "stats": [
+        {
+          "value": "17c",
+          "label": "per litre tax rise"
+        }
+      ],
+      "quote_sentences": [
+        47,
+        47
+      ],
+      "clip_sentences": [
+        41,
+        42
+      ],
+      "outlets": [
+        "AzerNews",
+        "BigGo Finance"
+      ],
+      "hashtags": [
+        "#Germany",
+        "#FuelPrices",
+        "#Economy"
+      ],
+      "blurb": "Germany began the year at the petrol pump, where a temporary tax cut expired right at midnight. Cheaper was never really on the menu, and annoying German motorists remains a proudly national pleasure.",
+      "tiktok_line": "Cheaper was never really on the menu in Berlin.",
+      "youtube_title": "German Fuel Prices Rise as Temporary Tax Cut Expires",
+      "id": 4,
+      "quote": "Cheaper was never really on the menu, and annoying German motorists remains a proudly national pleasure.",
+      "clip_text": "Germany began the year at the petrol pump, where the tax cut died at midnight and prices rose before breakfast. A temporary reduction worth nearly seventeen cents a litre including value added tax expired with the old year, and the rule allowing only one price rise a day at noon expired with it.",
+      "press": {
+        "title": "Fuel Discount Ends: German Pump Prices Jump by Up to 17 Cents at the Turn of the Year",
+        "outlet": "BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NQ2dRb1VnUWpxSTdmWWFHaUZIbzY1MEtUNzhzQ1Z3ZUlnYmpiR2YzUC1wcTB2djI0UGlLeGRMUDlCLUhESWdhQU5uaUNJcF9ya3ZVWGtnTUxCdXNnZGRlaEtmWTFzbGtJVTg4QzE3YURVRzYxWlE?oc=5",
+        "date": "2027-01-01"
+      }
+    }
+  ],
+  "clips": {
+    "1": {
+      "file": "story1_audiogram.mp4",
+      "start": 225.05,
+      "end": 247.67,
+      "seconds": 22.6,
+      "aligned": true
+    },
+    "2": {
+      "file": "story2_audiogram.mp4",
+      "start": 11.99,
+      "end": 34.55,
+      "seconds": 22.6,
+      "aligned": true
+    },
+    "3": {
+      "file": "story3_audiogram.mp4",
+      "start": 281.6,
+      "end": 308.18,
+      "seconds": 26.6,
+      "aligned": true
+    },
+    "headline_4": {
+      "file": "story4_headline_video.mp4",
+      "start": 396.88,
+      "end": 403.56,
+      "seconds": 6.7,
+      "aligned": true
+    }
+  },
+  "posts": [
+    {
+      "id": "reel_1",
+      "kind": "reel",
+      "story": 1,
+      "time": "09:00",
+      "assets": [
+        "story1_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇬🇷 Greece locks children under fifteen out of social media\n\nGreece has decided that childhood should involve less doom scrolling and more actual weather. Platforms have until the end of February to deactivate underage accounts or face hefty fines.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Euronews.com, Hürriyet Daily News, eKathimerini.com.\n\n#Greece #SocialMediaBan #TechRegulation #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇬🇷 Greece locks children under fifteen out of social media\n\nGreece has decided that childhood should involve less doom scrolling and more actual weather. Platforms have until the end of February to deactivate underage accounts or face hefty fines.\n\n🎧 Full episode: https://open.spotify.com/episode/5yvBg7cNgfkhDTdLdxQoYl\n\nAI-generated newscast about real news. Sources: Euronews.com, Hürriyet Daily News, eKathimerini.com.",
+        "tiktok": "Athens wants its children back from the algorithm. Full episode: link in bio. AI-generated newscast about real news. Sources: Euronews.com, Hürriyet Daily News, eKathimerini.com. #Greece #SocialMediaBan #TechRegulation #EuroOnTheRocks #Europe",
+        "youtube_title": "Greece Bars Children Under Fifteen From Social Media #Shorts",
+        "youtube_description": "Greece has become the first European Union member state to enforce a national social media age limit.\n\nFull episode: https://open.spotify.com/episode/5yvBg7cNgfkhDTdLdxQoYl\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Euronews.com, Hürriyet Daily News, eKathimerini.com.\n\n#Shorts #Greece #SocialMediaBan #TechRegulation #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2027-01-02T12:00:00+00:00"
+    },
+    {
+      "id": "carousel",
+      "kind": "carousel",
+      "story": null,
+      "time": "10:45",
+      "assets": [
+        "carousel_00_cover.png",
+        "carousel_01_greece.png",
+        "carousel_02_lithuania.png",
+        "carousel_03_spain.png",
+        "carousel_04_germany.png",
+        "carousel_99_cta.png"
+      ],
+      "caption": {
+        "instagram": "Six stories from across Europe as the new year opens with breaches, bans, and budget adjustments. ⬅️ Swipe for today in Europe.\n\n1. 🇬🇷 Greece locks children under fifteen out of social media\n2. 🇱🇹 Lithuanian state gateway breached via geological survey\n3. 🇪🇸 Spanish delivery riders strike across the nation\n4. 🇩🇪 German fuel prices jump as tax cut expires\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: AzerNews, BigGo Finance, Cybernews, Demócrata, Euronews.com, Hürriyet Daily News, POLITIS - To the point, The 420.in, eKathimerini.com.\n\n#Greece #SocialMediaBan #Lithuania #CyberSecurity #Spain #DeliveryRiders #Germany #FuelPrices #EuroOnTheRocks #Europe",
+        "facebook": "The Geologists Opened the Gate: Greece bans teen feeds. Lithuania gets breached. Germany pays.\n\n🇬🇷 Greece has become the first European Union member state to enforce a national social media age limit.\n🇱🇹 Attackers accessed data covering nearly three million users through a neglected side entrance in the state network.\n🇪🇸 Delivery couriers for major apps walked out for a second nationwide strike over pay and working conditions.\n🇩🇪 A temporary fuel tax reduction expired at midnight, sending petrol and diesel prices higher before breakfast.\n\n🎧 Listen: https://open.spotify.com/episode/5yvBg7cNgfkhDTdLdxQoYl\n\nAI-generated newscast about real news. Sources: AzerNews, BigGo Finance, Cybernews, Demócrata, Euronews.com, Hürriyet Daily News, POLITIS - To the point, The 420.in, eKathimerini.com."
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2027-01-02T13:45:00+00:00"
+    },
+    {
+      "id": "reel_2",
+      "kind": "reel",
+      "story": 2,
+      "time": "12:00",
+      "assets": [
+        "story2_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇱🇹 Lithuanian state gateway breached via geological survey\n\nEurope started the new year by discovering that the weakest door in the building was the one nobody remembered locking. Attackers used the Geological Survey's connection to breach the electronic government gateway.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: Cybernews, The 420.in.\n\n#Lithuania #CyberSecurity #DataBreach #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇱🇹 Lithuanian state gateway breached via geological survey\n\nEurope started the new year by discovering that the weakest door in the building was the one nobody remembered locking. Attackers used the Geological Survey's connection to breach the electronic government gateway.\n\n🎧 Full episode: https://open.spotify.com/episode/5yvBg7cNgfkhDTdLdxQoYl\n\nAI-generated newscast about real news. Sources: Cybernews, The 420.in.",
+        "tiktok": "The weakest door was the one nobody remembered locking. Full episode: link in bio. AI-generated newscast about real news. Sources: Cybernews, The 420.in. #Lithuania #CyberSecurity #DataBreach #EuroOnTheRocks #Europe",
+        "youtube_title": "Lithuanian State Gateway Breached Through Geological Survey #Shorts",
+        "youtube_description": "Attackers accessed data covering nearly three million users through a neglected side entrance in the state network.\n\nFull episode: https://open.spotify.com/episode/5yvBg7cNgfkhDTdLdxQoYl\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: Cybernews, The 420.in.\n\n#Shorts #Lithuania #CyberSecurity #DataBreach #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2027-01-02T15:00:00+00:00"
+    },
+    {
+      "id": "headline_4",
+      "kind": "video",
+      "story": 4,
+      "time": "14:15",
+      "assets": [
+        "story4_headline_video.mp4"
+      ],
+      "caption": {
+        "instagram": "🇩🇪 Cheaper was never really on the menu in Berlin.\n\nA temporary fuel tax reduction expired at midnight, sending petrol and diesel prices higher before breakfast.\n\n🎧 Full episode on Spotify, link in bio.\n\nHeadline: BigGo Finance. AI-generated newscast about real news. Sources: AzerNews, BigGo Finance.\n\n#Germany #FuelPrices #Economy #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇩🇪 Cheaper was never really on the menu in Berlin.\n\n“Fuel Discount Ends: German Pump Prices Jump by Up to 17 Cents at the Turn of the Year” (BigGo Finance): https://news.google.com/rss/articles/CBMidkFVX3lxTE9NQ2dRb1VnUWpxSTdmWWFHaUZIbzY1MEtUNzhzQ1Z3ZUlnYmpiR2YzUC1wcTB2djI0UGlLeGRMUDlCLUhESWdhQU5uaUNJcF9ya3ZVWGtnTUxCdXNnZGRlaEtmWTFzbGtJVTg4QzE3YURVRzYxWlE?oc=5\n\nA temporary fuel tax reduction expired at midnight, sending petrol and diesel prices higher before breakfast.\n\n🎧 https://open.spotify.com/episode/5yvBg7cNgfkhDTdLdxQoYl\n\nAI-generated newscast about real news. Sources: AzerNews, BigGo Finance.",
+        "tiktok": "Cheaper was never really on the menu in Berlin. Headline: BigGo Finance. Full episode: link in bio. AI-generated newscast about real news. Sources: AzerNews, BigGo Finance. #Germany #FuelPrices #Economy #EuroOnTheRocks #Europe",
+        "youtube_title": "Cheaper was never really on the menu in Berlin. #Shorts",
+        "youtube_description": "A temporary fuel tax reduction expired at midnight, sending petrol and diesel prices higher before breakfast.\n\nHeadline shown: “Fuel Discount Ends: German Pump Prices Jump by Up to 17 Cents at the Turn of the Year” (BigGo Finance) https://news.google.com/rss/articles/CBMidkFVX3lxTE9NQ2dRb1VnUWpxSTdmWWFHaUZIbzY1MEtUNzhzQ1Z3ZUlnYmpiR2YzUC1wcTB2djI0UGlLeGRMUDlCLUhESWdhQU5uaUNJcF9ya3ZVWGtnTUxCdXNnZGRlaEtmWTFzbGtJVTg4QzE3YURVRzYxWlE?oc=5\n\nFull episode: https://open.spotify.com/episode/5yvBg7cNgfkhDTdLdxQoYl\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: AzerNews, BigGo Finance.\n\n#Shorts #Germany #FuelPrices #Economy #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2027-01-02T17:15:00+00:00"
+    },
+    {
+      "id": "reel_3",
+      "kind": "reel",
+      "story": 3,
+      "time": "17:30",
+      "assets": [
+        "story3_audiogram.mp4"
+      ],
+      "caption": {
+        "instagram": "🇪🇸 Spanish delivery riders strike across the nation\n\nDelivery riders for Glovo, Uber Eats and Just Eat kicked off the new year with a nationwide stoppage. The app can easily find your front door in the rain, but finding an agreed pay formula remains elusive.\n\n🎧 Full episode on Spotify, link in bio.\n\nAI-generated newscast about real news. Sources: POLITIS - To the point, Demócrata.\n\n#Spain #DeliveryRiders #LaborStrike #EuroOnTheRocks #Europe #EuropeNews #EUpolitics",
+        "facebook": "🇪🇸 Spanish delivery riders strike across the nation\n\nDelivery riders for Glovo, Uber Eats and Just Eat kicked off the new year with a nationwide stoppage. The app can easily find your front door in the rain, but finding an agreed pay formula remains elusive.\n\n🎧 Full episode: https://open.spotify.com/episode/5yvBg7cNgfkhDTdLdxQoYl\n\nAI-generated newscast about real news. Sources: POLITIS - To the point, Demócrata.",
+        "tiktok": "The app finds your door in the rain, but not a pay formula. Full episode: link in bio. AI-generated newscast about real news. Sources: POLITIS - To the point, Demócrata. #Spain #DeliveryRiders #LaborStrike #EuroOnTheRocks #Europe",
+        "youtube_title": "Spanish Delivery Riders Launch New Year Nationwide Strike #Shorts",
+        "youtube_description": "Delivery couriers for major apps walked out for a second nationwide strike over pay and working conditions.\n\nFull episode: https://open.spotify.com/episode/5yvBg7cNgfkhDTdLdxQoYl\n\nEuro on the Rocks is an AI-generated daily newscast about real European news. Sources: POLITIS - To the point, Demócrata.\n\n#Shorts #Spain #DeliveryRiders #LaborStrike #EuroOnTheRocks"
+      },
+      "platforms": {
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "facebook": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "disabled"
+        }
+      },
+      "review": {
+        "hold": false,
+        "reason": ""
+      },
+      "due_utc": "2027-01-02T20:30:00+00:00"
+    }
+  ],
+  "files": {
+    "carousel_00_cover": "carousel_00_cover.png",
+    "carousel_01": "carousel_01_greece.png",
+    "card_1": "story1_card_vertical.png",
+    "quote_1": "story1_quote_square.png",
+    "headline_1": "story1_headline_square.png",
+    "carousel_02": "carousel_02_lithuania.png",
+    "card_2": "story2_card_vertical.png",
+    "quote_2": "story2_quote_square.png",
+    "headline_2": "story2_headline_square.png",
+    "carousel_03": "carousel_03_spain.png",
+    "card_3": "story3_card_vertical.png",
+    "quote_3": "story3_quote_square.png",
+    "headline_3": "story3_headline_square.png",
+    "carousel_04": "carousel_04_germany.png",
+    "card_4": "story4_card_vertical.png",
+    "quote_4": "story4_quote_square.png",
+    "headline_4": "story4_headline_square.png",
+    "carousel_99_cta": "carousel_99_cta.png",
+    "reel_1": "story1_audiogram.mp4",
+    "reel_2": "story2_audiogram.mp4",
+    "reel_3": "story3_audiogram.mp4",
+    "headline_video_4": "story4_headline_video.mp4"
+  },
+  "hosted": true,
+  "drive_folder": "https://drive.google.com/drive/folders/1oOGrmi0CR8UpOHcp1mb11iV6ycoOMIpS"
+}
