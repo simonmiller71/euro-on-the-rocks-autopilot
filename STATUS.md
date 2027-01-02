@@ -10,7 +10,7 @@ Pack: https://drive.google.com/drive/folders/1oOGrmi0CR8UpOHcp1mb11iV6ycoOMIpS
 |---|---|---|---|---|---|
 | 2027-01-02T12:00 | reel_1 | done ([view](https://www.instagram.com/reel/DhsWItRsVer/)) | done ([view](https://www.facebook.com/1193893453179613)) | done ([view](https://youtube.com/shorts/OAxdlC5QsFY)) | disabled |
 | 2027-01-02T13:45 | carousel | done ([view](https://www.instagram.com/p/Dhshn1HDkVj/)) | done ([view](https://www.facebook.com/1537853982738883_122120306229562549)) | - | - |
-| 2027-01-02T15:00 | reel_2 | pending | pending | pending | disabled |
+| 2027-01-02T15:00 | reel_2 | done ([view](https://www.instagram.com/reel/DhsqyZgufE3/)) | done ([view](https://www.facebook.com/2313068532949211)) | done ([view](https://youtube.com/shorts/6-RElNrQZYg)) | disabled |
 | 2027-01-02T17:15 | headline_4 | pending | pending | pending | disabled |
 | 2027-01-02T20:30 | reel_3 | pending | pending | pending | disabled |
 
